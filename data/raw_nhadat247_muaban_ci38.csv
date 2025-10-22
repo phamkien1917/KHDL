@@ -1,0 +1,831 @@
+﻿source,title,price,area,price_per_m2,address,bedrooms,bathrooms,scraped_time
+Nhadat247_ci38,SUN VALLEY FARM – CƠ HỘI CHO NHÀ ĐẦU TƯ THỜI ĐIỂM VÀNG,3000.0,300.0,10.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:03.487105
+Nhadat247_ci38,CẦN BÁN ĐẤT TẶNG NHÀ CẤP 4 – KIỆT Ô TÔ ĐƯỜNG HOÀNG VĂN THỤ - TRUNG TÂM TP ĐÀ NẴNG,11000.0,160.0,68.8,"Quận Hải Châu, ,, Đà Nẵng",,,2025-10-22 22:09:03.487284
+Nhadat247_ci38,"♣ Nhà Kiệt Phan Thanh gần Duy Tân, 67m2, ngang 8m, gác lửng sạch, 3.x tỷ",3000.0,67.0,44.8,"Quận Thanh Khê, ,, Đà Nẵng",2.0,1.0,2025-10-22 22:09:03.487465
+Nhadat247_ci38,NHÀ XÂY MỚI CẦU GIẤY- 6 TẦNG THANG MÁY- DT 42M2- GẦN Ô TÔ- HƠN 9 TỶ,9000.0,42.0,214.3,"Cầu Giấy, ,, Hà Nội",3.0,,2025-10-22 22:09:03.487618
+Nhadat247_ci38,"4 TẦNG, NHÀ HẺM XE TẢI HIỆP BÌNH PHƯỚC THỦ ĐỨC 54M² - GIÁ 6 T",6000.0,54.0,111.1,"Thành phố Thủ Đức, ,, TP HCM",5.0,5.0,2025-10-22 22:09:03.487770
+Nhadat247_ci38,"Chính Chủ Bán Nhà – Khu Tái Định Cư Tân Hạnh, Đối Diện Công Viên",3000.0,84.0,35.7,"Thành phố Biên Hòa, ,, Đồng Nai",,,2025-10-22 22:09:03.487907
+Nhadat247_ci38,"Nhà đẹp Trinh Lương, Phú Lương, Hà Đông, 35m2, 4 tầng, lô góc 3 mặt thoáng; Giá trên 10 tỷ.",5000.0,35.0,142.9,"Hà Đông, ,, Hà Nội",5.0,4.0,2025-10-22 22:09:03.488233
+Nhadat247_ci38,"4.2❌22m, BÁN NHÀ 2 TẦNG, ĐƯỜNG 12M, MẶT TIỀN LÊ ĐỨC THỌ, GÒ VẤP, 10 TỶ nhỉnh",10000.0,93.0,107.5,"Quận Gò Vấp, ,, TP HCM",1.0,1.0,2025-10-22 22:09:03.488581
+Nhadat247_ci38,"Chỉ 4,7 tỷ tại  Bùi Ngọc Dương, P Bạch Mai, Hai Bà Trưng, Hà Nội",4000.0,75.0,53.3,"Hai Bà Trưng, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:03.488902
+Nhadat247_ci38,Văn phú Hà Đồng 5 tầng thang máy12 tỷ cần bán gấp,12000.0,40.0,300.0,"Hà Đông, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:03.489086
+Nhadat247_ci38,"NHÀ MỚI HIẾM NGANG 7M – GẦN GA T3, TẶNG FULL NỘI THẤT CAO CẤP",6000.0,56.0,107.1,"Quận Gò Vấp, ,, TP HCM",3.0,3.0,2025-10-22 22:09:03.489243
+Nhadat247_ci38,"BÁN NHÀ ĐẶNG XUÂN BẢNG - HOÀNG MAI, 83 M2, 4 TẦNG TM, MẶT TIỀN 12 M, GIÁ 33,7 TỶ.",33000.0,83.0,397.6,"Hoàng Mai, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:03.489413
+Nhadat247_ci38,"Nhà thiết kế 4 tầng với 3 phòng ngủ, đầy đủ công năng sử dụng cho một đại gia đình.",3000.0,34.0,88.2,"Thanh Xuân, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:03.489563
+Nhadat247_ci38,"Kim Giang, ngõ thông kinh doanh, DT40m2, 4 tầng, MT 4m giá 11,4 tỷ",11000.0,40.0,275.0,"Hoàng Mai, ,, Hà Nội",4.0,,2025-10-22 22:09:03.489739
+Nhadat247_ci38,"► Nhà Kiệt Trưng Nữ Vương gần Lê Quý Đôn, đi Bộ ra Bạch Đằng, 80m2, 2 mê, 3PN, 5.x tỷ",5000.0,80.0,62.5,"Quận Hải Châu, ,, Đà Nẵng",3.0,2.0,2025-10-22 22:09:03.489889
+Nhadat247_ci38,"# Nhà 2 Mặt Tiền Lê Hồng Phong, 67m2, ngang 9m, 3 tầng 2 MBKD Cực VIP, 15.2 tỷ",15000.0,67.0,223.9,"Quận Hải Châu, ,, Đà Nẵng",4.0,4.0,2025-10-22 22:09:03.490046
+Nhadat247_ci38,*Bán Gấp* Nhà Cầu Giấy 6 Tầng Thang Máy 40m2 Chỉ Nhỉnh 9 tỷ,9000.0,40.0,225.0,"Cầu Giấy, ,, Hà Nội",3.0,5.0,2025-10-22 22:09:03.490194
+Nhadat247_ci38,🌿 BÁN NHÀ THÁI HÀ – Ô TÔ ĐỖ CỔNG – THANG MÁY – THIẾT KẾ TRẺ TRUNG 6 TẦNG – CHỈ VÀI BƯỚC RA PHỐ,12000.0,40.0,300.0,"Đống Đa, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:03.490351
+Nhadat247_ci38,Nhà Trương Định gần ngã tư Bạch Mai 45m2 5 tầng 6 ngủ đẹp 10.5 tỷ,10000.0,45.0,222.2,"Hoàng Mai, ,, Hà Nội",6.0,4.0,2025-10-22 22:09:03.490516
+Nhadat247_ci38,"Bán nhà xuân đỉnh - 39m2, 6 tầng thang máy, full nội thất, vị trí đẹp, gần phố, lô góc 2 thoáng",10000.0,39.0,256.4,"Bắc Từ Liêm, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:03.490677
+Nhadat247_ci38,"🌟 BÁN ĐẤT KIỆT Ô TÔ TRƯỜNG CHINH – HÒA THỌ ĐÔNG – CHỈ 2,28 TỶ!",2000.0,60.0,33.3,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:03.490810
+Nhadat247_ci38,"Nhà 5 tầng, Biên Giang DT31m2, MT3.6m, lô góc, ôtô đỗ 5.5 tỷ Hà Đông",5000.0,31.0,161.3,"Hà Đông, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:03.490967
+Nhadat247_ci38,"Đất thôn chợ, Bình Minh, Thanh Oai, 2 mặt thoáng DT72m2, 3.96 tỷ Hà Nội",3000.0,72.0,41.7,"Huyện Thanh Oai, ,, Hà Nội",,,2025-10-22 22:09:03.491099
+Nhadat247_ci38,"Biệt thự 4T xây thô Louis VIII Đại Mỗ, lô góc DT200m2, MT10m, 52 tỷ Từ LIêm",52000.0,200.0,260.0,"Nam Từ Liêm, ,, Hà Nội",5.0,5.0,2025-10-22 22:09:03.491252
+Nhadat247_ci38,"Bán nhà riêng tại Đường Trần Đăng Ninh, Thị trấn Vân Đình, Huyện Ứng Hòa, Hà Nội giá 4 tỷ",4000.0,80.0,50.0,"Huyện Ứng Hòa, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:03.491402
+Nhadat247_ci38,SIÊU ĐỈNH NHÀ GIÀNH CHO NGƯỜI CÓ TẦM VỪA Ở VÀ KINH DOANH MỌI LOẠI HÌNH. Ô TÔ KINH DOANH - NGÕ,19000.0,55.0,345.5,"Cầu Giấy, ,, Hà Nội",6.0,5.0,2025-10-22 22:09:03.491783
+Nhadat247_ci38,"♪ Nhà kiệt gần MT Điện Biên Phủ, 41m2, 2 tầng, sạch sẽ, 2.x tỷ",2000.0,41.0,48.8,"Quận Thanh Khê, ,, Đà Nẵng",3.0,2.0,2025-10-22 22:09:03.491956
+Nhadat247_ci38,"♪1.95 tỷ nhà 2 tầng Kiệt gần Hoàng Diệu, Mường Thanh",1000.0,26.0,38.5,"Quận Hải Châu, ,, Đà Nẵng",1.0,2.0,2025-10-22 22:09:03.492110
+Nhadat247_ci38,"SIÊU HÓT - BÁN NHÀ TRUNG TÂM THẠCH BÀN- 30M², MT 4.5 M - 5 tầng – CHỈ 6.X TỶ,  Ô TÔ TRÁNH",6000.0,30.0,200.0,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:03.492266
+Nhadat247_ci38,"► MT Huỳnh Ngọc Huệ, 102m2, ngang 6.5m, 2 căn nhà 3 tầng hiện đại, 7.25 tỷ 1 căn",14000.0,102.0,137.3,"Quận Thanh Khê, ,, Đà Nẵng",6.0,8.0,2025-10-22 22:09:03.492426
+Nhadat247_ci38,"*CHÍNH CHỦ* BÁN NHÀ RIÊNG DOÃN KẾ THIỆN/ MAI DỊCH- DT 38M2, 6 TẦNG, MT 4.5m- NGÕ TO Ô TÔ QUA",10000.0,38.0,263.2,"Cầu Giấy, ,, Hà Nội",4.0,,2025-10-22 22:09:06.731206
+Nhadat247_ci38,"Nhà xinh 3 tầng 4PN hẻm xe hơi Thạnh Lộc Q12, 60m2 sổ hồng riêng, giá chỉ 5.6 tỷ - An cư lạc",5000.0,60.0,83.3,"Quận 12, ,, TP HCM",4.0,4.0,2025-10-22 22:09:06.731526
+Nhadat247_ci38,"NHÀ ĐẸP PHƯỜNG PHƯỚC LONG (Phước Long B, Quận 9 cũ). DT: 41M2. GIÁ 4.8TỶ",4000.0,41.0,97.6,"Quận 9, ,, TP HCM",,,2025-10-22 22:09:06.731686
+Nhadat247_ci38,"# Nhà Kiệt Trưng Nữ Vương gần Núi Thành, đi Bộ ra Bạch Đằng, 80m2, 2 mê, 3PN, 5.x tỷ",5000.0,80.0,62.5,"Quận Hải Châu, ,, Đà Nẵng",3.0,2.0,2025-10-22 22:09:06.731942
+Nhadat247_ci38,"🏡 Bán gấp Biệt thự Long Hải – Vũng Tàu, trung tâm thị trấn - 💰 Giá bán 10,5 tỷ, còn thương lượng",10000.0,156.0,64.1,"Huyện Long Điền, ,, Bà Rịa Vũng Tàu",4.0,5.0,2025-10-22 22:09:06.732135
+Nhadat247_ci38,ĐÔNG DƯ NHÀ ĐẸP 5TẦNG 72m - LÔ GÓC 3 THOÁNG - VIEW HỒ - Ô TÔ VÀO NHÀ,10000.0,72.0,138.9,"Huyện Gia Lâm, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:06.732374
+Nhadat247_ci38,"BÁN NHÀ 4 TẦNG MỚI XÂY THIẾT KẾ THEO PHONG CÁCH CHÂU ÂU -  MẶT TIỀN HXH ĐƯỜNG VÕ VĂN KIỆT, QUẬN 1",17000.0,92.0,184.8,"Quận 1, ,, TP HCM",8.0,8.0,2025-10-22 22:09:06.732581
+Nhadat247_ci38,"♣ MT Tiểu La, đường 10.5m, 180m2, ngang 6.7m, đoạn kinh doanh cực tốt, giá đầu tư 95tr/m2",18000.0,180.0,100.0,"Quận Hải Châu, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:09:06.732808
+Nhadat247_ci38,"� Bán đất dự án La Nature Bảo Lộc – lô mặt tiền, full thổ cư, giá tốt nhất khu vực �",1000.0,135.7,7.4,"Huyện Bảo Lâm, ,, Lâm Đồng",,,2025-10-22 22:09:06.732977
+Nhadat247_ci38,"Chốt nhanh tay căn 1N + tầng trung, view thoáng đầy đủ nội thất chỉ với 3.16 tỷ tại OCP1.0325665348",3000.0,47.0,63.8,"Huyện Gia Lâm, ,, Hà Nội",1.0,1.0,2025-10-22 22:09:06.733143
+Nhadat247_ci38,BÁN GẤP Biệt Thự View Đẹp Cắt Lỗ Gần Trung Tâm Sapa Cho Thuê Dòng Tiền Tốt,10000.0,144.0,69.4,"Huyện Sa Pa, ,, Lào Cai",,,2025-10-22 22:09:06.733287
+Nhadat247_ci38,"🌟 BÁN NHÀ 2 TẦNG ĐẸP – ĐƯỜNG MAI ANH TUẤN, HÒA XUÂN – CHỈ 6,5 TỶ!",6000.0,100.0,60.0,"Quận Cẩm Lệ, ,, Đà Nẵng",4.0,2.0,2025-10-22 22:09:06.733444
+Nhadat247_ci38,"ĐẤT SIÊU ĐẸP - GIÁ TỐT - Vị Trí Đắc Địa Tại Ngõ 42 Sài Đồng, Long Biên, Hà Nội",18000.0,80.0,225.0,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:06.733577
+Nhadat247_ci38,"BÁN NHÀ BẰNG LIỆT- HOÀNG MAI, 40 M2, 5 TẦNG, MẶT TIÊN 4 M, GIÁ 10,6 TỶ.",10000.0,40.0,250.0,"Hoàng Mai, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:06.733734
+Nhadat247_ci38,"3 lô đất vàng duy nhất ven hồ Đồng Sương, đón đầu sóng nghỉ dưỡng cận Hà Nội",22.0,293.0,0.1,"Huyện Chương Mỹ, ,, Hà Nội",,,2025-10-22 22:09:06.733871
+Nhadat247_ci38,"Đất Dĩ An 2 Mặt Tiền 8m Ngang, 152m2, Đường 10m, Tân Đông Hiệp, Giá 6 Tỷ",6000.0,152.0,39.5,"Thị xã Dĩ An, ,, Bình Dương",,,2025-10-22 22:09:06.734012
+Nhadat247_ci38,ngõ 10 láng hạ 57m2 3 tầng mặt tiền 4.5m giá 13.6 tỷ,13000.0,57.0,228.1,"Đống Đa, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:06.734170
+Nhadat247_ci38,Siêu phẩm Vương Thừa Vũ 103m2 4 tầng Gara ô tô giá 23 tỷ,23000.0,103.0,223.3,"Thanh Xuân, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:06.734319
+Nhadat247_ci38,"Ngõ 10 Trần Duy Hưng, xây 6 tầng, Gara ô tô trong nhà, giá 18.8 tỷ",18000.0,44.0,409.1,"Cầu Giấy, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:06.734466
+Nhadat247_ci38,Nhà hiếm Nguyễn Chí Thanh 49m2x5 tầng gara ô tô giá 21 tỷ,21000.0,49.0,428.6,"Đống Đa, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:06.734620
+Nhadat247_ci38,"Mặt ngõ Thái Hà 50m2x5 tầng mặt tiền 4.5m, ô tô trong nhà giá 20.7 tỷ",20000.0,50.0,400.0,"Đống Đa, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:06.734777
+Nhadat247_ci38,"Đất Lô Góc Dĩ An 152m2 Sổ Riêng, 8m x 19m, Gần Chợ & Trường Học, Giá 6 Tỷ",6000.0,152.0,39.5,"Thị xã Dĩ An, ,, Bình Dương",,,2025-10-22 22:09:06.734923
+Nhadat247_ci38,"*BÁN GẤP- NHÀ MỚI 6 TẦNG THANG MÁY- LẠC LONG QUÂN/ XUÂN LA- DT 40m2, MT 4M- 10 TỶ",10000.0,40.0,250.0,"Tây Hồ, ,, Hà Nội",,,2025-10-22 22:09:06.735069
+Nhadat247_ci38,🌟 A&T SÀI GÒN RIVERSIDE – PENTHOUSE CAO CẤP BÊN SÔNG SÀI GÒN🌟,75.0,255.0,0.3,"Thị xã Thuận An, ,, Bình Dương",4.0,3.0,2025-10-22 22:09:06.735228
+Nhadat247_ci38,"BÁN NHÀ XÂY MỚI 4 TẦNG BTCT, HXH, PHẠM VĂN BẠCH, P.12, GÒ VẤP, 6 TỶ HƠN TL",6000.0,56.0,107.1,"Quận Gò Vấp, ,, TP HCM",3.0,3.0,2025-10-22 22:09:06.735397
+Nhadat247_ci38,Cần bán gấp 2 lô đất ngộp bank tại khu Sun Valley Farm Bảo Lộc,3000.0,300.0,10.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:06.735555
+Nhadat247_ci38,"🔥 CĂN HỘ CONIC BOULEVARD – VÀO Ở NGAY, CÁCH VÒNG XOAY AN LẠC CHỈ 3 PHÚT! 🔥",3000.0,89.0,33.7,"Huyện Bình Chánh, ,, TP HCM",2.0,2.0,2025-10-22 22:09:06.735719
+Nhadat247_ci38,"Chính Chủ Bán HXH Xóm Đất, Phường 8, Quận 11: Diện Tích Khủng (14x20m), Giá Tốt 56 Tỷ!",56000.0,277.0,202.2,"Quận 11, ,, TP HCM",14.0,7.0,2025-10-22 22:09:06.735894
+Nhadat247_ci38,"BÁN XƯỞNG SẢN XUẤT 40.000M2 THIỆN TÂN, VĨNH CỬU. GIÁ 230 TỶ",223000.0,4.0,55750.0,"Huyện Vĩnh Cửu, ,, Đồng Nai",,,2025-10-22 22:09:06.736258
+Nhadat247_ci38,Cần Bán Nhà Rạch Kiến Long An Mặt Tiền 2 Tỷ 3 ( còn thương lượng ),2000.0,64.0,31.2,"Huyện Cần Đước, ,, Long An",4.0,4.0,2025-10-22 22:09:10.160038
+Nhadat247_ci38,Nhà mặt phố khu Lê Trọng Tấn 83m2 8 tầng thang máy kinh doanh 38.9 tỷ,38000.0,83.0,457.8,"Thanh Xuân, ,, Hà Nội",4.0,6.0,2025-10-22 22:09:10.160256
+Nhadat247_ci38,"BÁN KHO XƯỞNG SẢN XUẤT 24.500M2 KCN NHƠN TRẠCH, ĐỒNG NAI. 120 TỶ",120000.0,24.0,5000.0,"Huyện Nhơn Trạch, ,, Đồng Nai",,,2025-10-22 22:09:10.160416
+Nhadat247_ci38,Cần Bán Nhà Bến Lức Long An Mặt Tiền 2 tỷ ( còn thương lượng ),2000.0,115.0,17.4,"Huyện Bến Lức, ,, Long An",3.0,1.0,2025-10-22 22:09:10.160573
+Nhadat247_ci38,Chung cư phong cách Quý tộc Hoàng gia Hà Nội Signature ngay trung tâm Cầu Giấy,27000.0,167.0,161.7,"Cầu Giấy, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:10.160896
+Nhadat247_ci38,NHÀ RIÊNG 6 TẦNG THANG MÁY_ XUÂN ĐỈNH/SÁT NGOẠI GIAO ĐOÀN/ CV HÒA BÌNH- DT 36M2x 6 TẦNG- MẶT NGÕ,8000.0,36.0,222.2,"Bắc Từ Liêm, ,, Hà Nội",3.0,,2025-10-22 22:09:10.161072
+Nhadat247_ci38,Cần bán đất Củ Chi TPHCM 3000m2 chỉ 3ty,3000.0,3.0,1000.0,"Huyện Củ Chi, ,, TP HCM",,,2025-10-22 22:09:10.161325
+Nhadat247_ci38,Bán Gấp Nhà Cầu Giấy 6 Tầng Thang Máy 40m2 Chỉ Nhỉnh 9 tỷ,9000.0,40.0,225.0,"Cầu Giấy, ,, Hà Nội",3.0,5.0,2025-10-22 22:09:10.161651
+Nhadat247_ci38,Nhà Trường Chinh 6 tầng thang máy full nội thất 12.8 tỷ,12000.0,43.0,279.1,"Thanh Xuân, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:10.161911
+Nhadat247_ci38,"BÁN MẶT TIỀN KINH DOANH – ĐƯỜNG 12M – Ô TÔ ĐỖ CỬA – NHÀ 5 TẦNG – 56M2 – NHÀ MỚI –P, AN PHÚ ĐÔNG",8000.0,56.0,142.9,"Quận 12, ,, TP HCM",4.0,5.0,2025-10-22 22:09:10.162092
+Nhadat247_ci38,"CẦN BÁN ĐẤT BẮC HỒNG - 48M2 - GIÁ CHỈ NHỈNH 3 TỶ - GẦN CHỢ, TRƯỜNG HỌC, CÔNG VIÊN, SIÊU THỊ",3000.0,48.0,62.5,"Huyện Đông Anh, ,, Hà Nội",,,2025-10-22 22:09:10.162259
+Nhadat247_ci38,"BÁN NHÀ CẤP 4 154M2 ĐƯỜNG  TẠ QUANG BỬU -9,5 TỶ",9000.0,154.0,58.4,"Quận 8, ,, TP HCM",3.0,2.0,2025-10-22 22:09:10.162414
+Nhadat247_ci38,"Bán nhà xuân đỉnh - 39m2, 4 tầng, full nội thất, vị trí đẹp, gần phố, ô tô  vf 3 đỗ cửa, nhà đẹp ở",9000.0,39.0,230.8,"Bắc Từ Liêm, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:10.162566
+Nhadat247_ci38,"Bán gấp lô đất 100m2 tại Hoà Lạc, Hà Nội cách QL 21 60m giá chỉ 3.4 tỷ",3000.0,100.0,30.0,"Thị xã Sơn Tây, ,, Hà Nội",,,2025-10-22 22:09:10.162711
+Nhadat247_ci38,IÊU PHẨM PHÂN LÔ NGÕ 3 PHƯƠNG CANH – Ô TÔ TRÁNH – 7 TẦNG THANG MÁY – KINH DOANH / VĂN PHÒNG CỰC,13000.0,40.0,325.0,"Nam Từ Liêm, ,, Hà Nội",6.0,6.0,2025-10-22 22:09:10.162866
+Nhadat247_ci38,"Nhà đẹp 5 tầng ô tô cách 1 nhà ra mặt phố Thuỵ Phương, Bắc Từ Liêm 33m2 giá 7.5 tỷ",7000.0,33.0,212.1,"Bắc Từ Liêm, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:10.163040
+Nhadat247_ci38,"Đất Mặt Tiền 20m, Dĩ An, 150m2, Ngang 7.5m, Sổ Riêng, Khu ĐHQG, Chỉ 6 Tỷ",6000.0,150.0,40.0,"Thị xã Dĩ An, ,, Bình Dương",,,2025-10-22 22:09:10.163199
+Nhadat247_ci38,"Đất Mặt Tiền Đường 20m TĐC Đại Học Quốc Gia, 150m2  (Ngang 7.5m), Giá 6 Tỷ, Sổ Riêng",6000.0,150.0,40.0,"Thị xã Dĩ An, ,, Bình Dương",,,2025-10-22 22:09:10.163333
+Nhadat247_ci38,"🌟 CƠ HỘI ĐẦU TƯ VÀNG – NHÀ MẶT TIỀN NGUYỄN PHÚ HƯỜNG, CẨM LỆ – CHỈ 3,2 TỶ!",3000.0,141.0,21.3,"Quận Cẩm Lệ, ,, Đà Nẵng",2.0,1.0,2025-10-22 22:09:10.163494
+Nhadat247_ci38,SIÊU PHẨM BÁN NHÀ 3 MẶT TIỀN THÔNG HÀM NGHI & NGUYỄN HUỆ & HẢI TRIỀU - VIEW TÒA NHÀ BITEXCO HƯỞNG,56000.0,71.0,788.7,"Quận 1, ,, TP HCM",12.0,,2025-10-22 22:09:10.163639
+Nhadat247_ci38,"HÀNG HIẾM NHẤT BÌNH TÂN=>Bán nhà HXH Bình Tân – 52m² giá chỉ nhỉnh 3 tỷ, pháp lý chuẩn",3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:10.163792
+Nhadat247_ci38,Bán nhà HXH Bình Hưng Hòa B Bình Tân – Nhà 52m2 giá chỉ nhỉnh 3 tỷ,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:10.163949
+Nhadat247_ci38,"BÁN GẤP! NHÀ MẶT PHỐ LÊ TRỌNG TẤN THANH XUÂN PHỐ 30M, 2 LÀN XE DÒNG TIỀN 600TRIỆU/NĂM",44000.0,90.0,488.9,"Thanh Xuân, ,, Hà Nội",6.0,5.0,2025-10-22 22:09:10.164122
+Nhadat247_ci38,"NHÀ DÂN XÂY, MẶT PHỐ KINH DOANH SẦM UẤT, DÒNG TIỀN TỐT, GIÁ TỐT",4000.0,61.0,65.6,"Bắc Từ Liêm, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:10.164274
+Nhadat247_ci38,"💥 THẠCH LAM – HẺM ĐẸP XE HƠI TRÁNH NHAU – 82m2 (4 x21m), 3 TẦNG BTCT – Ở NGAY, NHỈNH 7 TỶ 💥",7000.0,82.0,85.4,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:09:10.164426
+Nhadat247_ci38,Cần Bán Gấp Đất Nguyễn Triệu Luật Bình Tân Giá 3 tỷ 5,3000.0,64.0,46.9,"Quận Bình Tân, ,, TP HCM",,,2025-10-22 22:09:10.164559
+Nhadat247_ci38,"BÁN NHÀ QUẬN 12 -  TPHCM 4 TẦNG - 164M² - ĐƯỜNG TCH10 ,TRẦN THỊ NĂM - HẺM XE HƠI 12M - GẦN NGUYỄN",8000.0,165.0,48.5,"Quận 12, ,, TP HCM",6.0,6.0,2025-10-22 22:09:10.164717
+Nhadat247_ci38,"4.6❌15m, BÁN NHÀ C4, HẺM XE TẢI, 656/ QUANG TRUNG, P11 GÒ VẤP, 6 TỶ NHỈNH",6000.0,70.0,85.7,"Quận Gò Vấp, ,, TP HCM",2.0,1.0,2025-10-22 22:09:10.164869
+Nhadat247_ci38,"💥BÁN ĐẤT THỔ CƯ - NGANG KHỦNG 7M X28m - ĐƯỜNG XE HƠI 6M - GẦN UBND PHƯỜNG THẠNH LỘC , Q12 Giá chỉ",5000.0,196.0,25.5,"Quận 12, ,, TP HCM",1.0,,2025-10-22 22:09:10.165026
+Nhadat247_ci38,"CƠ HỘI ĐẦU TƯ, NHÀ 132M², NGANG 5M, MẶT TIỀN KINH DOANH SẦM UẤT, BÌNH HÒA, CHỈ 5.6 TỶ",5000.0,132.0,37.9,"Thị xã Thuận An, ,, Bình Dương",4.0,4.0,2025-10-22 22:09:12.592151
+Nhadat247_ci38,"BÁN NHÀ MẶT TIỀN HẺM XE HƠI NGỦ TRONG NHÀ - ĐƯỜNG LÊ THỊ RIÊNG, QUẬN 1 - NGANG LỚN 4,5M *14M",23000.0,62.0,371.0,"Quận 1, ,, TP HCM",,,2025-10-22 22:09:12.592362
+Nhadat247_ci38,💎 nắm giữ ngay căn nhà cao cấp PHOENIX PHỐ THẦU – công trình xây dựng đẳng cấp hàng đầu Cao Bằng,1000.0,63.0,15.9,"Thành phố Cao Bằng, ,, Cao Bằng",,2.0,2025-10-22 22:09:12.592562
+Nhadat247_ci38,"Bán đất tại Xã Tuy Lai, Huyện Mỹ Đức, Hà Nội giá 6 tỷ  100 triệu",6000.0,1.0,6000.0,"Huyện Mỹ Đức, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:12.592772
+Nhadat247_ci38,"99m² – Lê Thị Hoa – 3 Tầng – SỔ MỚI 4/2025, HOÀN CÔNG ĐẦY ĐỦ",8000.0,99.0,80.8,"Quận Bình Tân, ,, TP HCM",3.0,4.0,2025-10-22 22:09:12.592948
+Nhadat247_ci38,Chuyển nhượng suất ngoại giao căn hộ 1n chung cư K8 - Starlake Tây Hồ Tây gđ2,190.0,54.0,3.5,"Tây Hồ, ,, Hà Nội",1.0,1.0,2025-10-22 22:09:12.593131
+Nhadat247_ci38,Mặt tiền đường 51 - Quận 7 - 2 tầng - 2 PN - Giá ̣9.5 tỷ,9000.0,41.0,219.5,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:09:12.593402
+Nhadat247_ci38,"3.5❌10m, BÁN NHÀ 3 TẦNG, HXH, LÊ ĐỨC THỌ, P6 GÒ VẤP, 5 TỶ HƠN",5000.0,35.0,142.9,"Quận Gò Vấp, ,, TP HCM",3.0,2.0,2025-10-22 22:09:12.593648
+Nhadat247_ci38,"Chỉ từ 830 triệu có ngay 128m² đất nền Cam Lâm – full thổ cư, sổ riêng từng lô!",830000.0,125.0,6640.0,"Huyện Cam Lâm, ,, Khánh Hòa",,,2025-10-22 22:09:12.593850
+Nhadat247_ci38,CHÍNH CHỦ BÁN NHÀ QUẬN 12 -  TPHCM- THẠNH LỘC 25 - MẶT TIỀN KINH DOANH - ĐƯỜNG 12M,7000.0,100.0,70.0,"Quận 12, ,, TP HCM",4.0,,2025-10-22 22:09:12.594185
+Nhadat247_ci38,"Bán nhà mặt phố Thới Tam Thôn 14, Hóc Môn, 4x15m, 60m2, SH, 4.3 tỷ",4000.0,60.0,66.7,"Huyện Hóc Môn, ,, TP HCM",2.0,,2025-10-22 22:09:12.594383
+Nhadat247_ci38,BÁN NHÀ GẦN 10TỶ- VÕ CHÍ CÔNG/ TÂY HỒ -40M2- 6 TẦNG THANG MÁY - 10M RA Ô TÔ -,9000.0,40.0,225.0,"Tây Hồ, ,, Hà Nội",3.0,,2025-10-22 22:09:12.594557
+Nhadat247_ci38,"Bán gấp nhà 5T cực đẹp, gần ga tàu điện Cầu Diễn phố Hồ Tùng Mậu, Từ Liêm 33m2 giá 8.2 tỷ",8000.0,33.0,242.4,"Bắc Từ Liêm, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:12.594728
+Nhadat247_ci38,"Bán nhà 50m2 -  mặt tiền Hoàng Diệu 2 Thủ Đức, sổ hồng riêng",6000.0,75.0,80.0,"Quận 9, ,, TP HCM",2.0,2.0,2025-10-22 22:09:12.594901
+Nhadat247_ci38,"Chính chủ bán đất thổ + vườn Đường Rạch Cát,Lương Bình, Bến Lức, Long An",3000.0,560.0,5.4,"Huyện Bến Lức, ,, Long An",,,2025-10-22 22:09:12.595057
+Nhadat247_ci38,HÀNG HIẾM - NHÀ 4 TẦNG HẺM XE TẢI - NGANG KHỦNG 5.5M - HIỆP THÀNH,5000.0,50.0,100.0,"Quận 12, ,, TP HCM",3.0,2.0,2025-10-22 22:09:12.595230
+Nhadat247_ci38,GẦN 10TỶ- VÕ CHÍ CÔNG/ TÂY HỒ - NHÀ MỚI 40M2- 6 TẦNG THANG MÁY - 10M RA Ô TÔ - MỚI KÍNH KOONG,9000.0,40.0,225.0,"Tây Hồ, ,, Hà Nội",3.0,,2025-10-22 22:09:12.595398
+Nhadat247_ci38,"Bán đất tại nguyễn trung trực, Thị trấn Bến Lức, Huyện Bến Lức, Long An giá 12 Triệu",12.0,125.0,0.1,"Huyện Bến Lức, ,, Long An",,,2025-10-22 22:09:12.595553
+Nhadat247_ci38,🏡 CĂN NHÀ MƠ ƯỚC TẠI Q12 - CHỈ 6.78 T! 🔥,6000.0,54.0,111.1,"Quận 12, ,, TP HCM",4.0,5.0,2025-10-22 22:09:12.595721
+Nhadat247_ci38,"🌟 SIÊU PHẨM MẶT TIỀN LƯU QUANG VŨ – GẦN CHỢ KHÁI TÂY – GIÁ CHỈ 5,1 TỶ!",5000.0,100.0,50.0,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",,,2025-10-22 22:09:12.595888
+Nhadat247_ci38,"HIẾM NGANG LỚN 8M*10M - BÁN CHDV 6 TẦNG THANG MÁY ĐƯỜNG LÊ THÁNH TÔN, P.BẾN NGHÉ, QUẬN 1",28000.0,74.0,378.4,"Quận 1, ,, TP HCM",,,2025-10-22 22:09:12.596204
+Nhadat247_ci38,Sun Valley Thiên Đường nghĩ Dưỡng Bảo Lộc Lâm Đồng,3000.0,300.0,10.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:12.596354
+Nhadat247_ci38,2PN2WC - 67m2 - Giá 3.75 tỷ bao thuế phí - Đủ nội thất - Q7 Riverside,3000.0,66.0,45.5,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:09:12.596521
+Nhadat247_ci38,"LIỀN KỀ GÓC ĐỐI DIỆN VỊNH BIỂN BỐN MÙA – KẾ CẬN THE VENICE - VĂN GIANG, HƯNG YÊN",27000.0,491.0,55.0,"Huyện Văn Giang, ,, Hưng Yên",,,2025-10-22 22:09:12.596669
+Nhadat247_ci38,"CĂN HỘ TOÀ B6B KĐT NAM TRUNG YÊN, CẦU GIẤY: 6.15 TỶ - 75M2 - 3 NGỦ - 2VS - SỔ ĐỔ",6000.0,75.0,80.0,"Cầu Giấy, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:12.596837
+Nhadat247_ci38,CẦN BÁN NHÀ 2 TẦNG MẶT TIỀN HUY CẬN – TRUNG TÂM QUẬN HẢI CHÂU,11000.0,143.0,76.9,"Quận Hải Châu, ,, Đà Nẵng",4.0,1.0,2025-10-22 22:09:12.597002
+Nhadat247_ci38,"Bán nhà phố Hoàng Quốc Việt 51m2 x 5 tầng, ô tô đỗ cửa, sổ đỏ chính chủ, 20.x tỷ",21000.0,51.0,411.8,"Cầu Giấy, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:12.597168
+Nhadat247_ci38,"Bán Nhà hẻm 6m đường HàHuy Giáp phường THẠNH LỘC Q12.DT 71m2 💵 5,2tỷ.",5000.0,71.0,70.4,"Quận 12, ,, TP HCM",3.0,6.0,2025-10-22 22:09:12.597332
+Nhadat247_ci38,"Bán nhà Hoàng Quốc Việt, 55m2 x 5 tầng, Thang máy. Ô tô vào nhà, 20.x tỷ",20000.0,55.0,363.6,"Cầu Giấy, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:12.597494
+Nhadat247_ci38,"🚗 Bán Nhà đường Âu Dương Lân, Hẻm Xe Hơi P3, Q8 - Giá Mềm Chỉ 4,75 Tỷ 💰",4000.0,38.0,105.3,"Quận 8, ,, TP HCM",2.0,2.0,2025-10-22 22:09:15.725856
+Nhadat247_ci38,"🌟 TẠI SAO NÊN CHỌN DỰ ÁN CĂN HỘ SKYZEN ĐỂ ĐẦU TƯ -"" GIÁ CHỈ TỪ 1,5 TỶ/CĂN - TT 375 TRIỆU NHẬN NHÀ",1000.0,1.0,1000.0,"Thị xã Dĩ An, ,, Bình Dương",,1.0,2025-10-22 22:09:15.726036
+Nhadat247_ci38,"🔥 BÁN ĐẤT VIEW ĐẸP - CÁN TỶ, QUẢN BẠ, HÀ GIANG 🔥",2000.0,3.0,666.7,"Huyện Quản Bạ, ,, Hà Giang",,,2025-10-22 22:09:15.726542
+Nhadat247_ci38,"HIẾM - MẶT TIỀN PHAN VĂN HỚN QUẬN 12, NGANG GẦN 5M, 115M2, 3 PN",14000.0,115.0,121.7,"Quận 12, ,, TP HCM",3.0,,2025-10-22 22:09:15.726703
+Nhadat247_ci38,"MẶT TIỀN KINH DOANH PHAN VĂN HỚN 4 TẦNG, 4,5 x 20 NỞ HẬU, NHỈNH 12🧄",12000.0,90.0,133.3,"Quận 12, ,, TP HCM",4.0,,2025-10-22 22:09:15.726871
+Nhadat247_ci38,CHÍNH CHỦ MAI DỊCH - CẦU GIẤY- 38M2-6 TẦNG THANG MÁY- NHỈNH 10đ - Ô TÔ ĐỖ CỔNG,10000.0,38.0,263.2,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:15.727035
+Nhadat247_ci38,"Bán nhà mặt phố Trần Đăng Ninh 45 m x 4T, vỉa hè ô tô tránh kinh doanh, chỉ nhỉnh 12 tỷ",12000.0,45.0,266.7,"Hà Đông, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:15.727206
+Nhadat247_ci38,"Cực hiếm Kim Giang - 20m ô tô - DT 66m2, giá đầu tư chỉ 10.8 tỷ.",10000.0,66.0,151.5,"Hoàng Mai, ,, Hà Nội",3.0,,2025-10-22 22:09:15.727543
+Nhadat247_ci38,Chính Chủ Bán Nhà MAI DỊCH/Cầu Giấy 38m2 6 Tầng Thang Máy Xây Mới Ô Tô Đỗ Cổng Hơn 10 Tỷ,10000.0,38.0,263.2,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:15.727715
+Nhadat247_ci38,"BÁN NHÀ 3 TẦNG ĐẸP - THỚI AN 16, QUẬN 12 –  TPHCM- GẦN CV PHẦN MỀM QUANG TRUNG, LÊ VĂN KHƯƠNG",5000.0,82.0,61.0,"Quận 12, ,, TP HCM",1.0,1.0,2025-10-22 22:09:15.728036
+Nhadat247_ci38,BÁN NHÀ 150M2 4 TẦNG 4 BÙI VĂN BA QUẬN 7 -11 TỶ,11000.0,150.0,73.3,"Quận 7, ,, TP HCM",4.0,3.0,2025-10-22 22:09:15.728390
+Nhadat247_ci38,Nhà Thạch Bàn tuyệt đẹp 20m ra mặt phố 45m2 4 tầng 8.7 tỷ,8000.0,45.0,177.8,"Long Biên, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:15.728951
+Nhadat247_ci38,66.8.4. Ngọc Thụy. 34 6 3.5 9.8 tỷ,9000.0,34.0,264.7,"Long Biên, ,, Hà Nội",3.0,5.0,2025-10-22 22:09:15.729139
+Nhadat247_ci38,"CẦN BÁN NHÀ 37M2, 5T, 9.99 TỶ TẠI KHU VỰC CẦU GIẤY, NGÕ THÔNG Ô TÔ, KINH DOANH ĐỈNH, FULL NỘI THẤT",9000.0,37.0,243.2,"Cầu Giấy, ,, Hà Nội",6.0,6.0,2025-10-22 22:09:15.729306
+Nhadat247_ci38,"Nhà ngang 5m, hẻm xe hơi Đỗ Xuân Hợp, Sổ vuông vức, không lỗi phong thủy nhỏ hơn 4 tỷ",3000.0,37.0,81.1,"Quận 9, ,, TP HCM",2.0,2.0,2025-10-22 22:09:15.729472
+Nhadat247_ci38,"🌟 SIÊU PHẨM ĐẤT TRUNG TÂM HÒA THỌ ĐÔNG – GIÁ CHỈ 2,8 TỶ!",2000.0,61.0,32.8,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:15.729616
+Nhadat247_ci38,"Bán nhà Khu Tân Hương, Tân Phú - 78m2, A4, Hẻm 8m xe tải",8000.0,78.0,102.6,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:09:15.729774
+Nhadat247_ci38,"BÁN NHÀ 3 MẶT TIỀN 25M ĐƯỜNG XÓM CHIẾU, QUẬN 4 - ĐÓN ĐẦU TIỀM NĂNG DỰ ÁN CẢNG NGUYỄN TẤT THÀNH",75000.0,446.0,168.2,"Quận 4, ,, TP HCM",,,2025-10-22 22:09:15.730168
+Nhadat247_ci38,Không gian sống 5 sao – Đặc quyền chỉ dành cho 82 chủ nhân tinh hoa,11000.0,90.0,122.2,"Quận 5, ,, TP HCM",2.0,2.0,2025-10-22 22:09:15.730341
+Nhadat247_ci38,4 TỶ 350- BÁN NHÀ CMT8 QUẬN 10 – XE HƠI TỚI TẬN CỬA - DÒNG TIỀN HƠN 200 TRIỆU.VŨ 0933910039,43000.0,28.0,1535.7,"Quận 10, ,, TP HCM",2.0,,2025-10-22 22:09:15.730519
+Nhadat247_ci38,SIÊU PHẨM NGHĨA ĐÔ- NGÕ BA GÁC ĐUA - 1 NGOẶT ĐẾN NHÀ - HX KĐT NAM CƯỜNG - Ở HOẶC CHO THUÊ ĐỀU CHẤT,7000.0,37.0,189.2,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:15.730682
+Nhadat247_ci38,Chính Chủ Bán Nhà Cầu Giấy 38m2 6 Tầng Thang Máy Xây Mới Ô Tô Đỗ Cổng Hơn 10 Tỷ,10000.0,38.0,263.2,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:15.730848
+Nhadat247_ci38,PHỐ VIP TĂNG THIẾT GIÁP- DT 45M2 x 7 TẦNG THANG MÁY- Ô TÔ VÀO NHÀ- MỚI TINH- 10M MẶT PHỐ,14000.0,45.0,311.1,"Bắc Từ Liêm, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:15.731030
+Nhadat247_ci38,Căn góc 73m2 - 2PN2WC - Giá 4.2 tỷ - View 3 mặt  - Q7 Riverside,4000.0,70.0,57.1,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:09:15.731189
+Nhadat247_ci38,SIÊU PHẨM 2 MẶT TIỀN TRUNG TÂM Q 2 CŨ - TP HCM,15000.0,117.0,128.2,"Quận 2, ,, TP HCM",5.0,6.0,2025-10-22 22:09:15.731352
+Nhadat247_ci38,CẦN TIỀN BÁN GẤP – NHÀ 2 MẶT TIỀN KINH DOANH VỊ TRÍ  ĐẸP TRUNG TÂM ĐÀ LẠT,25000.0,152.0,164.5,"Thành phố Đà Lạt, ,, Lâm Đồng",14.0,15.0,2025-10-22 22:09:15.731575
+Nhadat247_ci38,"Siêu Cực Phẩm Mặt Phố Tô Vĩnh Diện, Quận Thanh Xuân, DT 113m2 x 9 Tầng, Thang Máy.",71000.0,113.0,628.3,"Thanh Xuân, ,, Hà Nội",4.0,8.0,2025-10-22 22:09:18.530675
+Nhadat247_ci38,CĂN HỘ CAO CẤP HAPPY ONE MORI – TRUNG TÂM LÁI THIÊU,1000.0,55.0,18.2,"Thị xã Thuận An, ,, Bình Dương",1.0,1.0,2025-10-22 22:09:18.530858
+Nhadat247_ci38,CẦN BÁN NHÀ KIỆT TIỂU LA – HÒA CƯỜNG BẮC – HẢI CHÂU – TRUNG TÂM ĐÀ NẴNG,5000.0,52.0,96.2,"Quận Hải Châu, ,, Đà Nẵng",4.0,3.0,2025-10-22 22:09:18.531024
+Nhadat247_ci38,"Bán đất dịch vụ 4,5 ha Vân Canh – vị trí vàng, hạ tầng hoàn thiện, đầu tư sinh lời cao",9000.0,50.0,180.0,"Huyện Hoài Đức, ,, Hà Nội",,,2025-10-22 22:09:18.531174
+Nhadat247_ci38,"SkyZen – Căn hộ cao cấp mặt tiền QL1A, liền kề Phạm Văn Đồng & Thủ Đức. 65 tiện ích chuẩn resort,",1000.0,31.0,32.3,"Thị xã Dĩ An, ,, Bình Dương",1.0,1.0,2025-10-22 22:09:18.531344
+Nhadat247_ci38,"SIÊU PHẨM NHỈNH 4 TỶ XÍU, NHÀ 60M² (5x13M) 2 TẦNG BTCT – CÁCH MẠNG TÂN PHÚ, NHỈNH 60TR/M²!",4000.0,60.0,66.7,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:09:18.531507
+Nhadat247_ci38,căn nhà 56M² HẺM XE HƠI – 4 LẦU KHU VIP NƠ TRANG LONG – giá bán 10.679 TỶ,10000.0,56.0,178.6,"Quận Phú Nhuận, ,, TP HCM",4.0,,2025-10-22 22:09:18.531659
+Nhadat247_ci38,"BÁN NHÀ 5 TẦNG 2 MẶT THOÁNG – TRUNG TÂM VCN PHƯỚC HẢI – GIÁ CHỈ 4,5 TỶ (CHỦ NGỢP GIẢM SÂU)",4000.0,60.0,66.7,"Thành phố Nha Trang, ,, Khánh Hòa",5.0,5.0,2025-10-22 22:09:18.531821
+Nhadat247_ci38,KHU VIP TÂN PHÚ - ĐƯỜNG NHỰA 16 MÉT CÓ LỀ ĐƯỜNG - NHÀ 2 MT - 4 TẦNG BTCT - 59 M2 - CHỈ NHỈNH 9 TỶ,96000.0,60.0,1600.0,"Quận Tân Phú, ,, TP HCM",5.0,4.0,2025-10-22 22:09:18.531990
+Nhadat247_ci38,🔥 SIÊU CHÍNH SÁCH THÁNG 10 – SỞ HỮU CĂN HỘ CIELO CHƯA BAO GIỜ DỄ HƠN! 🔥,1000.0,50.0,20.0,"Huyện Bến Lức, ,, Long An",2.0,2.0,2025-10-22 22:09:18.532177
+Nhadat247_ci38,"Nhưng ai làm được đều là người chăm chỉ, kiên trì, và chắc chắn sẽ CHỐT!",5000.0,80.0,62.5,"Quận Hải Châu, ,, Đà Nẵng",3.0,2.0,2025-10-22 22:09:18.532495
+Nhadat247_ci38,Nhà Lĩnh Nam ô tô tránh thang máy kinh doanh đỉnh 38m2 6 tầng12.5 tỷ,12000.0,38.0,315.8,"Hoàng Mai, ,, Hà Nội",,,2025-10-22 22:09:18.532652
+Nhadat247_ci38,Nhà Mới PHÚC LỢI - LONG BIÊN 5TẦNG - MẶT TIỀN RỘNG - NỞ HẬU ĐẸP,5000.0,30.0,166.7,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:18.532817
+Nhadat247_ci38,264.88.2C Ngọc Thụy. 32 4 4 11.7 tỷ,11000.0,32.0,343.8,"Long Biên, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:18.532981
+Nhadat247_ci38,"CẦN BÁN NHÀ 39M2, 5T THANG MÁY,  8.85 TỶ TẠI TỨ LIÊN - TÂY HỒ, NHÀ ĐẸP, MỚI XÂY, Ở NGAY.",8000.0,39.0,205.1,"Tây Hồ, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:18.533143
+Nhadat247_ci38,NHÀ BÁN LÔ ĐẤT KHỦNG 420M2 - ĐƯỜNG NAM TRUNG HÀNH - HẢI AN - HẢI PHÒNG,22000.0,280.0,78.6,"Quận Hải An, ,, Hải Phòng",,,2025-10-22 22:09:18.533286
+Nhadat247_ci38,"BÁN 9 HÉC CAO SU & ĐIỀU – THỰC TẾ GẦN 10 HÉC – BÙ ĐĂNG, BP, 5,8 TỶ",5000.0,100.0,50.0,"Huyện Bù Đăng, ,, Bình Phước",,,2025-10-22 22:09:18.533436
+Nhadat247_ci38,Bán nhà 5 tầng số 18 ngõ 107 đường An Dương Vương,7000.0,30.0,233.3,"Tây Hồ, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:18.533594
+Nhadat247_ci38,Nhà Cổ Linh Thạch Bàn ô tô đỗ cổng thang máy full nội thất 38m2 5 tầng mặt tiền 4.2m 8.1 tỷ,8000.0,38.0,210.5,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:18.533741
+Nhadat247_ci38,"bán nhà cấp 4, Bình Tân, sg",15000.0,89.0,168.5,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:18.533903
+Nhadat247_ci38,Bán Tòa nhà CHDV 30P đường Phan Văn Hớn Q.12 (5.3x33m) 6 tầng,20000.0,170.0,117.6,"Quận 12, ,, TP HCM",,,2025-10-22 22:09:18.534047
+Nhadat247_ci38,BÁN ĐẤT RỘNG HỢP MỞ QUÁN,21000.0,7.0,3000.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:09:18.534194
+Nhadat247_ci38,MUA BÁN NHÀ PHỐ TẠI KHÁNH HOÀ,3000.0,60.0,50.0,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,3.0,2025-10-22 22:09:18.534361
+Nhadat247_ci38,"CC bán nhà bên chẵn phố Bạch Đằng, 45m2x 3 tầng, 4 ngủ, 25m ra mặt phố, 8.x tỷ",8000.0,45.0,177.8,"Hoàn Kiếm, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:18.534517
+Nhadat247_ci38,"CẦN BÁN NHÀ NGAY TRUNG TÂM THÀNH PHỐ NHA TRANG, KHÁNH HOÀ",3000.0,60.0,50.0,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,3.0,2025-10-22 22:09:18.534674
+Nhadat247_ci38,"Bán tòa nhà dòng tiền 720tr/năm, gồm 15p cho thuê mỗi tháng thu nhập 60tr. ( lãi suất ~ 5.3% / năm)",13000.0,61.0,213.1,"Hoàng Mai, ,, Hà Nội",15.0,17.0,2025-10-22 22:09:18.534837
+Nhadat247_ci38,344.18.6 Ngọc Thụy. 36 Đất 4 8.6 tỷ,8000.0,36.0,222.2,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:18.535762
+Nhadat247_ci38,đất mặt tiền đường Phong Châu,21000.0,70.0,300.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:09:18.536161
+Nhadat247_ci38,"Bán đất tặng nhà Nguyễn Duy Hiệu – 90m², trung tâm Sơn Trà, gần biển Mỹ Khê – giá 8.5 tỷ",8000.0,90.0,88.9,"Quận Sơn Trà, ,, Đà Nẵng",1.0,1.0,2025-10-22 22:09:20.710519
+Nhadat247_ci38,"Nhà 3 tầng Vĩnh Tân - Thanh Khê, trục 10m5 ngay Lê Đình Lý, Đông Bắc dân cư đông đúc kinh doanh",9000.0,74.0,121.6,"Quận Thanh Khê, ,, Đà Nẵng",3.0,,2025-10-22 22:09:20.710884
+Nhadat247_ci38,"Nhà 4 tầng, 1 xẹt Đỗ Xuân Hợp, Phước Long B (Q9 cũ), đối diện chợ, 4 phòng ngủ, nhỉnh 5 tỷ",5000.0,50.0,100.0,"Quận 9, ,, TP HCM",3.0,3.0,2025-10-22 22:09:20.711069
+Nhadat247_ci38,Căn hộ Happy One Mori Lái Thiêu 14 Thuận An,1000.0,35.0,28.6,"Thị xã Thuận An, ,, Bình Dương",1.0,1.0,2025-10-22 22:09:20.711249
+Nhadat247_ci38,"Bán Nhà Mặt Tiền hẻm đường Nguyễn Thị Tần P2 Q8 - Giá chỉ 7,18 Tỷ 💰",7000.0,54.0,129.6,"Quận 8, ,, TP HCM",4.0,2.0,2025-10-22 22:09:20.711428
+Nhadat247_ci38,"🌟 SIÊU PHẨM LÔ ĐÔI GÓC 2 MẶT TIỀN – TRẦN QUÝ HAI, CẨM LỆ – VỊ TRÍ VÀNG, GIÁ TỐT!",15000.0,248.0,60.5,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:20.711593
+Nhadat247_ci38,MẶT TIỀN KINH DOANH BUÔN BÁN - HƠN 3TỶ CHÚT - ĐƯỜNG RỘNG 10M THÔNG TỨ TRUNG - NGANG 3 DÀI 12 - NHÀ,3000.0,37.0,81.1,"Quận 12, ,, TP HCM",2.0,2.0,2025-10-22 22:09:20.711754
+Nhadat247_ci38,"NGUYỄN VĂN QUÁ, QUẬN 12 - 2,7 TỶ",2000.0,20.0,100.0,"Quận 12, ,, TP HCM",1.0,3.0,2025-10-22 22:09:20.711918
+Nhadat247_ci38,"CẦN BÁN NHÀ TẠI TRUNG TÂM CẦU GIẤY , 30 M2, 5T, 7.65 TỶ, NHÀ ĐẸP, Ở NGAY, FULL NỘI THẤT",7000.0,30.0,233.3,"Cầu Giấy, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:20.712100
+Nhadat247_ci38,BÁN ĐẤT XE HƠI ĐỖ CỬA - HUỲNH TẤN PHÁT - QUẬN 7. NGANG CHUẨN 5 M - CHỈ 5.8 tỷ,5000.0,51.0,98.0,"Quận 7, ,, TP HCM",1.0,4.0,2025-10-22 22:09:20.712256
+Nhadat247_ci38,"Bán gấp nhà mặt tiền trung tâm Hải Châu, đầy đủ công năng, nội thất xịn xò, sân thượng thoáng mát",5000.0,52.0,96.2,"Quận Hải Châu, ,, Đà Nẵng",4.0,4.0,2025-10-22 22:09:20.712409
+Nhadat247_ci38,CHÍNH CHỦ BÁN NHÀ ĐỊNH CƯ – GẦN GA T3 – HẺM XE HƠI – 61m² CHỈ 7.X TỶ (TL),7000.0,61.0,114.8,"Quận Tân Bình, ,, TP HCM",,,2025-10-22 22:09:20.712546
+Nhadat247_ci38,Bán Nhanh Căn Góc 3N Tầng Trung Siêu Đẹp Giá CĐT dự án TT Avio chỉ nhỉnh 3 tỷ,3000.0,81.0,37.0,"Thị xã Dĩ An, ,, Bình Dương",3.0,2.0,2025-10-22 22:09:20.712702
+Nhadat247_ci38,LÔ GÓC - Ô TÔ TRÁNH - 6 TẦNG THANG MÁY  - FULL NỘI THẤT - Ở HAY CHO THUÊ ĐỀU ĐỈNH.,15000.0,60.0,250.0,"Bắc Từ Liêm, ,, Hà Nội",8.0,9.0,2025-10-22 22:09:20.712860
+Nhadat247_ci38,"9.9 TỶ – NHÀ ĐẸP HIỆP NHẤT, XE HƠI VÀO TẬN NHÀ – KHU VIP ĐỆ NHẤT KHÁCH SẠN",9000.0,47.0,191.5,"Quận Tân Bình, ,, TP HCM",3.0,3.0,2025-10-22 22:09:20.713018
+Nhadat247_ci38,"Sun Nha Trang – Giá trị trường tồn, sở hữu lâu dài cùng thời gian",3000.0,50.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:09:20.713159
+Nhadat247_ci38,"Mặt Tiền KD Bác Ái, Khu Tân Thành, Tân Phú - 80m2, A4, 5 Tầng",12000.0,80.0,150.0,"Quận Tân Phú, ,, TP HCM",6.0,8.0,2025-10-22 22:09:20.713320
+Nhadat247_ci38,"Bán nhà ngõ 132 cầu giấy 59m x5 tầng giá 15,5 tỷ ,cách ô tô 20m",15000.0,60.0,250.0,"Cầu Giấy, ,, Hà Nội",4.0,,2025-10-22 22:09:20.713601
+Nhadat247_ci38,"Bán nhà HXH Ni Sư Huỳnh Liên, phường 10, Tân Bình - 3 tầng - 32m2 (3.1m x 11m) giá 4,35 tỷ TL",4000.0,32.0,125.0,"Quận Tân Bình, ,, TP HCM",3.0,2.0,2025-10-22 22:09:20.713752
+Nhadat247_ci38,Nhà 3.1*13m/1lầu hẻm thẳng 4m Bông Sao P5Q8,4000.0,40.0,100.0,"Quận 8, ,, TP HCM",2.0,1.0,2025-10-22 22:09:20.713903
+Nhadat247_ci38,"💸 Căn hộ SkyZen – Cơ hội đầu tư “vàng” ngay cửa ngõ Đông Sài Gòn, giá chỉ từ 1,5 tỷ",1000.0,31.0,32.3,"Thị xã Dĩ An, ,, Bình Dương",1.0,1.0,2025-10-22 22:09:20.714070
+Nhadat247_ci38,"Căn hộ La Pura mặt tiền Quốc Lộ 13 thi công 3 ca mỗi ngày, pháp lý hoàn chỉnh chỉ từ hơn 3 tỷ/căn",3000.0,66.0,45.5,"Thị xã Thuận An, ,, Bình Dương",,,2025-10-22 22:09:20.714225
+Nhadat247_ci38,Chỉ từ 350 triệu sở hữu ngay đất nền Thành phố Hồ Chí Minh - Sổ hồng giao ngay,1000.0,95.0,10.5,"Huyện Bàu Bàng, ,, Bình Dương",,,2025-10-22 22:09:20.714364
+Nhadat247_ci38,2PN2WC - 67m2 - Bán 3.65 tỷ - Tầng 14 - View nội khu - Q7 Riverside,3000.0,66.0,45.5,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:09:20.714512
+Nhadat247_ci38,"Bán nhà 3 tầng Phước Long A, Hẻm 6m thông, Ở ngay hoặc khai thác cho thuê ổn định",7000.0,60.0,116.7,"Quận 9, ,, TP HCM",3.0,3.0,2025-10-22 22:09:20.714666
+Nhadat247_ci38,"CĂN HỘ DỊCH VỤ 33 PHÒNG,THU NHẬP 95TR/TH, DT SÀN TỚI 900M2 PHÒNG ĐẦY ĐỦ NỘI THÁT.",22000.0,190.0,115.8,"Thành phố Thủ Đức, ,, TP HCM",4.0,4.0,2025-10-22 22:09:20.714820
+Nhadat247_ci38,BÌNH TÂN - BÌNH TRỊ ĐÔNG - 2 TẦNG - 52M2 - 3 TỶ 5,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:20.714967
+Nhadat247_ci38,"NHÀ 2 TẦNG – 2 MẶT KIỆT THOÁNG – PHỐ TÂY CHÂU THỊ VĨNH TẾ giá chỉ 5,1 tỷ",5000.0,56.0,89.3,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",,,2025-10-22 22:09:20.715111
+Nhadat247_ci38,"Bán đất dịch vụ Tây Tựu Bắc Từ Liêm, hạ tầng hoàn thiện, pháp lý sổ đỏ",165000.0,80.0,2062.5,"Bắc Từ Liêm, ,, Hà Nội",,,2025-10-22 22:09:24.695238
+Nhadat247_ci38,"13,999 TỶ: BÁN NHÀ MẶT TIỀN CHỢ TRUNG TÂM QUẬN 10 - NGANG 5M- 3 TẦNG 228M2- BDS ĐẦU TƯ VŨ:",13000.0,76.0,171.1,"Quận 10, ,, TP HCM",4.0,,2025-10-22 22:09:24.695415
+Nhadat247_ci38,"BÁN ĐẤT MẶT TIỀN KÊNH 8 – XÃ BÌNH LỢI, BÌNH CHÁNH",7000.0,2.0,3500.0,"Huyện Bình Chánh, ,, TP HCM",,,2025-10-22 22:09:24.695611
+Nhadat247_ci38,"CẦN BÁN ĐẤT  – GÓC 2 MẶT TIỀN LÊ NGÂN – BÃI SẬY 7 TẦNG, TRUNG TÂM KHUÊ TRUNG - TP. ĐÀ NẴNG",14000.0,189.0,74.1,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:24.695810
+Nhadat247_ci38,BÁN NHÀ MẶT TIỀN KINH DOANH TÙNG THIỆN VƯƠNG,12000.0,35.0,342.9,"Quận 8, ,, TP HCM",4.0,4.0,2025-10-22 22:09:24.695984
+Nhadat247_ci38,"Bán Nhà Vũ Tông Phan, Quận Thanh Xuân, 54m x  4 Tầng, MT 5m. Chỉ 13,8 Tỷ",13000.0,54.0,240.7,"Thanh Xuân, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:24.696147
+Nhadat247_ci38,🌟 KIỀU BY KITA – BIỂU TƯỢNG MỚI CỦA GIỚI THƯỢNG LƯU QUẬN 5 🌟,11000.0,90.0,122.2,"Quận 5, ,, TP HCM",,,2025-10-22 22:09:24.696290
+Nhadat247_ci38,"Bán đất gần đường Trần Văn Ngàn, xã Hướng Thọ Phú, Tân An Long An, SHR - giá 500tr",500.0,130.0,3.8,"Thành phố Tân An, ,, Long An",,,2025-10-22 22:09:24.696437
+Nhadat247_ci38,Bán nhà hxh 3 lầu phú nhuận 3 ti,2000.0,17.0,117.6,"Quận Phú Nhuận, ,, TP HCM",2.0,2.0,2025-10-22 22:09:24.696598
+Nhadat247_ci38,Nhà Thạch Bàn gara ô tô dân xây 50m2 4 tầng mặt tiền 4.5m 9.4 tỷ,9000.0,50.0,180.0,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:24.696742
+Nhadat247_ci38,"BÁN GẤP NHÀ PHÚ THƯỢNG - AN DƯƠNG VƯƠNG - DT 33m2x6T - GIÁ 7,1 TỶ",7000.0,33.0,212.1,"Tây Hồ, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:24.696904
+Nhadat247_ci38,BÁN NHÀ 5 TẦNG ĐỐI DIỆN TRƯỜNG HUỲNH VĂN NGHỆ - SẦM UẤT GÒ VẤP - 9.5 TỶ,9000.0,60.0,150.0,"Quận Gò Vấp, ,, TP HCM",4.0,5.0,2025-10-22 22:09:24.697065
+Nhadat247_ci38,"CẦN BÁN CĂN NHÀ HÀNG KHỦNG CẦU GIẤY, 91M2, 9T THANG MÁY, 40.3 TỶ, NGÕ THÔNG Ô TÔ, KINH DOANH VP",40000.0,91.0,439.6,"Cầu Giấy, ,, Hà Nội",20.0,20.0,2025-10-22 22:09:24.697230
+Nhadat247_ci38,Bán Đất 2 mặt Tiền Ngay Bến Xe Trung Tâm Đà Nẵng DT: 97m2 chiều ngang lên đến 20m,7000.0,97.0,72.2,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:24.697389
+Nhadat247_ci38,"căn nhà mơ ước 100m2 1 tầng hiệp thành 45 q12, sổ hồng, chỉ 6.3 tỷ",6000.0,100.0,60.0,"Quận 12, ,, TP HCM",2.0,2.0,2025-10-22 22:09:24.697651
+Nhadat247_ci38,SỞ HỮU LÂU DÀI – SỐNG TRỌN GIÁ TRỊ CÙNG SUN NHA TRANG,3000.0,50.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:09:24.697826
+Nhadat247_ci38,"NHÀ GÁC LỬNG KIỆT 3 M TÔN ĐẢN - LÔ GÓC, THOÁNG MÁT",4000.0,89.0,44.9,"Quận Cẩm Lệ, ,, Đà Nẵng",4.0,,2025-10-22 22:09:24.698315
+Nhadat247_ci38,Bán lô đất khuyến mãi ngôi nhà cấp 4 cũ Vị trí Tân Thới nhất Q12,14000.0,120.0,116.7,"Quận 12, ,, TP HCM",1.0,,2025-10-22 22:09:24.698898
+Nhadat247_ci38,"🌿 BÁN LÔ ĐẤT ĐẸP – Ô TÔ ĐỖ CỬA – KHU DÂN TRÍ CAO BẮC BIÊN, LONG BIÊN 🌿",5000.0,54.0,92.6,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:24.699689
+Nhadat247_ci38,CẦN BÁN NHÀ 3 TẦNG MẶT TIỀN MAI LÃO BẠNG –ĐÀ NẴNG - KHÔNG GIAN SỐNG ĐẲNG CẤP,10000.0,113.0,88.5,"Quận Hải Châu, ,, Đà Nẵng",3.0,4.0,2025-10-22 22:09:24.699994
+Nhadat247_ci38,"Bán nhà Khu Sơn Kỳ, Tân Phú - 90m2, Ngang 5m, 3T - Hẻm 5m xe tải thông",10000.0,90.0,111.1,"Quận Tân Phú, ,, TP HCM",4.0,5.0,2025-10-22 22:09:24.700179
+Nhadat247_ci38,NHÀ ĐẸP PHỐ TRẠM 41m 7TẦNG - 3 THOÁNG - GARA Ô TÔ - THANG MÁY - NGÕ THÔNG,12000.0,41.0,292.7,"Long Biên, ,, Hà Nội",4.0,6.0,2025-10-22 22:09:24.700347
+Nhadat247_ci38,Bán 9.280m² (300m² thổ cư) 98m MT QL56 KCN Sonadezi TP Bà Rịa – giá chỉ 5 triệu/m²,4000.0,9.0,444.4,"Thành phố Bà Rịa, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:09:24.700495
+Nhadat247_ci38,"Bán đất mặt ngõ phố Việt Hưng – 60m², mặt tiền 4m nở hậu, ô tô vào nhà, vị trí siêu đẹp",13000.0,60.0,216.7,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:24.700641
+Nhadat247_ci38,CĂN HỘ CAO CẤP TẠI KĐT HỖN HỢP NHA TRANG - ĐẢO THƯƠNG ĐƯỜNG,50000.0,90.0,555.6,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,3.0,2025-10-22 22:09:24.700802
+Nhadat247_ci38,"Bán Đất KDC An Nhiên, Huỳnh Châu Sổ, P6 Tân An. SHR, Giá 1 tỷ 150 - Kế AEON Mall",1000.0,96.0,10.4,"Thành phố Tân An, ,, Long An",,,2025-10-22 22:09:24.700949
+Nhadat247_ci38,Nhà 5 tầng còn mới đường Bùi Thế Mỹ P10 Quận Tân Bình,4000.0,31.0,129.0,"Quận Tân Bình, ,, TP HCM",3.0,4.0,2025-10-22 22:09:24.701121
+Nhadat247_ci38,"Nhà mặt tiền Chương Dương, ngay ngã 4 Thủ Đức. DT 8x27. Đang cho thuê 60tr/tháng",29000.0,220.0,131.8,"Thành phố Thủ Đức, ,, TP HCM",4.0,4.0,2025-10-22 22:09:24.701281
+Nhadat247_ci38,"MỘT CĂN NEWTOWN DIAMOND ĐÀ NẴNG DUY NHẤT VIEW BIÊN CHỈ VỚI 2,9 TỶ",2000.0,1.0,2000.0,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",2.0,,2025-10-22 22:09:24.701434
+Nhadat247_ci38,Tạo tài khoản hàng loạt trên nhiều website rao vặt mà không cần thao tác thủ công,5000.0,80.0,62.5,"Quận 6, ,, TP HCM",2.0,2.0,2025-10-22 22:09:24.701604
+Nhadat247_ci38,"Mua bán đất dịch vụ Tây Tựu, giao dịch thủ tục nhanh gọn. LH: 0986 866 790",5000.0,80.0,62.5,"Bắc Từ Liêm, ,, Hà Nội",,,2025-10-22 22:09:26.877623
+Nhadat247_ci38,CHÍNH CHỦ CẦN BÁN LÔ ĐẤT MẶT TIỀN - THANH AN - HỚN QUẢN - BÌNH PHƯỚC,590000.0,413.0,1428.6,"Huyện Hớn Quản, ,, Bình Phước",,,2025-10-22 22:09:26.877879
+Nhadat247_ci38,"Tự động hóa Phần mềm phù hợp cho môi giới cá nhân, nhóm hoặc cả sàn giao dịch quy mô lớn.",5000.0,80.0,62.5,"Quận 8, ,, TP HCM",2.0,2.0,2025-10-22 22:09:26.878285
+Nhadat247_ci38,CHUẨN BỊ RA MẮT DỰ ÁN KĐT HỖN HỢP TẠI THÀNH PHỐ NHA TRANG,100000.0,150.0,666.7,"Thành phố Nha Trang, ,, Khánh Hòa",,5.0,2025-10-22 22:09:26.878470
+Nhadat247_ci38,"🌟 NHÀ MỚI 7M5 HÒA XUÂN - 3 TẦNG, KẸP CỐNG, KINH DOANH - CHỈ 7,8 TỶ",7000.0,100.0,70.0,"Quận Cẩm Lệ, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:09:26.878673
+Nhadat247_ci38,Nhà Vương Thừa Vũ ô tô đỗ cổng 82m2 4 tầng 11.95 tỷ,11000.0,82.0,134.1,"Thanh Xuân, ,, Hà Nội",5.0,4.0,2025-10-22 22:09:26.878884
+Nhadat247_ci38,Chủ thiện chí bán lô đất đường Bùi Kỷ 95m2 gần Đh Ngoại ngữ Đà Nẵng,7000.0,95.0,73.7,"Quận Cẩm Lệ, ,, Đà Nẵng",4.0,4.0,2025-10-22 22:09:26.879061
+Nhadat247_ci38,"CẦN BÁN NHÀ 37M2, 4T, MT 7M, 9.45 TỶ TẠI HỒ TÙNG MẬU, NHÀ ĐẸP Ở NGAY.",9000.0,37.0,243.2,"Bắc Từ Liêm, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:26.879521
+Nhadat247_ci38,Bán lô góc hai mặt Thành Thái - Khuê Trung - Cẩm Lệ,12000.0,122.0,98.4,"Quận Cẩm Lệ, ,, Đà Nẵng",1.0,,2025-10-22 22:09:26.879944
+Nhadat247_ci38,• Ô TÔ QUA NHÀ • 6 TẦNG THANG MÁY • BẮC TỪ LIÊM,5000.0,30.0,166.7,"Bắc Từ Liêm, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:26.880101
+Nhadat247_ci38,"Chính chủ bán đất tại La gián, Cổ đông, sơn tây 100m2 MT 5.50m giá FO cho nhà đầu tư.",3000.0,100.0,30.0,"Thị xã Sơn Tây, ,, Hà Nội",,,2025-10-22 22:09:26.880240
+Nhadat247_ci38,"Bán nhà Tân Kỳ Tân Quý, Tân Phú - 64m2, A4 - Hẻm 6m thông xe tải",7000.0,64.0,109.4,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:09:26.880391
+Nhadat247_ci38,"Bán Nhà Riêng Mặt Tiền Thụt Bùi Đình Túy - Bình Thạnh - Dt 3,2 x 6,5 - Chỉ  5,55 Tỷ",5000.0,19.0,263.2,"Quận Bình Thạnh, ,, TP HCM",2.0,3.0,2025-10-22 22:09:26.880557
+Nhadat247_ci38,BÁN NHÀ SÁT MẶT TIỀN - QUẬN BÌNH TÂN,6000.0,60.0,100.0,"Quận Bình Tân, ,, TP HCM",3.0,3.0,2025-10-22 22:09:26.880717
+Nhadat247_ci38,BÁN NHÀ - KHU TÊN LỬA PHƯỜNG BTĐB BÌNH TÂN,7000.0,532.0,13.2,"Quận Bình Tân, ,, TP HCM",2.0,,2025-10-22 22:09:26.880860
+Nhadat247_ci38,VỊ TRÍ CỰC ĐẸP- TRUNG TÂM CẦU GIẤY - NGÕ THÔNG SANG TRUNG KÍNH - TRƯỚC NHÀ RỘNG THOÁNG SÁNG-GIAO,9000.0,38.0,236.8,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:26.881018
+Nhadat247_ci38,"Giữ lại một phần Nha Trang – cho riêng mình, mãi mãi",3000.0,50.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:09:26.881156
+Nhadat247_ci38,"Bán đất thôn Cam, Cổ Bi, Gia Lâm – vị trí đắc địa, gần trung tâm hành chính, hồ và công viên",3000.0,39.0,76.9,"Huyện Gia Lâm, ,, Hà Nội",,,2025-10-22 22:09:26.881302
+Nhadat247_ci38,Bán lô đất Mặt tiền số 79 - Quận 7 - 78m2 - Giá 15.5 Tỷ,15000.0,78.0,192.3,"Quận 7, ,, TP HCM",1.0,1.0,2025-10-22 22:09:26.881576
+Nhadat247_ci38,🔥 HÀNG HIẾM TRUNG TÂM ĐỐNG ĐA – NHÀ ĐẸP 8 TẦNG CÓ THANG MÁY – KINH DOANH DÒNG TIỀN 90TR/THÁNG 🔥,80000.0,97.0,824.7,"Đống Đa, ,, Hà Nội",4.0,6.0,2025-10-22 22:09:26.881727
+Nhadat247_ci38,"Đất MT đường ĐT 830 dt 351m2 Long Định, Cần Đước - Gần KCN Thuận Đạo, Giá 4 tỷ 250",4000.0,351.0,11.4,"Huyện Cần Đước, ,, Long An",,,2025-10-22 22:09:26.881881
+Nhadat247_ci38,Nhà HXH Bình Hưng Hòa B – 4x13m – Giá chỉ 3.39 tỷ,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:26.882034
+Nhadat247_ci38,BÁN NHÀ TRÂU QUỲ 33m 3TẦNG - THIẾT KẾ HIỆN ĐẠI - ĐẦY ĐỦ NỘI THẤT,5000.0,33.0,151.5,"Huyện Gia Lâm, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:26.882188
+Nhadat247_ci38,"Chính chủ cần bán lô đất đường Sơn Thuỷ Đông 1, Khuê Mỹ Ngũ Hành Sơn giá đầu tư,",6000.0,90.0,66.7,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",,,2025-10-22 22:09:26.882353
+Nhadat247_ci38,"TL2 Sông Cầu, Khánh Vĩnh, Khánh Hòa farm có sẵn nhà kiên cố, nhà mặt tiền",3000.0,2.0,1500.0,"Huyện Khánh Vĩnh, ,, Khánh Hòa",4.0,1.0,2025-10-22 22:09:26.882502
+Nhadat247_ci38,"Sông Cầu, Khánh Vĩnh, Khánh Hòa farm có sẵn nhà kiên cố, mặt tiền TL2",3000.0,2.0,1500.0,"Huyện Khánh Vĩnh, ,, Khánh Hòa",4.0,1.0,2025-10-22 22:09:26.882655
+Nhadat247_ci38,"Nhà vườn Sông Cầu, Khánh Vĩnh, Khánh Hòa",3000.0,2.0,1500.0,"Huyện Khánh Vĩnh, ,, Khánh Hòa",4.0,1.0,2025-10-22 22:09:26.882813
+Nhadat247_ci38,"Biệt thự xây thô 4T Khu ĐTM Cầu Bươu, 126m2, 25.5 tỷ Thanh Trì",26000.0,123.0,211.4,"Huyện Thanh Trì, ,, Hà Nội",6.0,5.0,2025-10-22 22:09:26.882957
+Nhadat247_ci38,"Đất Hiếm, đất biệt thự Vườn Đào DT176m2, MT11m, 99 tỷ Tây Hồ",99000.0,176.0,562.5,"Tây Hồ, ,, Hà Nội",,,2025-10-22 22:09:26.883096
+Nhadat247_ci38,"Nhà 4T xây thô khu TT3 Văn Phú, 2 căn liền kề DT180m2, MT9m, ôtô KD, 46 tỷ Hà Đông",46000.0,180.0,255.6,"Hà Đông, ,, Hà Nội",12.0,8.0,2025-10-22 22:09:29.646223
+Nhadat247_ci38,"Chung cư mini 6 tầng thang máy, Yên Xá DT64m2, MT5m, nở hậu, 18.5 tỷ Thanh Trì",18000.0,64.0,281.2,"Huyện Thanh Trì, ,, Hà Nội",22.0,22.0,2025-10-22 22:09:29.646439
+Nhadat247_ci38,"Biệt thự 4T, Văn Quán, DT 240m2, MT10m, 63 tỷ Hà Đông",63000.0,240.0,262.5,"Hà Đông, ,, Hà Nội",6.0,6.0,2025-10-22 22:09:29.646593
+Nhadat247_ci38,"CẦN BÁN NHÀ LIÊN MẠC 31M2, 5.4 TỶ, NHÀ ĐẸP LÔ GÓC CỰC THOÁNG, Ở NGAY,  FULL NỘI THẤT",5000.0,31.0,161.3,"Bắc Từ Liêm, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:29.646753
+Nhadat247_ci38,Bán đất Lê Văn Quý đường 7m5 biển Phạm Văn Đồng,11000.0,76.0,144.7,"Quận Sơn Trà, ,, Đà Nẵng",,,2025-10-22 22:09:29.646889
+Nhadat247_ci38,"BÁN ĐẤT TỔ 10 (ẤP TRE, XÃ QUANG MINH, HN) - NGÕ THÔNG, ÔTÔ VÀO ĐẤT, 100% THỔ CƯ, GIÁ ĐẦU TƯ F0",2000.0,50.0,40.0,"Huyện Mê Linh, ,, Hà Nội",,,2025-10-22 22:09:29.647026
+Nhadat247_ci38,"MẶT PHỐ, GẦN PHẠM VĂN ĐỒNG - THANG MÁY - KINH DOANH HÚT LỘC",18000.0,46.0,391.3,"Bắc Từ Liêm, ,, Hà Nội",6.0,6.0,2025-10-22 22:09:29.647183
+Nhadat247_ci38,BÌNH TÂN – NHÀ HẺM XE TẢI GẦN AEON – ĐƯỜNG SỐ 5 – 187M² – 8.3 TỶ,8000.0,187.0,42.8,"Quận Bình Tân, ,, TP HCM",10.0,1.0,2025-10-22 22:09:29.647332
+Nhadat247_ci38,"Bán Đất đệp đáng đầu tư Xuân Khanh, Sơn tây 111m2 MT 7.55m, giá rẻ mua ngay có lãi liền tay.",2000.0,111.0,18.0,"Thị xã Sơn Tây, ,, Hà Nội",,,2025-10-22 22:09:29.647467
+Nhadat247_ci38,"Bán nhà Sơn Kỳ, Tân Phú - 70m2, A4, 4 Tầng - Hẻm 5m xe hơi vào nhà",7000.0,70.0,100.0,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:09:29.647626
+Nhadat247_ci38,"Chủ định cư NN bán gấp đất tại Xuân Khanh, Sơn tây 110m2 MT 7m, giá rẻ mua ngay có lãi liền tay.",2000.0,110.0,18.2,"Thị xã Sơn Tây, ,, Hà Nội",,,2025-10-22 22:09:29.647770
+Nhadat247_ci38,"BÁN NHÀ LÔ GÓC XÂY MỚI – PHONG CÁCH HIỆN ĐẠI, MẶT NGÕ PHỐ SÀI ĐỒNG – LONG BIÊN",12000.0,55.0,218.2,"Long Biên, ,, Hà Nội",5.0,5.0,2025-10-22 22:09:29.647944
+Nhadat247_ci38,"BÁN NHÀ 3 TẦNG MẶT TỀN 7M5 HOÀ MINH_7,6 TỶ_FULL NỘI THẤT CAO CẤP",7000.0,75.0,93.3,"Quận Liên Chiểu, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:09:29.648343
+Nhadat247_ci38,BÁN TÒA NHÀ CĂN HỘ DỊCH VỤ - MẶT TIỀN ĐƯỜNG SỐ  – QUẬN 7- 115m2 - 5 tầng - 26.5 tỷ,26000.0,115.0,226.1,"Quận 7, ,, TP HCM",8.0,9.0,2025-10-22 22:09:29.648872
+Nhadat247_ci38,"Nhà Nguyễn Ảnh Thủ, Hẻm Ô tô quay đầu, 70m2 5 tầng 5PN, sổ hồng. Nhỉnh 7 tỷ!",7000.0,70.0,100.0,"Quận 12, ,, TP HCM",5.0,6.0,2025-10-22 22:09:29.649180
+Nhadat247_ci38,"GIÁ NHỈNH 8 TỎI _ SIÊU PHẨM – HOÀNG LÊ KHA, P.9, QUẬN 6 – NHÀ 5 TẦNG",8000.0,5.0,1600.0,"Quận 6, ,, TP HCM",,,2025-10-22 22:09:29.649321
+Nhadat247_ci38,"TRẦN XUÂN SOẠN,  3 TẦNG NHÀ MỚI TÂN KIỂNG, Q7, CHỈ 3,85 TỶ",3000.0,30.0,100.0,"Quận 7, ,, TP HCM",3.0,3.0,2025-10-22 22:09:29.649472
+Nhadat247_ci38,CHÍNH CHỦ CẦN BÁN ĐẤT 1000m² (12x90m) – GIÁ CHỈ 550 TRIỆU-  HỚN QUẢN -  BÌNH PHƯỚC,550000.0,1.0,550000.0,"Huyện Hớn Quản, ,, Bình Phước",,,2025-10-22 22:09:29.649605
+Nhadat247_ci38,19/6/22 hoàng Xuân nhị p 19 Tân bình ( nay phường Phú trung quận Tân Phú ) 4 lau gia 7.5 ti,108.0,108.0,1.0,"Quận Tân Phú, ,, TP HCM",5.0,5.0,2025-10-22 22:09:29.649764
+Nhadat247_ci38,"nhà mặt tiền Liên Hoa, Vĩnh Ngọc, Nha Trang",4000.0,48.0,83.3,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,3.0,2025-10-22 22:09:29.649920
+Nhadat247_ci38,KHU ĐÔ THỊ HỖN HỢP SUNGROUP NHATRANG,65000.0,120.0,541.7,"Thành phố Nha Trang, ,, Khánh Hòa",6.0,6.0,2025-10-22 22:09:29.650209
+Nhadat247_ci38,BÁN NHÀ LIỀN KỀ KHU ĐÔ THỊ HỖN HỢP SUNGROUP KHÁNH HÒA,65000.0,120.0,541.7,"Thành phố Nha Trang, ,, Khánh Hòa",6.0,6.0,2025-10-22 22:09:29.650360
+Nhadat247_ci38,"Bán Nhà 2 Tầng Hẻm Thông Đường Trần Nhật Duật – Trung Tâm Nha Trang, Giá Chỉ 4,2 Tỷ",4000.0,49.0,81.6,"Thành phố Nha Trang, ,, Khánh Hòa",2.0,2.0,2025-10-22 22:09:29.650507
+Nhadat247_ci38,☆Nhà mới BTCT kiên cố gồm 1 lửng 2 lầu+ST. 3PN rộng- 5WC có ban công thông thoáng - nhỉnh 8 tỷ,8000.0,34.0,235.3,"Quận 11, ,, TP HCM",,,2025-10-22 22:09:29.650640
+Nhadat247_ci38,SỞ HỮU NGAY LÔ ĐẤT HIẾM PHƯỜNG LONG TÂM – VỊ TRÍ CHIẾN LƯỢC CỦA BÀ RỊA,6000.0,2.0,3000.0,"Thành phố Bà Rịa, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:09:29.650784
+Nhadat247_ci38,"Căn nhà 2 Tầng 2 mê ở đường bàu mạc 18 DT 90,2M2 Liên Chiểu",5000.0,90.0,55.6,"Quận Liên Chiểu, ,, Đà Nẵng",3.0,4.0,2025-10-22 22:09:29.651060
+Nhadat247_ci38,"CẦN BÁN NHÀ XUÂN THỦY- CẦU GIẤY, 47M2, 15.5 TỶ, NHÀ ĐẸP LÔ GÓC, NGÕ Ô TÔ THÔNG, KINH DOANH ĐỈNH.",15000.0,47.0,319.1,"Cầu Giấy, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:29.651207
+Nhadat247_ci38,"🌟 ĐẤT ĐẸP CMT8 – VỊ TRÍ VÀNG, GIÁ CHỈ 2,8 TỶ – CƠ HỘI KHÓ TÌM!",2000.0,100.0,20.0,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:31.969374
+Nhadat247_ci38,"B.án nhà phố Xa La, Hà Đông – gần Viện 103, diện tích 80m², 4 tầng, giá chỉ hơn 16 tỷ",16000.0,80.0,200.0,"Hà Đông, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:31.969714
+Nhadat247_ci38,"CẦN BÁN NHÀ MẶT TIỀN NÚI THÀNH , DT162m2, GIÁ 15.5 TỶ",15000.0,161.0,93.2,"Quận Hải Châu, ,, Đà Nẵng",5.0,4.0,2025-10-22 22:09:31.969978
+Nhadat247_ci38,"Bán nhà Bùi Xuân Phái, Tân Phú - 64m2, A4, 4 Tầng - Hẻm xe hơi 7 chỗ",7000.0,64.0,109.4,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:09:31.970154
+Nhadat247_ci38,HIỆN THỰC HÓA GIẤC MƠ AN CƯ NGAY TẠI NEWTOWN DIAMOND ĐÀ NẴNG. Ở SƯỚNG - ĐẦU TƯ ĐỈNH,4000.0,82.0,48.8,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",2.0,,2025-10-22 22:09:31.970307
+Nhadat247_ci38,Đất nền hòa lạc Cơ hội đầu tư cực hiếm liền kề trường đại học FPT,5000.0,122.0,41.0,"Huyện Thạch Thất, ,, Hà Nội",,,2025-10-22 22:09:31.970452
+Nhadat247_ci38,"Bán đất Việt Hưng Long Biên – Lô đất vuông đẹp 65m², mặt tiền 6.5m, vị trí hiếm có",535000.0,30.0,17833.3,"Long Biên, ,, Hà Nội",,,2025-10-22 22:09:31.970607
+Nhadat247_ci38,"SIÊU PHẨM CỰC HÓT BÌNH TÂN ĐƯỜNG 6M , 4 TẦNG,  200M2 GIÁ HƠN 5TY",5000.0,57.5,87.0,"Quận Bình Tân, ,, TP HCM",5.0,4.0,2025-10-22 22:09:31.970775
+Nhadat247_ci38,"NGAY KHU TRUNG TÂM QUẬN 8, CÓ 1 CĂN DUY NHẤT.",6000.0,100.0,60.0,"Quận 8, ,, TP HCM",2.0,,2025-10-22 22:09:31.970931
+Nhadat247_ci38,"Nhỉnh 7 Tỷ - Hẻm Xe Tải ÂU CƠ, P.9, Tân Bình 5 Tầng. - 51m2 (4 x13m) - ST Trước Sau - 5 PN",7000.0,51.0,137.3,"Quận Tân Bình, ,, TP HCM",5.0,5.0,2025-10-22 22:09:31.971089
+Nhadat247_ci38,"Bán nhà mặt tiền Dương Công Khi, Hóc Môn. DT 200m2, 3 tầng, 6PN. Sổ hồng, giá 15 tỷ.",15000.0,200.0,75.0,"Huyện Hóc Môn, ,, TP HCM",6.0,3.0,2025-10-22 22:09:31.971245
+Nhadat247_ci38,BÁN NHÀ MẶT TIỀN ĐƯỜNG SỐ - KHU AN NINH -THÔNG RA TÂN VĨNH GẦN HỒ BƠI VÂN ĐỒN ĐI ĐẾN HOÀNG DIỆU,12000.0,46.0,260.9,"Quận 4, ,, TP HCM",4.0,5.0,2025-10-22 22:09:31.971537
+Nhadat247_ci38,"Bán cặp nền Thắng Lợi Central Hill - SHR, thổ cư 100%, gần chợ Gò Đen, giá chỉ 1 tỷ 450",1000.0,60.0,16.7,"Huyện Bến Lức, ,, Long An",,,2025-10-22 22:09:31.971697
+Nhadat247_ci38,"NHÀ ĐẸP - GIÁ TỐT - Vị Trí Đắc Địa Tại Phường Đại Kim, Hoàng Mai, Hà Nội",11000.0,47.0,234.0,"Hoàng Mai, ,, Hà Nội",7.0,6.0,2025-10-22 22:09:31.971872
+Nhadat247_ci38,QUẬN 12 - TÂN THỚI HIỆP - QL1A,5000.0,50.0,100.0,"Quận 12, ,, TP HCM",4.0,4.0,2025-10-22 22:09:31.972042
+Nhadat247_ci38,MUA BÁN CĂN HỘ PH TẠI NHA TRANG FULL NỘI THẤT,2000.0,70.0,28.6,"Thành phố Nha Trang, ,, Khánh Hòa",2.0,2.0,2025-10-22 22:09:31.972212
+Nhadat247_ci38,"Bán nhà biệt thự kđt Nam Cường, Phường Dương Nội, Hà Đông, Hà Nội giá 55 tỷ  600 triệu",55000.0,225.0,244.4,"Hà Đông, ,, Hà Nội",5.0,4.0,2025-10-22 22:09:31.972379
+Nhadat247_ci38,Nhà 2lầu+ST Hẻm 4m Hưng Phú P.Chánh Hưng (P10Q8),6000.0,36.0,166.7,"Quận 8, ,, TP HCM",4.0,3.0,2025-10-22 22:09:31.972564
+Nhadat247_ci38,"Góc 3 mặt tiền DT 997 – KDL Đất Rồng Dt 6.700m²  Giá 3,9 triệu/m² – thổ cư 2.580m²",3000.0,6.0,500.0,"Huyện Châu Đức, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:09:31.972738
+Nhadat247_ci38,"BÁN NHÀ NGUYỄN VĂN CỪ 52 m2 x5TẦNG- XE TẢI 3 TẤN VÀO TẬN CỔNG GIÁ 11,8 TỶ",11000.0,52.0,211.5,"Long Biên, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:31.972947
+Nhadat247_ci38,"cần bán gấp, đất hẻm oto cách đường Thạnh mỹ lợi chi 10m, 58tr/m, Q2 cũ",45000.0,785.0,57.3,"Quận 2, ,, TP HCM",,,2025-10-22 22:09:31.973123
+Nhadat247_ci38,"Bán nhà 72/19 Huỳnh văn bánh p 15 Phú nhuận Giá : 2,6 tỉ có thương lượng",2000.0,18.0,111.1,"Quận Phú Nhuận, ,, TP HCM",,,2025-10-22 22:09:31.973298
+Nhadat247_ci38,BÁN NHÀ 5 TẦNG TRẦN PHÚ- HÀ ĐÔNG- NHÀ MỚI 5T Ở NGAY - 8.2 tỷ,8000.0,30.0,266.7,"Hà Đông, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:31.973521
+Nhadat247_ci38,🌟 CIELO – DESTINO CENTRO | AN CƯ HÔM NAY – SINH LỜI NGÀY MAI 🌟,1000.0,50.0,20.0,"Huyện Bến Lức, ,, Long An",2.0,2.0,2025-10-22 22:09:31.973720
+Nhadat247_ci38,"HIẾM QUANG TRUNG P8, GÒ VẤP – 136m² NGANG 6M - HẺM 8M - NHỈNH 8 TỶ -TL TẸT GA",8000.0,136.0,58.8,"Quận Gò Vấp, ,, TP HCM",,,2025-10-22 22:09:31.973917
+Nhadat247_ci38,SBÁN NHÀ LÊ VĂN SỸ QUẬN 3- CĂN GÓC HẺM THÔNG - NGANG 4M ĐỦ NỘI THẤT: nhỉnh 4 Tỷ. SANG 0777826387,4000.0,27.0,148.1,"Quận 3, ,, TP HCM",3.0,3.0,2025-10-22 22:09:31.974123
+Nhadat247_ci38,VBÁN NHÀ QUẬN 3 - LÊ VĂN SỸ- CĂN GÓC HẺM THÔNG - NGANG 4M FULL NỘI THẤT: nhỉnh 4 Tỷ. VŨ 0933910039,4000.0,28.0,142.9,"Quận 3, ,, TP HCM",3.0,3.0,2025-10-22 22:09:31.974314
+Nhadat247_ci38,"Bán đất tặng nhà đường 7m5 Trần Quang Long, Hòa Minh, Liên Chiểu sát Hoàng Trung Thông",5000.0,90.0,55.6,"Quận Liên Chiểu, ,, Đà Nẵng",,,2025-10-22 22:09:31.974491
+Nhadat247_ci38,"ĐẤT VÀNG SÁT HỒ NGHINH – CHỈ 200M RA BIỂN MÂN THÁI 90m2 giá 9,x tỷ",9000.0,90.0,100.0,"Quận Sơn Trà, ,, Đà Nẵng",,,2025-10-22 22:09:31.974694
+Nhadat247_ci38,CHỦ CẦN BÁN nhà An Trung Đông- HẠ CHÀO 120Tr CHỈ CÒN 7.6 TỶ,7000.0,50.88,137.6,"Quận Sơn Trà, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:09:31.974895
+Nhadat247_ci38,"Cần bán nhà cấp 4 tiện xây mới hoặc vẫn sử dụng tốt, Q2 cũ TP HCM",6000.0,92.0,65.2,"Quận 2, ,, TP HCM",3.0,1.0,2025-10-22 22:09:34.858414
+Nhadat247_ci38,BÁN 265M² ĐẤT ĐẸP TRUNG TÂM HÒA KHƯƠNG – GẦN NGÃ TƯ QL14B & ĐÔNG PHÚ 2,1000.0,265.0,3.8,"Huyện Hòa Vang, ,, Đà Nẵng",,,2025-10-22 22:09:34.859000
+Nhadat247_ci38,"Bán nhà Thanh Lãm 46m2, 6 tầng, ô tô đỗ cửa, nhà mới đẹp, ở ngay",8000.0,46.0,173.9,"Hà Đông, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:34.859348
+Nhadat247_ci38,Gần bv 175 – 55M² 3 Tầng– Nguyễn Oanh P10 Gò Vấp –Nhỉnh 6.x Tỷ  TL!,6000.0,55.0,109.1,"Quận Gò Vấp, ,, TP HCM",3.0,2.0,2025-10-22 22:09:34.859683
+Nhadat247_ci38,"Cần mua đất dịch vụ Tây Tựu, Bắc Từ Liêm, giao dịch nhanh gọn. LH: 0986 866 790",5000.0,80.0,62.5,"Bắc Từ Liêm, ,, Hà Nội",,,2025-10-22 22:09:34.859977
+Nhadat247_ci38,"Mặt Tiền Nguyễn Hữu Tiến, Tân Phú - 160m2, Ngang 4m5, 4 Tầng",19000.0,160.0,118.8,"Quận Tân Phú, ,, TP HCM",3.0,4.0,2025-10-22 22:09:34.860666
+Nhadat247_ci38,Nhà mua là có lời ngay – chỉ 1 tỷ 900 triệu tại Tân Định Bến Cát,1000.0,100.0,10.0,"Thị xã Bến Cát, ,, Bình Dương",3.0,2.0,2025-10-22 22:09:34.861011
+Nhadat247_ci38,BÁN NHÀ NGANG LỚN 7M- CHỦ XÂY THÀNH 2 CĂN - ĐƯỜNG NGUYỄN THẦN HIẾN GIAO THƯƠNG GIỮA TÔN THẤT,7000.0,58.0,120.7,"Quận 4, ,, TP HCM",6.0,8.0,2025-10-22 22:09:34.861344
+Nhadat247_ci38,Dự Án Century City Nơi Đầu Tư Sinh Lời Nhanh Chóng Cho Các Nhà Đầu Tư Bất Động Sản,20.0,100.0,0.2,"Huyện Long Thành, ,, Đồng Nai",,,2025-10-22 22:09:34.861965
+Nhadat247_ci38,"ĐẦU TƯ SHOPHOUSE NẰM TẠI DỰ ÁN MOZZADISO GÓI 6 KĐT MỸ GI, NHA TRANG, KHÁNH HÒA",6000.0,100.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,4.0,2025-10-22 22:09:34.862365
+Nhadat247_ci38,Bán Đất Sun Valley Bảo Lộc Full Thổ Cư View Đẹp,4000.0,299.0,13.4,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:34.862532
+Nhadat247_ci38,"LÔ ĐÔI NGANG 10 M MẶT TIỀN ĐƯỜNG NGUYỄN TẤT THÀNH, ĐỐI DIỆN KHU ĐÔ THỊ ĐA PHƯỚC 34 tỷ",34000.0,230.0,147.8,"Quận Thanh Khê, ,, Đà Nẵng",,,2025-10-22 22:09:34.862674
+Nhadat247_ci38,Bán Đất Sun Valley Bảo Lộc Full Thổ Cư,6000.0,400.0,15.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:34.862859
+Nhadat247_ci38,Căn Hộ CAO BẰNG giá rẻ - ĐÃ HOÀN THIỆN,2000.0,1.0,2000.0,"Thành phố Cao Bằng, ,, Cao Bằng",2.0,2.0,2025-10-22 22:09:34.863223
+Nhadat247_ci38,Nhà mặt tiền 4*13m/trệt/lửng/2lầu/ST Hưng Phú P10Q8,16000.0,52.0,307.7,"Quận 8, ,, TP HCM",4.0,3.0,2025-10-22 22:09:34.863373
+Nhadat247_ci38,53m2 - Giá 2.15 tỷ - View Phú Mỹ Hưng - Bán officetel Q7 Riverside,2000.0,50.0,40.0,"Quận 7, ,, TP HCM",1.0,1.0,2025-10-22 22:09:34.863551
+Nhadat247_ci38,GẤP- SIÊU RẺ – BÁN LÔ ĐẤT SÀO GIÁ CHỈ 290 TRIỆU- HỚN QUẢN - BÌNH PHƯỚC,690000.0,1.0,690000.0,"Huyện Hớn Quản, ,, Bình Phước",,,2025-10-22 22:09:34.863698
+Nhadat247_ci38,BÁN NHÀ MỚI 4 TẦNG – KIỆT 5M NGUYỄN VĂN LINH – HẢI CHÂU ✨SAU MẶT TIỀN NGUYỄN VĂN LINH GIÁ TỐT,7000.0,66.04,106.0,"Quận Hải Châu, ,, Đà Nẵng",4.0,3.0,2025-10-22 22:09:34.864017
+Nhadat247_ci38,🔥 NHÀ ĐẸP LẠC LONG QUÂN – 3 TẦNG – CHÍNH CHỦ BÁN GẤP! 🔥,4000.0,38.0,105.3,"Quận Tân Bình, ,, TP HCM",,,2025-10-22 22:09:34.864151
+Nhadat247_ci38,"Nhà mặt tiền Phạm Văn Đồng, ngay Gigamall. DT 7.4x29 nhà 1 trệt 2 lầu mới xây",27000.0,216.0,125.0,"Thành phố Thủ Đức, ,, TP HCM",4.0,4.0,2025-10-22 22:09:34.864300
+Nhadat247_ci38,CHẬM TAY LÀ MẤT - DUY NHẤT 1 CĂN - THẠCH BÀN - CỔ LINH,8000.0,45.0,177.8,"Long Biên, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:34.864454
+Nhadat247_ci38,"Đất đẹp Suối Tiên Diên Khánh, Khánh Hòa – Diện tích 505m² có 60m² thổ cư, đường nhựa 6m, gần khu",2000.0,516.0,3.9,"Huyện Diên Khánh, ,, Khánh Hòa",1.0,1.0,2025-10-22 22:09:34.864599
+Nhadat247_ci38,"BÁN NHÀ 1 TRỆT 1 LẦU - HẺM XE HƠI – HUỲNH THỊ HAI, QUẬN 12",4000.0,54.0,74.1,"Quận 12, ,, TP HCM",2.0,2.0,2025-10-22 22:09:34.864742
+Nhadat247_ci38,"🌟 NHÀ ĐẸP 3 TẦNG TRẦN KIM XUYẾN, HÒA XUÂN – GIÁ CHỈ 7,95 TỶ",7000.0,100.0,70.0,"Quận Cẩm Lệ, ,, Đà Nẵng",4.0,3.0,2025-10-22 22:09:34.864898
+Nhadat247_ci38,💫 CHỈ NHỈNH 4 TỶ XÍU -- CÓ NGAY NHÀ VỊ TRÍ ĐẸP HẺM THÔNG - NHÀ 2 TẦNG QUÁ ĐẸP KIÊN CỐ - 48M2 -,4000.0,48.0,83.3,"Quận Bình Tân, ,, TP HCM",2.0,3.0,2025-10-22 22:09:34.865044
+Nhadat247_ci38,"BÁN 1000m² ĐẤT ĐẸP – GIÁ 630 TRIỆU - Vị trí: Tân Hà, Lâm Hà, Lâm Đồng",630000.0,1.0,630000.0,"Huyện Lâm Hà, ,, Lâm Đồng",,,2025-10-22 22:09:34.865179
+Nhadat247_ci38,ĐẤT SÂN BAY LONG THÀNH MẶT ĐINH BỘ LĨNH 248m2 (8.5x29) GIÁ CHỈ 2 TỶ 350 - SỔ CHÍNH CHỦ,2000.0,246.5,8.1,"Huyện Long Thành, ,, Đồng Nai",,,2025-10-22 22:09:39.058779
+Nhadat247_ci38,"BÁN NHÀ 2 TẦNG ĐỘC LẬP – SÂN CỔNG – 2 MẶT NGÕ TẠI QUỲNH HOÀNG, NAM SƠN",1.0,65.0,0.0,"Huyện An Dương, ,, Hải Phòng",2.0,1.0,2025-10-22 22:09:39.059101
+Nhadat247_ci38,Đất đẹp mặt tiền đường Bưng Ông Thoàn- liền kề đường Liên Phường Q9 cũ TP HCM,14000.0,130.0,107.7,"Quận 9, ,, TP HCM",,,2025-10-22 22:09:39.059240
+Nhadat247_ci38,"CMT8, P5 Tân Bình – 90m²  Giá 6.95 tỷ Thương Lượng",69000.0,90.0,766.7,"Quận Tân Bình, ,, TP HCM",12.0,12.0,2025-10-22 22:09:39.059399
+Nhadat247_ci38,DỰ ÁN KHU ĐÔ THỊ HỖN HỢP TẠI NHA TRANG CHUẨN BỊ RA MẮT VỚI NHÀ ĐẦU TƯ ĐƯỢC MỆNH DANH ÔNG HOÀNG BẤT,80000.0,120.0,666.7,"Thành phố Nha Trang, ,, Khánh Hòa",5.0,5.0,2025-10-22 22:09:39.059555
+Nhadat247_ci38,"Bán nhà riêng 6 tầng thang máy tại Mộ Lương, Phường Kiến Hưng, Hà Đông, Hà Nội giá 15 tỷ  900 triệu",15000.0,65.0,230.8,"Hà Đông, ,, Hà Nội",6.0,6.0,2025-10-22 22:09:39.059708
+Nhadat247_ci38,[NGỘP BANK] Thống Nhất P.11 Gò Vấp – Nhà 3 Tầng – GIẢM CÒN 6.xTỶ TL,6000.0,52.0,115.4,"Quận Gò Vấp, ,, TP HCM",5.0,4.0,2025-10-22 22:09:39.059857
+Nhadat247_ci38,"Hồ Tùng Mậu - Chỉ 9.5 tỷ - Nhà đẹp đón Tết, rước tài lộc vào nhà!",9000.0,34.0,264.7,"Bắc Từ Liêm, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:39.060003
+Nhadat247_ci38,"Bán nhà Thanh Lãm 49m2, 5 tầng, 2 mặt thoáng, kinh doanh nhỏ, ở ngay",9000.0,49.0,183.7,"Hà Đông, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:39.060150
+Nhadat247_ci38,Bán nhà cấp 4 Bình Tân – 52m² HXH giá chỉ 3.39 tỷ,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:39.060296
+Nhadat247_ci38,"Bán nhà Dương Đức Hiền, Tân Phú - 65m2, Ngang 6m12 - Hẻm 6m thông xe tải",7000.0,65.0,107.7,"Quận Tân Phú, ,, TP HCM",3.0,2.0,2025-10-22 22:09:39.060458
+Nhadat247_ci38,THẠCH BÀN - NHÀ MỚI 6 TẦNG THANG MÁY - GẦN Ô TÔ - NỘI THẤT VIP  SAU QUY HOẠCH Ô TÔ ĐỖ CỬA,9000.0,44.0,204.5,"Long Biên, ,, Hà Nội",3.0,5.0,2025-10-22 22:09:39.060608
+Nhadat247_ci38,"Nhà liền kề 7 tầng Phúc Đồng 59m², 7 tầng, Full NT hiện đại sang trọng",14000.0,59.0,237.3,"Long Biên, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:39.060756
+Nhadat247_ci38,"CÒN SÓT LẠI VÀI LÔ ĐẸP – TDP 7, THỊ TRẤN AN DƯƠNG, HẢI PHÒNG",1.0,48.0,0.0,"Huyện An Dương, ,, Hải Phòng",,,2025-10-22 22:09:39.060897
+Nhadat247_ci38,"CẦN BÁN NHÀ 1T3L MẶT TIỀN LƯƠNG VĂN CAN – PHƯỜNG 2, TP. VŨNG TÀU, Giá rẻ.",13000.0,78.0,166.7,"Thành phố Vũng Tàu, ,, Bà Rịa Vũng Tàu",5.0,3.0,2025-10-22 22:09:39.061051
+Nhadat247_ci38,"Chính Chủ Bán nhà HXH đường Bình Thới, P.14, Q.11.",5000.0,37.0,135.1,"Quận 11, ,, TP HCM",6.0,3.0,2025-10-22 22:09:39.061438
+Nhadat247_ci38,"Chính Chủ Bán HXH Tô Hiến Thành, P.15, Q.10: (5 x 15m), Giá 8,1 tỷ",8000.0,68.0,117.6,"Quận 10, ,, TP HCM",3.0,2.0,2025-10-22 22:09:39.061590
+Nhadat247_ci38,"Chính Chủ Bán HXH Sơn Kỳ, Tân Phú. DT 13x12.5m, Giá 16 tỷ. Vị Trí Đẹp, Tiềm Năng Đầu Tư!",16000.0,158.0,101.3,"Quận Tân Phú, ,, TP HCM",4.0,3.0,2025-10-22 22:09:39.061882
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền N8, Phú Hữu, Q.9: 10x17.5m, Giá Tốt 25,5 Tỷ, Vị Trí Đẹp!",25000.0,175.0,142.9,"Quận 9, ,, TP HCM",4.0,4.0,2025-10-22 22:09:39.062231
+Nhadat247_ci38,"Mặt Tiền Nguyễn Tri Phương, P9, Q5: DT 3.7x13.8m, Giá Tốt Chỉ 25 Tỷ - Cơ Hội Đầu Tư Vàng!",25000.0,51.0,490.2,"Quận 5, ,, TP HCM",6.0,4.0,2025-10-22 22:09:39.062381
+Nhadat247_ci38,"Bán gấp liền kề shophouse vừa ở vừa kinh doanh, gần 66 tòa chung cư, trục chính dự án. MTG",26000.0,90.0,288.9,"Huyện Gia Lâm, ,, Hà Nội",4.0,4.0,2025-10-22 22:09:39.062541
+Nhadat247_ci38,Bán 265m² đất Hòa Khương – ngay ngã tư QL14B & Đông Phú 2 – chỉ 1.6 tỷ,1000.0,265.0,3.8,"Huyện Hòa Vang, ,, Đà Nẵng",,,2025-10-22 22:09:39.062675
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Trường Sa, P.2, Phú Nhuận: DT 4x18.5m, Giá Tốt Chỉ 30 Tỷ!",30000.0,68.0,441.2,"Quận Phú Nhuận, ,, TP HCM",8.0,5.0,2025-10-22 22:09:39.062866
+Nhadat247_ci38,"SIÊU PHẨM ĐẤT ĐẸP 70M2 – 3 MẶT TIỀN, GIAO TẤT, GIA LÂM - KHU DÂN CƯ HIỆN HỮU – GIÁ ĐẦU TƯ",3000.0,70.0,42.9,"Huyện Gia Lâm, ,, Hà Nội",,,2025-10-22 22:09:39.063033
+Nhadat247_ci38,CHUẨN BỊ RA MÁT DỰ ÁN SUNGROUP TẠI NHA TRANG,50000.0,120.0,416.7,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,4.0,2025-10-22 22:09:39.063184
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Âu Cơ, Phú Trung, Tân Phú. DT: (4 x 19m), 28 Tỷ.",28000.0,75.0,373.3,"Quận Tân Phú, ,, TP HCM",6.0,3.0,2025-10-22 22:09:39.063340
+Nhadat247_ci38,Nhà vườn Sông Cầu Khánh Vĩnh cần bán,3000.0,2.0,1500.0,"Huyện Khánh Vĩnh, ,, Khánh Hòa",4.0,1.0,2025-10-22 22:09:50.278259
+Nhadat247_ci38,"Bán nhà 1 trệt 1 lửng trung tâm Nha Trang – Cách cầu Hà Ra chỉ 500m, giá 1,05 tỷ",1000.0,61.0,16.4,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,1.0,2025-10-22 22:09:50.278796
+Nhadat247_ci38,"Sun valley Bảo Lộc, CDT mở bán thời điểm mới Q4/2025",3000.0,200.0,15.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:50.279186
+Nhadat247_ci38,"Sun valley Bảo Lộc, CDT chào bán thời điểm mới Q4/2025",3000.0,200.0,15.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:50.279488
+Nhadat247_ci38,CHỈ 3.95 TỶ - 33M2 - PHÚ THỌ HÒA - XÂY DỰNG ĐƯỢC 3 TẤM.,3000.0,33.0,90.9,"Quận Tân Phú, ,, TP HCM",4.0,1.0,2025-10-22 22:09:50.279828
+Nhadat247_ci38,"A&T SAIGON RIVERSIDE – CĂN HỘ RESORT VEN SÔNG HIẾM HOI - THUẬN AN, BÌNH DƯƠNG",1000.0,33.0,30.3,"Thị xã Thuận An, ,, Bình Dương",2.0,1.0,2025-10-22 22:09:50.280176
+Nhadat247_ci38,"🍀CĂN HỘ CHUNG CƯ TÒA NHÀ SEN XANH – MẶT TIỀN TRỊNH ĐÌNH THẢO – TÂN PHÚ, DIỆN TÍCH 47M2, GIÁ NHỈNH",2000.0,47.0,42.6,"Quận Tân Phú, ,, TP HCM",2.0,1.0,2025-10-22 22:09:50.280536
+Nhadat247_ci38,"NHÀ 3 TẦNG SÁT MẶT TIỀN DƯỜNG 2/9 ĐẠI LỘ PHAN ĐĂNG LƯU, TOÀ THÁP 69 TẦNG 6,3 tỷ",6000.0,75.0,80.0,"Quận Hải Châu, ,, Đà Nẵng",,,2025-10-22 22:09:50.280855
+Nhadat247_ci38,2PN2WC- 67m2 - Bán 3.75 tỷ - Đủ nội thất - Tầng 22 - Q7 Riverside,3000.0,66.0,45.5,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:09:50.281190
+Nhadat247_ci38,Đây cũng là địa điểm lý tưởng cho các gia đình ở tỉnh mua cho con lên học đại học,3000.0,34.0,88.2,"Thanh Xuân, ,, Hà Nội",3.0,,2025-10-22 22:09:50.281509
+Nhadat247_ci38,"NHÀ 4 TẦNG MUA VÀO Ở NGAY, GIÁ TRỊ CHO THUÊ CAO.",3000.0,21.0,142.9,"Quận 1, ,, TP HCM",3.0,3.0,2025-10-22 22:09:50.281835
+Nhadat247_ci38,BÁN CĂN HỘ CAO CẤP TẠI NHA TRANG,2000.0,100.0,20.0,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,3.0,2025-10-22 22:09:50.282189
+Nhadat247_ci38,Chính chủ cần bán đất giá rẻ – Chỉ 650 triệu/sào-  Lộc Ninh - Bình Phước,650000.0,1.0,650000.0,"Huyện Lộc Ninh, ,, Bình Phước",,,2025-10-22 22:09:50.282531
+Nhadat247_ci38,"Bán nhà mặt phố Gò Đại, Diên Sơn, Diên Khánh, Khánh Hòa. DT 220m2, 2 tỷ, sổ đỏ, hướng Tây Nam. LH:",2000.0,220.0,9.1,"Huyện Diên Khánh, ,, Khánh Hòa",2.0,2.0,2025-10-22 22:09:50.283162
+Nhadat247_ci38,Cơ hội đầu tư Bình Hưng Hòa B – Nhà 52m² giá chỉ 3.39 tỷ,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:50.283491
+Nhadat247_ci38,"MỞ BÁN GIAI ĐOẠN F0 – A&T SAIGON RIVERSIDE - TP THUẬN AN, BÌNH DƯƠNG",2000.0,65.0,30.8,"Thị xã Thuận An, ,, Bình Dương",2.0,2.0,2025-10-22 22:09:50.283809
+Nhadat247_ci38,"🌿 CHỈ TỪ 300 TRIỆU - SỞ HỮU NGAY CĂN HỘ SÀI GÒN VIEW SÔNG
+🔥",2000.0,43.0,46.5,"Thị xã Thuận An, ,, Bình Dương",1.0,1.0,2025-10-22 22:09:50.284131
+Nhadat247_ci38,"Bán nhà Phố Xốm 45m2, 5 tầng, 2 mặt ngõ, kinh doanh nhỏ, ở ngay",9000.0,45.0,200.0,"Hà Đông, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:50.284468
+Nhadat247_ci38,Cực sốc‼️117m² - CHỈ 9.3 TỶ 🔥HXH ÔTÔ - NGANG 9m - BÌNH THẠNH - NƠ TRANG LONG.,9000.0,117.0,76.9,"Quận Bình Thạnh, ,, TP HCM",3.0,2.0,2025-10-22 22:09:50.284800
+Nhadat247_ci38,"🌟 CHỈ 5,45 TỶ – LÔ ĐẤT MẶT TIỀN TRẦN HUY LIỆU – VỊ TRÍ VÀNG KINH DOANH!",5000.0,98.0,51.0,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:50.285102
+Nhadat247_ci38,"Bán nhà Phố Xốm 48m2, 6 tầng, thang máy, ô tô tránh, nhà mới ở ngay",8000.0,48.0,166.7,"Hà Đông, ,, Hà Nội",4.0,5.0,2025-10-22 22:09:50.285438
+Nhadat247_ci38,"Bán nhà sát Cityland, Lê Văn Thọ Gò Vấp, 4 tầng, 64M², nở hậu tài lộc!",7000.0,64.0,109.4,"Quận Gò Vấp, ,, TP HCM",4.0,5.0,2025-10-22 22:09:50.285777
+Nhadat247_ci38,"Bán nhà Nguyễn Hữu Tiến, Tân Phú - 66m2, A4, 3 Tầng - Hẻm 10m xe hơi vào nhà",7000.0,66.0,106.1,"Quận Tân Phú, ,, TP HCM",3.0,3.0,2025-10-22 22:09:50.286104
+Nhadat247_ci38,NHÀ 2 LẦU - SỔ RIÊNG - BÌNH ĐÔNG - Q8,4000.0,37.0,108.1,"Quận 8, ,, TP HCM",2.0,2.0,2025-10-22 22:09:50.286453
+Nhadat247_ci38,"NHÀ 5 TẦNG BÀ TRIỆU, HÀ ĐÔNG - NHÀ MỚI - CĂN GÓC - FULL NỘI THẤT CHỈ NHỈNH 9 TỶ",9000.0,47.0,191.5,"Hà Đông, ,, Hà Nội",8.0,8.0,2025-10-22 22:09:50.286790
+Nhadat247_ci38,Bán nhà Cầu Giấy – Phân lô – 5 tầng – chỉ hơn 8 tỷ một chút,8000.0,32.0,250.0,"Cầu Giấy, ,, Hà Nội",4.0,,2025-10-22 22:09:50.287426
+Nhadat247_ci38,BÁN NHÀ TÔN ĐẢN CÓ BỀ NGANG LỚN- NỞ HẬU TÀI LỘC CHO GIA CHỦ-NGAY TRUNG TÂM Q4- GẦN TRƯỜNG ĐẠI HỌC,12000.0,210.0,57.1,"Quận 4, ,, TP HCM",6.0,7.0,2025-10-22 22:09:50.288086
+Nhadat247_ci38,BÁN GẤP NHÀ 3 TẦNG ĐẸP TẠI NHA TRANG (ĐÃ CÓ SỔ ĐỎ CHÍNH CHỦ),16000.0,140.0,114.3,"Thành phố Nha Trang, ,, Khánh Hòa",5.0,6.0,2025-10-22 22:09:53.161424
+Nhadat247_ci38,"Chủ gửi bán căn nhà 3 tầng tổ 7 thị trấn An Dương, nay là phường An Dương",1.0,42.0,0.0,"Huyện An Dương, ,, Hải Phòng",3.0,3.0,2025-10-22 22:09:53.161604
+Nhadat247_ci38,NHÀ 2 TẦNG - BÌNH TRỊ ĐÔNG - HẺM RỘNG THOÁNG - CHỈ 3 TỶ,3000.0,30.0,100.0,"Quận Bình Tân, ,, TP HCM",2.0,2.0,2025-10-22 22:09:53.161795
+Nhadat247_ci38,Nhà gác lửng 3PN chỉ 1 tỷ 900tr – khu Tân Định trung tâm Bến Cát cực đẹp,1000.0,100.0,10.0,"Thị xã Bến Cát, ,, Bình Dương",3.0,2.0,2025-10-22 22:09:53.161964
+Nhadat247_ci38,"🏡 140 suất Nhà ở xã hội tại DTA Nhơn Trạch vừa ra mắt!
+Sở hữu căn hộ tiện nghi, pháp lý minh",500000.0,32.0,15625.0,"Huyện Nhơn Trạch, ,, Đồng Nai",,,2025-10-22 22:09:53.162120
+Nhadat247_ci38,"Bán nhà Thanh Lãm 44m2, 5T, lô góc, ô tô đỗ cửa, ngõ thông, ở ngay",8000.0,44.0,181.8,"Hà Đông, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:53.162403
+Nhadat247_ci38,"Siêu phẩm Khương Đình - Thanh Xuân, DT 47m2, 4 tầng giá 7,8 tỷ.",7000.0,47.0,148.9,"Thanh Xuân, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:53.162734
+Nhadat247_ci38,SIÊU RẺ – BÁN LÔ ĐẤT SÀO GIÁ CHỈ 290 TRIỆU- HỚN QUẢN - BÌNH PHƯỚC,690000.0,1.0,690000.0,"Huyện Hớn Quản, ,, Bình Phước",,,2025-10-22 22:09:53.162877
+Nhadat247_ci38,"🏖 CẦN BÁN ĐẤT MẶT TIỀN PHAN CHU TRINH VEN BIỂN THÙY VÂN, P.2, TP. VŨNG TÀU – VỊ TRÍ VÀNG KINH",39000.0,173.0,225.4,"Thành phố Vũng Tàu, ,, Bà Rịa Vũng Tàu",10.0,10.0,2025-10-22 22:09:53.163035
+Nhadat247_ci38,NHÀ MỚI CỰ KHỐI 35m 5TẦNG - FULL NỘI THẤT - LÔ GÓC - 2 THOÁNG TRƯỚC SAU,6000.0,35.0,171.4,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:53.163190
+Nhadat247_ci38,Còn Sót Lại Duy Nhất 1 Lô DV - LK Kiến Hưng - PHÂN LÔ VỈA HÈ - OTO TRÁNH,11000.0,50.0,220.0,"Hà Đông, ,, Hà Nội",,,2025-10-22 22:09:53.163336
+Nhadat247_ci38,"BÁN GẤP NHÀ 3 TẦNG ĐẸP TẠI VĨNH NGỌC, THÀNH PHỐ NHA TRANG (ĐÃ CÓ SỔ ĐỎ CHÍNH CHỦ)",6000.0,50.0,120.0,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,4.0,2025-10-22 22:09:53.163487
+Nhadat247_ci38,"**🏡 Nhận Thi Công Nhà Trọn Gói Tại Bảo Lộc 🛠️**
+✨ **Chúng tôi cung cấp:**
+- **Thiết kế kiến",123000.0,100.0,1230.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:53.163629
+Nhadat247_ci38,"🏠 Công Ty Xây Dựng Bảo Lộc - Kiến Tạo Không Gian Sống Hoàn Hảo
+Tại Công Ty Xây Dựng Bảo Lộc,",123000.0,100.0,1230.0,"Thành phố Bảo Lộc, ,, Lâm Đồng",,,2025-10-22 22:09:53.163786
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Gò Dầu, Tân Phú: 4x21m, Vị Trí Đẹp, Giá Chỉ 17,6 Tỷ!",17000.0,211.0,80.6,"Quận Tân Phú, ,, TP HCM",10.0,5.0,2025-10-22 22:09:53.164088
+Nhadat247_ci38,"ĐẤT ĐẤU GIÁ TỔ 9 (ẤP TRE), XÃ QUANG MINH, HN - ĐƯỜNG THÔNG ÔTÔ TRÁNH, VIEW KÊNH, GIÁ ĐẦU TƯ",5000.0,102.0,49.0,"Huyện Mê Linh, ,, Hà Nội",,,2025-10-22 22:09:53.164226
+Nhadat247_ci38,NHÀ MỚI THANG MÁY - LÔ GÓC 3 MẶT NGÕ - Ô TÔ VÀO NHÀ,19000.0,56.0,339.3,"Cầu Giấy, ,, Hà Nội",8.0,9.0,2025-10-22 22:09:53.164382
+Nhadat247_ci38,MỞ BOOKING DỰ ÁN SUNGRUP TẠI NHA TRANG,50000.0,120.0,416.7,"Thành phố Nha Trang, ,, Khánh Hòa",5.0,5.0,2025-10-22 22:09:53.164671
+Nhadat247_ci38,"Chính Chủ Bán HXH Nguyễn Quang Diêu, Tân Quý, Tân Phú: DT 8x20m, Giá Tốt 32 Tỷ, Cơ Hội Đầu Tư!",32000.0,162.0,197.5,"Quận Tân Phú, ,, TP HCM",12.0,6.0,2025-10-22 22:09:53.165120
+Nhadat247_ci38,"💎 Nhà đẹp Lý Thường Kiệt, P.7 Tân Bình – 75m² – 3 tầng – giá chỉ 11.8 tỷ",11000.0,75.0,146.7,"Quận Tân Bình, ,, TP HCM",6.0,4.0,2025-10-22 22:09:53.165271
+Nhadat247_ci38,"Mặt Tiền Hoàng Hoa Thám, P6, Bình Thạnh: DT 7.35 x 14.5m, Kinh Doanh Đỉnh, Giá Tốt Chỉ 40 tỷ!",40000.0,106.0,377.4,"Quận Bình Thạnh, ,, TP HCM",12.0,7.0,2025-10-22 22:09:53.165436
+Nhadat247_ci38,"🌟 CHỈ 2,8 TỶ – SỞ HỮU NGAY LÔ ĐẤT ĐẸP 94M² KIỆT MAI ĐĂNG CHƠN!",2000.0,94.0,21.3,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",,,2025-10-22 22:09:53.165575
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Nguyễn Văn Thủ, Đa Kao, Q.1: DT 6x16m, Giá Tốt Chỉ 75 Tỷ!",75000.0,100.0,750.0,"Quận 1, ,, TP HCM",2.0,2.0,2025-10-22 22:09:53.165731
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Nguyễn Thiện Thuật, P.1, Q.3: (5x7.8m), Giá Tốt 22,9 Tỷ!",22000.0,41.0,536.6,"Quận 3, ,, TP HCM",4.0,3.0,2025-10-22 22:09:53.165891
+Nhadat247_ci38,"Chính Chủ Bán HXH Xóm Đất Q.11: Diện Tích Lớn 14x20m, Giá Tốt 56 tỷ, Đầu Tư Sinh Lời Ngay!",56000.0,277.0,202.2,"Quận 11, ,, TP HCM",14.0,7.0,2025-10-22 22:09:53.166041
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Nguyễn Xí, P.13, Bình Thạnh: DT 6x30m, Kinh Doanh Đỉnh, Giá Tốt 65 tỷ!",65000.0,210.0,309.5,"Quận Bình Thạnh, ,, TP HCM",8.0,8.0,2025-10-22 22:09:56.339217
+Nhadat247_ci38,"CẦN BÁN CĂN CCMN 110M2, 8T THANG MÁY, 24.9 TỶ, Ô TÔ ĐỖ CỬA, NHÀ ĐẸP, 19 PHÒNG FULL NỘI THẤT.",24000.0,110.0,218.2,"Bắc Từ Liêm, ,, Hà Nội",19.0,19.0,2025-10-22 22:09:56.339870
+Nhadat247_ci38,"HXH Quang Trung, nhà 3 tầng – 69m², 1 đời chủ, chỉ hơn 6 TỶ!",6000.0,69.0,87.0,"Quận Gò Vấp, ,, TP HCM",3.0,3.0,2025-10-22 22:09:56.340163
+Nhadat247_ci38,🌿 Căn hộ cao cấp A&T Saigon Riverside – Chuẩn resort ngay cửa ngõ Sài Gòn,4000.0,113.0,35.4,"Thị xã Thuận An, ,, Bình Dương",,,2025-10-22 22:09:56.340410
+Nhadat247_ci38,"Bán nhà chính chủ Gò Vấp – 4 tầng, ngang 4.5m, xe hơi vào nhà – chỉ 6.95 tỷ (TL).",6000.0,68.0,88.2,"Quận Gò Vấp, ,, TP HCM",4.0,5.0,2025-10-22 22:09:56.340596
+Nhadat247_ci38,nhà mới 3 tẩng chỉ nhỉnh 2 tỷ,2000.0,60.0,33.3,"Quận Tân Bình, ,, TP HCM",3.0,,2025-10-22 22:09:56.340757
+Nhadat247_ci38,"Bán Nhà Chính Chủ 69m² – Sát Ga Cát Linh, cách Phố Hào Nam 20m",16000.0,69.0,231.9,"Đống Đa, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:56.340984
+Nhadat247_ci38,"Kho 4t.ỷ Thới Tam Thôn, Hóc Môn, đường ôtô .
+ Lh 07838 +93838 để xem kho",4000.0,97.0,41.2,"Huyện Hóc Môn, ,, TP HCM",,,2025-10-22 22:09:56.341156
+Nhadat247_ci38,"🏡 NHÀ 4 TẦNG DÒNG TIỀN 50TR/THÁNG – MẶT TIỀN NGUYỄN HỮU DẬT – HẢI CHÂU, ĐÀ NẴNG",15000.0,100.0,150.0,"Quận Hải Châu, ,, Đà Nẵng",18.0,18.0,2025-10-22 22:09:56.341449
+Nhadat247_ci38,"Chính chủ bán đất 1030m2 giá 7,2 tỷ, tp. Tân An, Long An",7000.0,1.0,7000.0,"Thành phố Tân An, ,, Long An",,,2025-10-22 22:09:56.341775
+Nhadat247_ci38,"MT Phố Đi Bộ PHAN CHU TRINH Giá Chỉ 33 TỶ Ngang 11m, KINH DOANH SIÊU ĐỈNH",33000.0,134.0,246.3,"Thành phố Hội An, ,, Quảng Nam",5.0,5.0,2025-10-22 22:09:56.341948
+Nhadat247_ci38,"Nhà phố Vinhomes Cổ Loa, view vườn hoa, còn sót lại mua từ chủ đầu tư. Giá gốc",27000.0,63.0,428.6,"Huyện Đông Anh, ,, Hà Nội",5.0,5.0,2025-10-22 22:09:56.342259
+Nhadat247_ci38,"Đất đẹp, sổ vuông như A4 ở Tân Kiểng Quận 7 - gần mặt tiền",10000.0,60.0,166.7,"Quận 7, ,, TP HCM",,,2025-10-22 22:09:56.342485
+Nhadat247_ci38,"CHỈ 1,5 TỶ CÓ NGAY NHÀ 2 TẦNG 100M2 MỚI XÂY TẠI TP.HCM",1000.0,100.0,10.0,"Huyện Bình Chánh, ,, TP HCM",3.0,3.0,2025-10-22 22:09:56.342702
+Nhadat247_ci38,"Chính chủ cần bán gấp nhả Hẻm xe ô tô 5 x 15 giá chỉ 8 tỷ, ở đường Dương Quảng Hàm, Phường 05, Gò",8000.0,75.0,106.7,"Quận Gò Vấp, ,, TP HCM",2.0,3.0,2025-10-22 22:09:56.342948
+Nhadat247_ci38,Chính thức nhận booking 10 toà căn hộ Masterise tại OCP3,1.0,1.0,1.0,"Huyện Văn Lâm, ,, Hưng Yên",1.0,1.0,2025-10-22 22:09:56.343409
+Nhadat247_ci38,"✨ Đất vàng hiếm – Văn La, Phú La – Hà Đông ✨",10000.0,46.0,217.4,"Hà Đông, ,, Hà Nội",,,2025-10-22 22:09:56.343571
+Nhadat247_ci38,"🎓 NHÀ GẦN TRƯỜNG – AN TÂM HỌC TẬP, VỮNG BƯỚC TƯƠNG LAI!",1000.0,50.0,20.0,"Huyện Bến Lức, ,, Long An",2.0,2.0,2025-10-22 22:09:56.343740
+Nhadat247_ci38,"CCDV🏠 BÁN NHÀ CẤP 4 MẶT TIỀN ĐƯỜNG TRẦN PHÚ – PHƯỜNG 5, TP. VŨNG TÀU",9000.0,110.0,81.8,"Thành phố Vũng Tàu, ,, Bà Rịa Vũng Tàu",1.0,1.0,2025-10-22 22:09:56.344002
+Nhadat247_ci38,"Bán nhà mặt tiền Đinh Bộ Lĩnh phường bình thành tp HCM , 4 tầng , mặt tiền rộng 4,6 mét, giá 8,9 tỷ",8000.0,27.0,296.3,"Quận Bình Thạnh, ,, TP HCM",4.0,4.0,2025-10-22 22:09:56.344227
+Nhadat247_ci38,"🏙 WEST GATE BÌNH CHÁNH – CƠ HỘI SỞ HỮU NHỮNG CĂN CUỐI GIÁ TỐT, VIEW ĐẸP, CÒN CHIẾT KHẤU",4000.0,113.0,35.4,"Huyện Bình Chánh, ,, TP HCM",3.0,2.0,2025-10-22 22:09:56.344394
+Nhadat247_ci38,"🌻 NHÀ GẦN CỘNG HÒA – HOÀNG HOA THÁM, TÂN BÌNH – 70m² – 11.7 TỶ",11000.0,70.0,157.1,"Quận Tân Bình, ,, TP HCM",2.0,1.0,2025-10-22 22:09:56.344558
+Nhadat247_ci38,🏡 CHÍNH CHỦ Gửi   - VỊ TRÍ VÀNG  – 52M2 - NỞ HẬU TÀI LỘC - HXH - NHỈNH 6🧄,6000.0,52.0,115.4,"Quận 10, ,, TP HCM",2.0,2.0,2025-10-22 22:09:56.344722
+Nhadat247_ci38,🌻 NHÀ CẠNH CHỢ BÀ HOA – TÂN BÌNH – 110m² – 10 TỶ,10000.0,110.0,90.9,"Quận Tân Bình, ,, TP HCM",4.0,3.0,2025-10-22 22:09:56.344880
+Nhadat247_ci38,CHÍNH CHỦ GỬI BÁN VILLA 3 TẦNG TÂN CỔ ĐIỂN – VỊ TRÍ ĐẮC ĐỊA - AN DƯƠNG HẢI PHÒNG - GIÁ TỐT ĐẦU TƯ,1.0,79.0,0.0,"Huyện An Dương, ,, Hải Phòng",3.0,4.0,2025-10-22 22:09:56.345038
+Nhadat247_ci38,"BÁN NHÀ 4 TẦNG NGUYỄN THÁI HỌC PHÂN LÔ - 2 ĐẦU THÔNG Ô TÔ TRÁNH - 15M RA HỒ, CHỢ -  9.x tỷ",1.0,42.0,0.0,"Hà Đông, ,, Hà Nội",3.0,3.0,2025-10-22 22:09:56.345360
+Nhadat247_ci38,"Cần Bán Nhanh Căn Hộ tòa Avis - TT Avio , 1N+ , View  Bể Bơi  siêu đẹp, chỉ nhỉnh 2 tỷ",2000.0,51.0,39.2,"Thị xã Dĩ An, ,, Bình Dương",2.0,1.0,2025-10-22 22:09:56.345520
+Nhadat247_ci38,BÁN KHU ĐÔ THỊ SUNGRUP TẠI NHA TRANG,50000.0,100.0,500.0,"Thành phố Nha Trang, ,, Khánh Hòa",5.0,2.0,2025-10-22 22:09:56.345689
+Nhadat247_ci38,"🌟 ĐẤT MẶT TIỀN TRẦN NAM TRUNG – VỊ TRÍ KINH DOANH ĐẮC ĐỊA, GIÁ CHỈ 7,95 TỶ!",7000.0,97.0,72.2,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:59.155184
+Nhadat247_ci38,🈴 154m² - CHỈ 22.9 TỶ‼️MẶT TIỀN NGUYỄN VĂN ĐẬU-BÌNH THẠNH -KIẾN TRÚC HIỆN ĐẠI - 2 TẦNG🍀,22000.0,154.0,142.9,"Quận Bình Thạnh, ,, TP HCM",3.0,3.0,2025-10-22 22:09:59.155365
+Nhadat247_ci38,🏡 CHÍNH CHỦ Gửi   - VỊ TRÍ VÀNG  – 52M2 - NỞ HẬU TÀI LỘC - HXH - NHỈNH 4🧄,4000.0,52.0,76.9,"Quận 8, ,, TP HCM",2.0,2.0,2025-10-22 22:09:59.155537
+Nhadat247_ci38,"CẦN BÁN NHÀ THỤY PHƯƠNG 33M2, 5T, 7.45 TỶ, NHÀ MỚI ĐẸP, Ở NGAY, FULL NỘI THẤT.",7000.0,33.0,212.1,"Bắc Từ Liêm, ,, Hà Nội",3.0,4.0,2025-10-22 22:09:59.155699
+Nhadat247_ci38,Bán đất phân lô Hẻm Đường 11 Linh Xuân - HCM - 70m2 (6m x 11.5m) - Chỉ 2Tỷxxx ( xxCấp 2),2000.0,70.0,28.6,"Thành phố Thủ Đức, ,, TP HCM",,,2025-10-22 22:09:59.155844
+Nhadat247_ci38,"Bán Nhà Lê Trọng Tấn, Tân Phú - 71m2 A4, Ngang 5m, Hẻm xe hơi vào nhà",5000.0,71.0,70.4,"Quận Tân Phú, ,, TP HCM",,,2025-10-22 22:09:59.155998
+Nhadat247_ci38,🌻 NHÀ GẦN CHỢ PHẠM VĂN HAI –  TÂN BÌNH – 57m² – CHỈ 10 TỶ,10000.0,57.0,175.4,"Quận Tân Bình, ,, TP HCM",4.0,3.0,2025-10-22 22:09:59.156159
+Nhadat247_ci38,"CẦN BÁN ĐẤT LỘC NGÃI – BẢO LỘC, LÂM ĐỒNG mkt49",1000.0,150.0,6.7,"Huyện Bảo Lâm, ,, Lâm Đồng",,,2025-10-22 22:09:59.156304
+Nhadat247_ci38,"Nhà giá tốt Bình Tân – HXH 3m, 52m², chỉ 3.39 tỷ",3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:59.156470
+Nhadat247_ci38,🌳 CẦN BÁN ĐẤT LỘC ĐỨC,2000.0,150.0,13.3,"Huyện Bảo Lâm, ,, Lâm Đồng",,,2025-10-22 22:09:59.156615
+Nhadat247_ci38,"🌿 CẦN BÁN ĐẤT LỘC ĐỨC – BẢO LỘC, LÂM ĐỒNG 🌿
+
+📍 Vị trí đắc địa:
+
+Thuộc xã Lộc Đức, Bảo Lộc – Lâm",15000.0,150.0,100.0,"Huyện Bảo Lâm, ,, Lâm Đồng",,,2025-10-22 22:09:59.156768
+Nhadat247_ci38,"NHÀ MỚI Ở NGAY-BÙI QUANG LÀ- 2 TẦNG- 3,7x13- HXH- TẶNG FULL NỘI THẤT- NHỈNH 5 TỶ TL",5000.0,49.0,102.0,"Quận Gò Vấp, ,, TP HCM",3.0,2.0,2025-10-22 22:09:59.157089
+Nhadat247_ci38,"CCDV. BÁN ĐẤT 245m2 GÓC 2 MẶT TIỀN – TRUNG TÂM THƯƠNG MẠI PHƯỜNG 7, TP. VŨNG TÀU",30000.0,245.0,122.4,"Thành phố Vũng Tàu, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:09:59.157230
+Nhadat247_ci38,SIÊU PHẨM - TÔ NGỌC VÂN - LINH ĐÔNG THỦ ĐỨC - NHÀ 4 TẦNG - HC - 70m² - NHỈNH 7 TỶ,7000.0,68.0,102.9,"Thành phố Thủ Đức, ,, TP HCM",4.0,,2025-10-22 22:09:59.157391
+Nhadat247_ci38,Bán nhà Thạch Bàn - Long Biên 40m 6tầng - Gara Oto - Thang Máy - Đầy Đủ Nội Thất.,12000.0,40.0,300.0,"Long Biên, ,, Hà Nội",3.0,5.0,2025-10-22 22:09:59.157551
+Nhadat247_ci38,"Nhà đẹp, thiết kế 3 ngủ, 2WC, hiện chủ đang Kinh doanh Spa tại nhà;",7000.0,78.0,89.7,"Bắc Từ Liêm, ,, Hà Nội",3.0,2.0,2025-10-22 22:09:59.157716
+Nhadat247_ci38,"🌟 CHỈ 2,15 TỶ – LÔ ĐẤT ĐẸP KIỆT Ô TÔ HÒA THỌ TÂY 🌟",2000.0,93.0,21.5,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:09:59.157888
+Nhadat247_ci38,"🏡 NHÀ 3 TẦNG – KIỆT 5M TRẦN ĐÌNH NAM – GẦN BẾN XE ĐÀ NẴNG
+
+ CHỈ 4.15TY",4000.0,63.0,63.5,"Quận Cẩm Lệ, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:09:59.158384
+Nhadat247_ci38,"BÁN NHÀ ĐẤT MẶT TIỀN ĐƯỜNG NGUYỄN ĐỆ  GẦN ĐƯỜNG VÕ VĂN KIỆTBÌNH THUỶ,CẦN THƠ – 10x60m(600m2) –khu",32000.0,600.0,53.3,"Quận Bình Thuỷ, ,, Cần Thơ",4.0,4.0,2025-10-22 22:09:59.158667
+Nhadat247_ci38,Siêu hiếm – Nhà Bình Tân 52m² HXH – Giá 3.39 tỷ có ngay sổ hồng riêng,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:09:59.158840
+Nhadat247_ci38,"NHÀ MỚI XÂY 3 TẦNG – CHỈ 2,5 TỶ -  TẠI TRUNG TÂM THỦ DẦU 1",2000.0,120.0,16.7,"Thành phố Thủ Dầu Một, ,, Bình Dương",4.0,4.0,2025-10-22 22:09:59.159003
+Nhadat247_ci38,"Bán nhà góc 2 mặt tiền khu Phát Hưng, gần ĐH Việt Đức, giá chỉ 4 tỷ 6xx",4.0,200.0,0.0,"Thị xã Bến Cát, ,, Bình Dương",4.0,5.0,2025-10-22 22:09:59.159172
+Nhadat247_ci38,"Bán nhà MT Nguyễn Nghiêm - 80m2, A4, 4 Tầng- Dòng tiền 20 triệu",9000.0,80.0,112.5,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:09:59.159333
+Nhadat247_ci38,Chính chủ bán nhà yên lộ Hà Đông 40m2 6 tầng thang máy ô tô . Gía 9 tỷ,9000.0,40.0,225.0,"Hà Đông, ,, Hà Nội",4.0,3.0,2025-10-22 22:09:59.159489
+Nhadat247_ci38,"Do không có thời gian quản lý, kinh doanh cần bán lại khách sanh tại đường Thạch Sơn , Sapa",1000.0,130.0,7.7,"Huyện Sa Pa, ,, Lào Cai",,,2025-10-22 22:09:59.159642
+Nhadat247_ci38,"Chính chủ rao bán nhà tại đường Lê Duẩn, phường Thanh Khê - Tp Đà Nẵng; DT đất 108,3 m2; Giá 15,5tỷ",15000.0,108.0,138.9,"Quận Thanh Khê, ,, Đà Nẵng",4.0,3.0,2025-10-22 22:09:59.159797
+Nhadat247_ci38,"Nhà MT Nguyễn Hồng Đào, Quận Tân Bình – 45m² (5m x 9m) – 13,9 Tỷ – Vị trí vàng, đầu tư cho thuê",13000.0,45.0,288.9,"Quận Tân Bình, ,, TP HCM",6.0,4.0,2025-10-22 22:09:59.159957
+Nhadat247_ci38,Ô TÔ ĐỖ CỬA - NHÀ MỚI - 6 TẦNG THANG MÁY  - 2 THOÁNG SÁNG - OTO 7 CHỖ CHẠY VÒNG QUANH - CÁCH HÔ,9000.0,36.0,250.0,"Bắc Từ Liêm, ,, Hà Nội",6.0,5.0,2025-10-22 22:09:59.160274
+Nhadat247_ci38,53m2 - Giá 2.23 tỷ - Hướng Tây - Bán Officetel Q7 Riverside Complex,2000.0,50.0,40.0,"Quận 7, ,, TP HCM",1.0,1.0,2025-10-22 22:10:02.886943
+Nhadat247_ci38,"BÁN 8 CĂN NHÀ ĐỘC LẬP - TRUNG TÂM HỒNG BÀNG, HẢI PHÒNG",1.0,55.0,0.0,"Quận Hồng Bàng, ,, Hải Phòng",,,2025-10-22 22:10:02.887134
+Nhadat247_ci38,"Bán 150,2m2 đất gần đường thống nhất - phú hội -đức trọng -lâm đồng -cách chợ liên nghĩa khoảng 2",1000.0,150.0,6.7,"Huyện Đức Trọng, ,, Lâm Đồng",,,2025-10-22 22:10:02.887290
+Nhadat247_ci38,🌟 SỞ HỮU CĂN HỘ CIELO – RINH QUÀ CỰC KHỦNG THÁNG 10 🌟,1000.0,2.0,500.0,"Huyện Bến Lức, ,, Long An",,2.0,2025-10-22 22:10:02.887461
+Nhadat247_ci38,CHÍNH CHỦ BÁN LÔ ĐẤT ĐƯỜNG NGUYỄN ĐỒN - MẶT TIỀN ĐƯỜNG LỚN,24000.0,241.0,99.6,"Quận Hải An, ,, Hải Phòng",,,2025-10-22 22:10:02.887607
+Nhadat247_ci38,"chính chủ cần bán căn hộ 2N-2Vs goldmark 136 hồ tùng mậu giá 7 tỷ xxx nhỏ,để lại full nội thất",7000.0,78.0,89.7,"Bắc Từ Liêm, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:02.887802
+Nhadat247_ci38,"Bán đất chính chủ diện tích 87m2 giá 2,25 tỷ trung an, Củ Chi",2000.0,87.0,23.0,"Huyện Củ Chi, ,, TP HCM",,,2025-10-22 22:10:02.888524
+Nhadat247_ci38,"🌟 BÁN NHÀ HẺM XE TẢI – ĐỒNG ĐEN, TÂN BÌNH 🌟",9000.0,52.0,173.1,"Quận Tân Bình, ,, TP HCM",,,2025-10-22 22:10:02.888935
+Nhadat247_ci38,"CẦN BÁN CĂN HỘ DÒNG TIỀN 52m2, 7T THANG MÁY, 14 TỶ, TẠI VÕ CHÍ CÔNG, TÂY HỒ, NHÀ ĐẸP, Ở KINH DOANH",14000.0,52.0,269.2,"Tây Hồ, ,, Hà Nội",10.0,10.0,2025-10-22 22:10:02.889168
+Nhadat247_ci38,"Chủ cần nhanh siêu phẩm nhà phố verosa park, Khang Điền - Khu compound cao cấp Q9 cũ",21000.0,132.0,159.1,"Quận 9, ,, TP HCM",4.0,6.0,2025-10-22 22:10:02.889339
+Nhadat247_ci38,"CHÍNH CHỦ CẦN BÁN  NHÀ GIÁ TỐT MẶT TIỀN ĐƯỜNG NGUYỄN ĐỆ, P.AN THỚI, Q.BÌNH THỦY, CẦN THƠ",32000.0,600.0,53.3,"Quận Bình Thuỷ, ,, Cần Thơ",5.0,5.0,2025-10-22 22:10:02.889501
+Nhadat247_ci38,Nhà Trương Định 10m ô tô ngõ thông 42m2 5 tầng 10.8 tỷ,10000.0,42.0,238.1,"Hoàng Mai, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:02.889660
+Nhadat247_ci38,"Riverial đất nền sổ đỏ “Điểm Sáng” Nơi Đầu Tư – An Cư – Phố Cổ Hội An – Giá Chỉ 16,4tr/m2",164.0,150.0,1.1,"Thị xã Điện Bàn, ,, Quảng Nam",,,2025-10-22 22:10:02.889798
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Cống Quỳnh, P. Phạm Ngũ Lão, Q.1: (4x20m), Giá Tốt 48 Tỷ!",48000.0,74.0,648.6,"Quận 1, ,, TP HCM",10.0,6.0,2025-10-22 22:10:02.889951
+Nhadat247_ci38,"🌟 CƠ HỘI VÀNG – CHỈ 3,2 TỶ - ĐẤT MẶT TIỀN LƯU QUANG VŨ, LÔ GÓC KẸP KIỆT 🌟",3000.0,95.0,31.6,"Quận Ngũ Hành Sơn, ,, Đà Nẵng",,,2025-10-22 22:10:02.890088
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Cô Bắc, P. Phạm Ngũ Lão, Q.1: (4x20m), Giá Tốt Nhất Thị Trường - 45 tỷ!",45000.0,92.0,489.1,"Quận 1, ,, TP HCM",8.0,5.0,2025-10-22 22:10:02.890251
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền 3/2, P.11, Q.10: DT 3x13m, Vị Trí Đẹp, Giá Tốt - Chỉ 23 tỷ!",23000.0,38.0,605.3,"Quận 10, ,, TP HCM",6.0,5.0,2025-10-22 22:10:02.890404
+Nhadat247_ci38,"Mặt Tiền Nguyễn Bá Tòng, Tân Phú: DT 4.1x12m, Giá Tốt Chỉ 13.5 Tỷ! Chính Chủ Bán Gấp!",13000.0,49.0,265.3,"Quận Tân Phú, ,, TP HCM",6.0,4.0,2025-10-22 22:10:02.890556
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Đất Thánh, P6, Tân Bình: 5.3x11m, Giá Tốt Chỉ 12.5 Tỷ!",12000.0,58.0,206.9,"Quận Tân Bình, ,, TP HCM",6.0,4.0,2025-10-22 22:10:02.890723
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Tân Canh, P1, Tân Bình: (4x18.8m), Giá Tốt 17 Tỷ, Vị Trí Đẹp!",17000.0,75.0,226.7,"Quận Tân Bình, ,, TP HCM",2.0,2.0,2025-10-22 22:10:02.890913
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Trường Chinh, P.12, Tân Bình: 3.8x30.2m, Giá Tốt Nhất Thị Trường Chỉ 24.5",24000.0,132.0,181.8,"Quận Tân Bình, ,, TP HCM",4.0,3.0,2025-10-22 22:10:02.891072
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Đường Thành Thái, Phường 14, Q.10: DT 4.7x14m, Giá Chỉ 20 Tỷ!",20000.0,58.0,344.8,"Quận 10, ,, TP HCM",3.0,2.0,2025-10-22 22:10:02.891243
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Sư Vạn Hạnh, Phường 12, Q.10: DT 7x5m, Giá Tốt 20 Tỷ, Đầu Tư Ngay!",20000.0,90.0,222.2,"Quận 10, ,, TP HCM",4.0,3.0,2025-10-22 22:10:02.891403
+Nhadat247_ci38,"Chính Chủ Bán HXH Điện Biên Phủ, P.15, Bình Thạnh: 6.5x17m, Giá Tốt Chỉ 11,6 Tỷ!",11000.0,103.0,106.8,"Quận Bình Thạnh, ,, TP HCM",6.0,3.0,2025-10-22 22:10:02.891574
+Nhadat247_ci38,"Chính Chủ Bán HXH Trường Sa, P.13, Phú Nhuận: 4.6x18.5m, Giá Tốt Nhất Khu Vực, 22.4 Tỷ!",22000.0,86.0,255.8,"Quận Phú Nhuận, ,, TP HCM",8.0,5.0,2025-10-22 22:10:02.891752
+Nhadat247_ci38,"Nhà đẹp giá tốt nhất Bình Tân - Bình Hưng Hòa B – 52m² HXH, chỉ nhỉnh  3 tỷ",3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:10:02.891906
+Nhadat247_ci38,VỊ TRÍ ĐẸP -NHÀ DÂN XÂY-  GẦN PHỐ - GẦN Ô TÔ - CÁCH PHỐ  HOÀNG QUỐC VIỆT 50M,6000.0,36.0,166.7,"Cầu Giấy, ,, Hà Nội",4.0,5.0,2025-10-22 22:10:02.892085
+Nhadat247_ci38,"Bán Đất Đỗ Thừa Luông, Tân Phú - 71m2, A4 - Hẻm 8m, xe tải thông",7000.0,71.0,98.6,"Quận Tân Phú, ,, TP HCM",,,2025-10-22 22:10:02.892223
+Nhadat247_ci38,"✨Bán nhà 2 tầng 4x12m. 2,65 t.ỷ. sổ hồng riêng. gần Chợ Thới Tứ .Hóc Môn",2000.0,47.0,42.6,"Huyện Hóc Môn, ,, TP HCM",3.0,1.0,2025-10-22 22:10:02.892381
+Nhadat247_ci38,"Bán nhà mới 5 tầng tại Việt Hưng – Ngõ 48 Ngô Gia Tự – Tài chính chỉ 6,99 tỷ",7000.0,32.0,218.8,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:02.892536
+Nhadat247_ci38,BÁN NHÀ CHÍNH CHỦ  GIÁ TỐT GẦN CHỢ BÌNH CHÁNH,729000.0,40.0,18225.0,"Huyện Cần Giuộc, ,, Long An",3.0,2.0,2025-10-22 22:10:06.521807
+Nhadat247_ci38,CHUẨN BỊ MỞ BÁN BLOCK KHU ĐÔ THỊ HỖN HỢP SỦNGOUP,65000.0,112.0,580.4,"Thành phố Nha Trang, ,, Khánh Hòa",6.0,6.0,2025-10-22 22:10:06.522002
+Nhadat247_ci38,OTO ĐỖ CỔNG – NỞ HẬU – NHÀ ĐẸP THOÁNG – FULL NỘI THẤT,9000.0,40.0,225.0,"Nam Từ Liêm, ,, Hà Nội",6.0,,2025-10-22 22:10:06.522176
+Nhadat247_ci38,"CHÍNH THỨC NẮM GIỎ HÀNG CĂN 2PN TẦNG ĐẸP TỪ CĐT
+ART STELLA – CĂN HỘ CAO CẤP NGAY METRO SỐ 1",2000.0,66.0,30.3,"Thị xã Dĩ An, ,, Bình Dương",2.0,1.0,2025-10-22 22:10:06.522329
+Nhadat247_ci38,"Chính Chủ Bán HXH Xóm Đất Q.11: DT 280m2 (14x20m), Giá Đầu Tư Chỉ 56 tỷ!",56000.0,277.0,202.2,"Quận 11, ,, TP HCM",14.0,7.0,2025-10-22 22:10:06.522511
+Nhadat247_ci38,BÁN NHÀ PHỐ KVG MOZZADISO 5XLK6.7 GÓI 6 KĐT MỸ GIA,7000.0,100.0,70.0,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,4.0,2025-10-22 22:10:06.522672
+Nhadat247_ci38,"Mặt Tiền Nguyễn Xí Bình Thạnh: DT 6x30m, Vị Trí Đẹp, Giá Tốt - Chỉ 65 Tỷ!",65000.0,210.0,309.5,"Quận Bình Thạnh, ,, TP HCM",8.0,8.0,2025-10-22 22:10:06.522833
+Nhadat247_ci38,"CƠ HỘI ĐẦU TƯ SINH LỜI CAO, CHÍNH CHỦ BÁN 2 LÔ ĐẤT MẶT TIỀN TỈNH LỘ 5.",4000.0,2.0,2000.0,"Thị xã Ninh Hòa, ,, Khánh Hòa",,,2025-10-22 22:10:06.522966
+Nhadat247_ci38,"bán nhà vườn Sông Câu Khánh Vĩnh, Khánh Hòa",3000.0,2.0,1500.0,"Huyện Khánh Vĩnh, ,, Khánh Hòa",,,2025-10-22 22:10:06.523096
+Nhadat247_ci38,"BÁN NHÀ RIÊNG TẠI ĐƯỜNG TRẦN CUNG, CỔ NHUẾ 40 M2, 4T, 9 TỶ NHỈNH, NHÀ ĐẸP Ở NGAY, FULL NỘI THẤT.",9000.0,4.0,2250.0,"Bắc Từ Liêm, ,, Hà Nội",,,2025-10-22 22:10:06.523234
+Nhadat247_ci38,"CĂN HỘ N07 TRẦN QUÝ KIÊN, CẦU GIẤY: 79M2, 6.4 TỶ, 3 NGỦ 2WC, 2 BAN CÔNG SIÊU THOÁNG",6000.0,79.0,75.9,"Cầu Giấy, ,, Hà Nội",3.0,2.0,2025-10-22 22:10:06.523393
+Nhadat247_ci38,Bán gấp biệt thự 863m2 tại Yên Bài cách trung tâm Hà Nội 40 phút giá rẻ. MTG,6000.0,860.0,7.0,"Huyện Ba Vì, ,, Hà Nội",4.0,5.0,2025-10-22 22:10:06.523547
+Nhadat247_ci38,"BÁN NHÀ MẶT TIỀN ĐƯỜNG NGUYỄN TRUYỀN THANH – BÌNH THỦY, CẦN THƠ",5000.0,90.0,55.6,"Quận Bình Thuỷ, ,, Cần Thơ",2.0,1.0,2025-10-22 22:10:06.523702
+Nhadat247_ci38,BÁN NHÀ 4 TẦNG TRUNG TÂM HÀ ĐÔNG – Ô TÔ CÁCH 45M,7000.0,51.0,137.3,"Hà Đông, ,, Hà Nội",4.0,5.0,2025-10-22 22:10:06.523852
+Nhadat247_ci38,Bán đất xã liên hiệp đức trọng 970 triệu- sổ riêng đất xây dựng,970000.0,130.0,7461.5,"Huyện Đức Trọng, ,, Lâm Đồng",,,2025-10-22 22:10:06.523989
+Nhadat247_ci38,Căn hộ CT7 vinh điềm trung Nha Trang. có riêng sở hưu lâu dài. 2pn 2 wc. giá chỉ 2 ty 350 chính,2000.0,60.0,33.3,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:10:06.524128
+Nhadat247_ci38,Xác định họ thường mua nhà ở phân khúc nào – đó chính là thị trường tiềm năng của bạn.,5000.0,80.0,62.5,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:10:06.524276
+Nhadat247_ci38,"CẦN BÁN NHÀ HOÀNG QUỐC VIỆT, 33 M2, 6T THANG MÁY, 19.7 TỶ, NHÀ ĐẸP, Ở NGAY, FULL NỘI THẤT, Ô TÔ TR",19000.0,33.0,575.8,"Cầu Giấy, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:06.524429
+Nhadat247_ci38,😍😍 SIÊU PHẨM TÂN BÌNH – KHU VIP BÀU CÁT 😍😍,7000.0,42.0,166.7,"Quận Tân Bình, ,, TP HCM",4.0,3.0,2025-10-22 22:10:06.524714
+Nhadat247_ci38,"🌟 CỰC HIẾM – LÔ GÓC ĐƯỜNG 7M5 HÒA XUÂN – GIÁ CHỈ 9,5 TỶ 🌟",9000.0,145.0,62.1,"Quận Cẩm Lệ, ,, Đà Nẵng",2.0,1.0,2025-10-22 22:10:06.524868
+Nhadat247_ci38,"Bán Đất Mặt Tiền An Dương Vương, Gần Biển – Gần Chợ,Trường Học,Khu Dân Cư Sầm Uất – Giá Từ 16tr/m2",164.0,150.0,1.1,"Thị xã Điện Bàn, ,, Quảng Nam",,,2025-10-22 22:10:06.525004
+Nhadat247_ci38,"🌻 Nhà Huỳnh Văn Bánh -cạnh nhà thờ Ba Chuông, Quận Phú Nhuận – 48m² – 5 tầng – Giá nhỉnh 10 tỷ",10000.0,48.0,208.3,"Quận Phú Nhuận, ,, TP HCM",7.0,5.0,2025-10-22 22:10:06.525156
+Nhadat247_ci38,"Chính thức mở bán căn hộ TMC SmartHomes 2 pn 69,6m nhiều ưu đãi tại Jade Square",90.0,69.6,1.3,"Bắc Từ Liêm, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:06.525485
+Nhadat247_ci38,"BÁN NHÀ 4 TẦNG, 70M², XÓM CHIẾU, QUẬN 4, GIÁ 9.4 TỶ - SỔ HỒNG CHÍNH CHỦ",9000.0,70.0,128.6,"Quận 4, ,, TP HCM",5.0,5.0,2025-10-22 22:10:06.525627
+Nhadat247_ci38,"BÁN NHÀ ĐẸP 173M2, 9 PHÒNG NGỦ, 2 TẦNG - QUẬN 4 - GIÁ CHỈ 15.8 TỶ - SỔ HỒNG RIÊNG",15000.0,173.0,86.7,"Quận 4, ,, TP HCM",9.0,9.0,2025-10-22 22:10:06.525780
+Nhadat247_ci38,"🏡 BÁN NHÀ 3 TẦNG – 2 MT HÀ VĂN TRÍ, DÒNG TIỀN 25TR/TH  GẦN NGUYỄN HỮU THỌ – XÔ VIẾT NGHỆ TĨNH",8000.0,100.0,80.0,"Quận Cẩm Lệ, ,, Đà Nẵng",12.0,12.0,2025-10-22 22:10:06.525926
+Nhadat247_ci38,"Bán nhà Tân Kỳ Tân Quý, Tân Phú - Ngang 4m85 - Hẻm 6m, xe hơi 7c vào nhà",11000.0,114.0,96.5,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:10:06.526078
+Nhadat247_ci38,"🌟 Bán nhanh lô đất mặt tiền Nguyễn Như Đãi – Chỉ 3,22 tỷ 🌟",3000.0,100.0,30.0,"Quận Cẩm Lệ, ,, Đà Nẵng",,,2025-10-22 22:10:06.526213
+Nhadat247_ci38,"NHÀ 2 TẦNG GẦN PHẠM VĂN ĐỒNG – LINH TÂY, THỦ ĐỨC CHỈ 3.2 TỶ",3000.0,34.0,88.2,"Thành phố Thủ Đức, ,, TP HCM",2.0,1.0,2025-10-22 22:10:08.638773
+Nhadat247_ci38,"Bán nhà xây mới 6 tầng – Thang máy nhập khẩu – Gara ô tô – Lô góc Giang Biên, Long Biên – Giá chỉ",8000.0,38.0,210.5,"Long Biên, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:08.639168
+Nhadat247_ci38,"Bán nhà 4 tầng đường Phạm Văn Chiêu, P. 8, Q. Gò Vấp, DT 88m (4 x 22)m đường 6m, giá: 7 tỷ, ở ngay",7000.0,4.0,1750.0,"Quận Gò Vấp, ,, TP HCM",6.0,7.0,2025-10-22 22:10:08.639351
+Nhadat247_ci38,Bán nhà 6 tầng 40m2 tại Hồ Tùng Mậu,11000.0,40.0,275.0,"Cầu Giấy, ,, Hà Nội",,,2025-10-22 22:10:08.639493
+Nhadat247_ci38,"Shophouse mặt đường 52m, ngay 66 tòa chung cư Vinhomes Ocean Park 1 Hà Nội. Miễn TG",27000.0,90.0,300.0,"Huyện Gia Lâm, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:08.639642
+Nhadat247_ci38,"2PN2WC - 67m2 - Giá 3.7 tỷ - Q7 Riverside Complex, Đào Trí, Phú Thuận",3000.0,66.0,45.5,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:10:08.639793
+Nhadat247_ci38,"Bán gấp nhà tái định cư thuỷ tú Vĩnh Thái Nha Trang, 150m2 full thổ cư, nhà đẹp vào ở ngày đc",6000.0,150.0,40.0,"Thành phố Nha Trang, ,, Khánh Hòa",2.0,2.0,2025-10-22 22:10:08.639943
+Nhadat247_ci38,BÌNH TÂN  - 2 MẶT TIỀN TRƯỚC SAU HỒ VĂN LONG  - 5x20M - 3 TẦNG BTCT - GIÁ NHỈNH  8 TỶ TL,8000.0,102.0,78.4,"Quận Bình Tân, ,, TP HCM",,,2025-10-22 22:10:08.640111
+Nhadat247_ci38,NHÀ XINH TÂN PHÚ -  NỘI THẤT SANG CHẢNH - HẺM 6M (XE HƠI NGỦ TRONG NHÀ) 68M2 - GIÁ CHỈ 10 TỶ TL,10.0,68.0,0.1,"Quận Tân Phú, ,, TP HCM",,,2025-10-22 22:10:08.640417
+Nhadat247_ci38,"SIÊU PHẨM MẶT PHỐ TRỊNH ĐÌNH CỬU THANH XUÂN - 9 TẦNG THANG MÁY GIÁ CHỈ 28,5 TỶ.",28000.0,73.0,383.6,"Thanh Xuân, ,, Hà Nội",,,2025-10-22 22:10:08.640549
+Nhadat247_ci38,"BÁN NHÀ PHỐ _GÓI 6 KHU ĐÔ THỊ MỸ GIA,NHA TRANG",6000.0,100.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",4.0,4.0,2025-10-22 22:10:08.640698
+Nhadat247_ci38,"Bán Gấp Nhà Mặt Phố Đường Số 10, KDC Nông Thổ Sản, Phường Hưng Phú, Cần Thơ: 84m2, 3 Tầng, 3PN,",3000.0,84.0,35.7,"Quận Cái Răng, ,, Cần Thơ",3.0,3.0,2025-10-22 22:10:08.641054
+Nhadat247_ci38,Bán nhà Lâm Du 57m 4tầng - Tặng Nội Thất - Gần Hồ thoáng mát,9000.0,57.0,157.9,"Long Biên, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:08.641405
+Nhadat247_ci38,"Siêu phẩm lô góc 51m² – Hòa Nghĩa, Dương Kinh – Giá chỉ 8xx triệu ZALO 0567 222 555",880000.0,51.0,17254.9,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:08.641545
+Nhadat247_ci38,QUẬN 8 - NHÀ ĐẸP 3 TẦNG BTCT - 42M2 - 2 MẶT HẺM – NHỈNH 5 TỶ,5000.0,42.0,119.0,"Quận 8, ,, TP HCM",,,2025-10-22 22:10:08.641702
+Nhadat247_ci38,HẺM XE HƠI - 2 TẦNG - 26M2 - LẠC LONG QUÂN - TÂN BÌNH - GIÁ 3.XX TỶ,3000.0,26.0,115.4,"Quận Tân Bình, ,, TP HCM",1.0,2.0,2025-10-22 22:10:08.641859
+Nhadat247_ci38,🌟 PHƯỚC ĐÔNG NEWCITY – CƠ HỘI AN CƯ & ĐẦU TƯ VÀNG 🌟,1000.0,100.0,10.0,"Huyện Củ Chi, ,, TP HCM",3.0,2.0,2025-10-22 22:10:08.642005
+Nhadat247_ci38,BÌNH TÂN - ĐƯỜNG 7M XE HƠI TRÁNH - SÁT MẶT TIỀN - SỔ VUÔNG NHƯ A4 – 60m2 – 4 TẦNG BTCT – CHỈ 7.5,7000.0,60.0,116.7,"Quận Bình Tân, ,, TP HCM",,,2025-10-22 22:10:08.642136
+Nhadat247_ci38,"SIÊU PHẨM ĐẦU TƯ CÓ 1 KHÔNG 2 TẠI THẢO ĐIỀN, Q2 cũ Thành phố HCM",28000.0,98.0,285.7,"Quận 2, ,, TP HCM",13.0,13.0,2025-10-22 22:10:08.642297
+Nhadat247_ci38,"Căn hộ N03 Trần Quý Kiên, Cầu Giấy: 61m2, Hơn 4 tỷ, 2 Ngủ 2wc",4000.0,61.0,65.6,"Cầu Giấy, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:08.642456
+Nhadat247_ci38,"Lô đất 48.6m² giá chỉ 5xx triệu – cơ hội đầu tư tại Hợp Đức, Đồ Sơn ZALO 0567 222 555",590000.0,48.0,12291.7,"Quận Đồ Sơn, ,, Hải Phòng",,,2025-10-22 22:10:08.642598
+Nhadat247_ci38,HIẾM - 4 PHÒNG NGỦ - 3WC - CÔNG NĂNG ĐẦY ĐỦ - TRUNG TÂM QUẬN 10 - CÁCH 3/2 100M - CÁCH MẶT TIỀN,4000.0,23.0,173.9,"Quận 10, ,, TP HCM",4.0,6.0,2025-10-22 22:10:08.642747
+Nhadat247_ci38,BÌNH TÂN - LÔ GÓC HAI MẶT TIỀN - KẾT CẤU 4 TẦNG BTCT - HẺM XE HƠI ĐỖ CỬA - NHÀ MỚI VÀO Ở NGAY -,6000.0,68.0,88.2,"Quận Bình Tân, ,, TP HCM",,,2025-10-22 22:10:08.642878
+Nhadat247_ci38,Giải pháp đã có: Bạn đang mệt mỏi vì phải đăng tin thủ công lên từng trang rao vặt?,5000.0,80.0,62.5,"Quận Bình Thuỷ, ,, Cần Thơ",2.0,,2025-10-22 22:10:08.643025
+Nhadat247_ci38,"BÁN KHÁCH SẠN BÌNH THUỶ, CẦN THƠ – DT 200m2 – Kiến trúc hiện đại 18 phòng",16000.0,200.0,80.0,"Quận Bình Thuỷ, ,, Cần Thơ",18.0,18.0,2025-10-22 22:10:08.643175
+Nhadat247_ci38,NHÀ TÂN BÌNH - SÁT MẶT TIỀN - NGANG 7.3m - 41m2 - 4 TẦNG BTCT - NHÀ ĐẸP FULL NỘI THẤT - 8.6 TỶ TL,8000.0,41.0,195.1,"Quận Tân Bình, ,, TP HCM",,,2025-10-22 22:10:08.643308
+Nhadat247_ci38,"Bán đất nền Phổ cổ Hội An - Giá chỉ từ 16,4 Triệu/m2",164.0,150.0,1.1,"Thị xã Điện Bàn, ,, Quảng Nam",,,2025-10-22 22:10:08.643443
+Nhadat247_ci38,"SIÊU PHẨM NHÀ 2 TẦNG MỚI XÂY GIÁ RẺ LONG AN GIÁ CHỈ 1,2 TỶ",1000.0,125.0,8.0,"Huyện Cần Đước, ,, Long An",3.0,2.0,2025-10-22 22:10:14.137130
+Nhadat247_ci38,"CẦN BÁN NHANH NHÀ 32M2, 4T, 8 TỶ NHỈNH TẠI HỒ TÙNG MẬU, NHÀ ĐẸP, Ở NGAY, OTO ĐỖ TRƯỚC CỬA , KINH D",8000.0,32.0,250.0,"Bắc Từ Liêm, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:14.137309
+Nhadat247_ci38,"Lô đất đẹp 53.3m² giá chỉ 5xx triệu – hiếm có tại Tân Phong, Kiến Thụy ZALO 0567 222 555",590000.0,53.0,11132.1,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:14.137453
+Nhadat247_ci38,"Lô góc 60m² giá chỉ 7xx triệu – cơ hội đầu tư hiếm tại Tân Phong, Kiến Thụy] ZALO 0567 222 555",795000.0,60.0,13250.0,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:14.137866
+Nhadat247_ci38,"Bán nhà HXH Bình Tân – 52m² giá chỉ 3.39 tỷ, pháp lý chuẩn hỗ trợ vay bank",3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:10:14.138117
+Nhadat247_ci38,HOT!!!Nhà Bình Tân gần cầu vượt Hương Lộ 2 – Giá rẻ chỉ 3 tỷ hơn có ngay nhà HXH,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:10:14.138494
+Nhadat247_ci38,🔥 NHÀ ĐẸP – Ở NGAY – VỊ TRÍ TRUNG TÂM PHỐ HÀO NAM 🔥,7000.0,35.0,200.0,"Đống Đa, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:14.138683
+Nhadat247_ci38,"Bán nhà riêng tại Phường Lĩnh Nam, Hoàng Mai, Hà Nội giá 6 tỷ  50 triệu",6000.0,30.0,200.0,"Hoàng Mai, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:14.138855
+Nhadat247_ci38,"gò vấp: nhà ngõ lê đức thọ 60m2, 1 trệt, sổ hồng, giá hời chỉ 6 tỷ",6000.0,60.0,100.0,"Quận Gò Vấp, ,, TP HCM",1.0,1.0,2025-10-22 22:10:14.139017
+Nhadat247_ci38,"HÀNG HIẾM NHẤT KHU VỰC=>Bán nhà HXH Bình Tân – 52m² giá chỉ nhỉnh 3 tỷ, pháp lý chuẩn",3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:10:14.139177
+Nhadat247_ci38,"Bán căn nhà Trần Cung, Giá tốt- ở ngay, 33m², 4,6 tỷ",4000.0,32.0,125.0,"Cầu Giấy, ,, Hà Nội",,,2025-10-22 22:10:14.139310
+Nhadat247_ci38,"NHÀ PHỐ BÌNH THUỶ,CẦN THƠ – 10x60m(600m2) – 1 trệt 1 lầu – khu vực trung tâm – Giá bán 35 tỷ ( có",35000.0,600.0,58.3,"Quận Bình Thuỷ, ,, Cần Thơ",4.0,4.0,2025-10-22 22:10:14.139480
+Nhadat247_ci38,CĂN HỘ CAO CẤP SUN NHA TRANG SẮP SỬA MỞ BÁN,8000.0,80.0,100.0,"Thành phố Nha Trang, ,, Khánh Hòa",2.0,3.0,2025-10-22 22:10:14.139641
+Nhadat247_ci38,"SHOPHOUSE  VLASTA BIỂN SẦM SƠN, SỔ LÂU DÀI.  CK 11%. TẶNG 600TR. LH: 0966 343 969",6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:14.139775
+Nhadat247_ci38,"Bán nhà Lê Đình Thám, Tân Phú - 105m2, 5m1, 3 Tầng - Hẻm 6m xe tải thông",10000.0,105.0,95.2,"Quận Tân Phú, ,, TP HCM",3.0,4.0,2025-10-22 22:10:14.139925
+Nhadat247_ci38,73m2 - Giá 4 tỷ - Căn góc 2PN2WC Q7 Riverside - Đào Trí - Phú Thuận,4000.0,70.0,57.1,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:10:14.140077
+Nhadat247_ci38,"ĐẤT ĐẤU GIÁ XUÂN ÚC 2 – NGAY TRƯỜNG HỌC, ĐƯỜNG 12M – GIÁ CHỈ 1,5X TỶ  ZALO 0567 222 555",1000.0,104.0,9.6,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:14.140216
+Nhadat247_ci38,"ĐẤT HIẾM HOÀ NGHĨA – NGÕ Ô TÔ, GIÁ CHỈ 9XX TRIỆU  ZALO 0567 222 555",980000.0,46.0,21304.3,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:14.140351
+Nhadat247_ci38,"Toà N02 Trần Quý Kiên, Cầu Giấy: 60m2, 4,7 Tỷ, 2 Ngủ 2wc",4000.0,60.0,66.7,"Cầu Giấy, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:14.140503
+Nhadat247_ci38,"SHOPHOUSE  VLASTA BIỂN SẦM SƠN,  CK 11%. TẶNG 600TR. LH: 0966 343 969",6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:14.140633
+Nhadat247_ci38,✨ SỞ HỮU ĐẤT HỘI AN – MỞ RA CƠ HỘI TƯƠNG LAI – ĐƯỜNG AN DƯƠNG VƯƠNG✨,164.0,150.0,1.1,"Thị xã Điện Bàn, ,, Quảng Nam",,,2025-10-22 22:10:14.140771
+Nhadat247_ci38,Nhà Mặt Tiền Quận Bình Tân - Liền Kề Khu Tên Lửa - Giá Siêu Tốt,7000.0,88.0,79.5,"Quận Bình Tân, ,, TP HCM",4.0,5.0,2025-10-22 22:10:14.140916
+Nhadat247_ci38,63m2 - 2 TẦNG BTCT - CHỈ NHĨNH 3 TỶ - GẦN MẶT TIỀN,3000.0,63.0,47.6,"Quận 12, ,, TP HCM",4.0,2.0,2025-10-22 22:10:14.141093
+Nhadat247_ci38,CHỈNH HƠN 4TY - 20.2M2 - PHAN TÂY HỒ - p7- PHÚ NHUẬN.,4000.0,20.0,200.0,"Quận Phú Nhuận, ,, TP HCM",2.0,2.0,2025-10-22 22:10:14.141245
+Nhadat247_ci38,"SHOPHOUSE  VLASTA BIỂN SẦM SƠN, MẶT BIỂN, SỔ LÂU DÀI.  LH: 0966 343 969",6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:14.141378
+Nhadat247_ci38,"Chủ hạ 50tr giá mới 4.02ty
+
+Quận 11 - Lạc Long quân",4000.0,24.0,166.7,"Quận 11, ,, TP HCM",2.0,1.0,2025-10-22 22:10:14.141538
+Nhadat247_ci38,"BÁN NHÀ CẤP 4 50M2 – ĐƯỜNG KHA VẠN CÂN, TP. THỦ ĐỨC CHỈ NHỈNH 2 TỶ",2000.0,51.0,39.2,"Thành phố Thủ Đức, ,, TP HCM",2.0,1.0,2025-10-22 22:10:14.141706
+Nhadat247_ci38,"🔥 Đất Phấn Dũng – Hưng Đạo, đường 12m, giá hiếm dưới 30tr/m²  ZALO 0567 222 555",29000.0,129.0,224.8,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:14.141845
+Nhadat247_ci38,🔥 Đất thổ cư Minh Tân – Giá rẻ chỉ từ 7xx triệu  ZALO 0567 222 555,750000.0,73.0,10274.0,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:14.142000
+Nhadat247_ci38,"HIẾM -HẺM XE HƠI ĐỖ CỬA LÊ VĂN SỸ Q3 - NHÀ ĐẸP - TRỆT, 3 LẦU, SÂN THƯỢNG - NỞ HẬU TÀI LỘC - CHỈ",8000.0,3.0,2666.7,"Quận 3, ,, TP HCM",,4.0,2025-10-22 22:10:17.288978
+Nhadat247_ci38,"HXH GẦN CHỢ HẠNH THÔNG TÂY, CV LÀNG HOA- 34M2- NHÀ MỚI 5 TẦNG 3PN 3WC- TẶNG FULL NT- NHỈNH 6 TỶ",6000.0,34.0,176.5,"Quận Gò Vấp, ,, TP HCM",3.0,3.0,2025-10-22 22:10:17.289179
+Nhadat247_ci38,NHANH THÌ CÒN - PHÚ NHUẬN - HẺM KINH DOANH 🚘 XE TẢI THÔNG - NGANG KHỦNG 4.7M - 4 TẦNG - SÂN,5000.0,33.0,151.5,"Quận Phú Nhuận, ,, TP HCM",,2.0,2025-10-22 22:10:17.289332
+Nhadat247_ci38,HẺM AN NINH CÁCH MT HUỲNH VĂN BÁNH 20m - 3PN FULL NỘI THẤT VÀO Ở NGAY.,5000.0,48.0,104.2,"Quận Phú Nhuận, ,, TP HCM",3.0,2.0,2025-10-22 22:10:17.289485
+Nhadat247_ci38,BÁN ĐẤT MẶT PHỐ LÊ LỢI – TRUNG TÂM HÀ ĐÔNG,16000.0,44.0,363.6,"Hà Đông, ,, Hà Nội",,,2025-10-22 22:10:17.289621
+Nhadat247_ci38,"🔥 Đất tái định cư Vinhomes Dương Kinh – Giá hiếm chỉ 1,4 tỷ  ZALO 0567 222 555",1000.0,40.0,25.0,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:17.289755
+Nhadat247_ci38,VĂN QUÁN - SIÊU PHẨM PHÂN LÔ – 2 MẶT NGÕ – NHÀ 4TẦNG - giá 8.9 tỷ,8000.0,43.0,186.0,"Hà Đông, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:17.289902
+Nhadat247_ci38,"Hà Quang 2 đường số 4 Thích Quảng  Đức ( gần trục đường số 7 )
+Giá 96 ép cọc riêng ~ 11tỷ
+Lh :",11000.0,122.0,90.2,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,,2025-10-22 22:10:17.290184
+Nhadat247_ci38,"Chính chủ cần tiền bán lô DC 13-35. giá 1.750 tỷ , 105m2 , Dự án Cầu Trúc Sông Công . 0868 878 818",1000.0,105.0,9.5,"Thành phố Sông Công, ,, Thái Nguyên",,,2025-10-22 22:10:17.290317
+Nhadat247_ci38,"BÂN NHÀ CẤP 4 - GÒ VẤP - NGUYỄN VĂN KHỐI - HXH - THÔNG PHẠM VĂN CHIÊU - 5 x17,3 - NHỈNH 4 TỶ.,",4000.0,74.0,54.1,"Quận Gò Vấp, ,, TP HCM",2.0,1.0,2025-10-22 22:10:17.290689
+Nhadat247_ci38,"CẦN BÁN NHÀ ĐÔNG NGẠC 37M2, 3 T, 6 TỶ NHỈNH, NHÀ ĐẸP, MẶT PHỐ KINH DOANH,  Ở NGAY.",6000.0,37.0,162.2,"Bắc Từ Liêm, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:17.290847
+Nhadat247_ci38,"ĐẤT NỀN 144M² – ĐƯỜNG 12M – TRÁI TIM PHÚ MỸ, BRVT",5000.0,144.0,34.7,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:17.290987
+Nhadat247_ci38,"BÁN NHÀ QUẬN 7, 4 x 14.5m, GẦN HUỲNH TẤN PHÁT, HẺM 6m, 3 TẦNG, 6.x TỶ",6000.0,4.0,1500.0,"Quận 7, ,, TP HCM",,3.0,2025-10-22 22:10:17.291132
+Nhadat247_ci38,NHÀ 2 TẦNG - KỀ TÂN PHÚ - HẺM XE HƠI - CHỈ HƠN 3 TỶ,3000.0,30.0,100.0,"Quận Bình Tân, ,, TP HCM",2.0,2.0,2025-10-22 22:10:17.291414
+Nhadat247_ci38,BÁN MẢNH ĐẤT 80M2 NỞ HẬU TẠI BẮC BIÊN LONG BIÊN,115000.0,80.0,1437.5,"Long Biên, ,, Hà Nội",,,2025-10-22 22:10:17.291693
+Nhadat247_ci38,"Bán nhà riêng tại Đường Định Công Thượng, Phường Định Công, Hoàng Mai, Hà Nội giá 4 tỷ  900 triệu",4000.0,25.5,156.9,"Hoàng Mai, ,, Hà Nội",2.0,3.0,2025-10-22 22:10:17.291850
+Nhadat247_ci38,"Bán nhà Đường Khuông Việt - 60m2, Ngang 6m, 5 Tầng - 7 PN",6000.0,60.0,100.0,"Quận Tân Phú, ,, TP HCM",7.0,7.0,2025-10-22 22:10:17.292147
+Nhadat247_ci38,"NHÀ CẤP 4 – LÀNG ĐHQG, GẦN BXMĐ MỚI chỉ nhỉnh 2 Tỷ",2000.0,60.0,33.3,"Thị xã Dĩ An, ,, Bình Dương",2.0,1.0,2025-10-22 22:10:17.292293
+Nhadat247_ci38,"Chỉ 500 triệu sở hữu ngay căn nhà mới xây ở gần KCN Phước Đông, sổ hồng riêng, hoàn công đầy đủ",1000.0,150.0,6.7,"Huyện Hóc Môn, ,, TP HCM",4.0,4.0,2025-10-22 22:10:17.292438
+Nhadat247_ci38,"Sở Hữu Ngay Nhà Phố 83m², 4 Tầng, An Phú Thuận An, Có Phòng Xông Hơi, Giá 6.2 Tỷ",6000.0,83.0,72.3,"Thị xã Thuận An, ,, Bình Dương",4.0,5.0,2025-10-22 22:10:17.292583
+Nhadat247_ci38,"🌟 Đất nền Riveria – Gần Biển – Giáp Hội An – Giá chỉ từ 16,4tr/m2 🌟",164.0,150.0,1.1,"Thị xã Điện Bàn, ,, Quảng Nam",,,2025-10-22 22:10:17.292873
+Nhadat247_ci38,BÁN NHÀ ĐƯỜNG BÙI THẾ MỸ QUẬN TÂN BÌNH - 5 TẦNG CÒN MỚI,4000.0,31.0,129.0,"Quận Tân Bình, ,, TP HCM",3.0,4.0,2025-10-22 22:10:17.293026
+Nhadat247_ci38,🔥 SIÊU PHẨM THE ZEI – 8 LÊ ĐỨC THỌ – CĂN ĐẸP HIẾM – BÁN GẤP! 🔥,10000.0,84.0,119.0,"Cầu Giấy, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:17.293175
+Nhadat247_ci38,"BÁN NHÀ ĐƯỜNG HUỲNH TẤN PHÁT QUẬN 7, 60M2 ĐANG CHO THUÊ",11000.0,56.0,196.4,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:10:17.293334
+Nhadat247_ci38,"Cần bán gấp nhà mặt tiền gần chợ Tân Bình, nhỉnh 5ty",5000.0,41.0,122.0,"Quận Tân Bình, ,, TP HCM",4.0,3.0,2025-10-22 22:10:17.293486
+Nhadat247_ci38,"CẦN BÁN MẢNH ĐẤT ĐẸP TẠI HẢI BỐI, ĐÔNG ANH, HÀ NỘI",6000.0,65.0,92.3,"Huyện Đông Anh, ,, Hà Nội",,,2025-10-22 22:10:19.785090
+Nhadat247_ci38,"BÁN NHÀ ĐẸP 3 TẦNG HXH GẦN NGUYỄN DUY TRINH, LÃ XUÂN OAI CHỈ 5.5 TỶ",5000.0,56.0,89.3,"Quận 9, ,, TP HCM",4.0,3.0,2025-10-22 22:10:19.785468
+Nhadat247_ci38,Căn góc 69m2 - Giá 4.11 tỷ - 2PN2WC - View Landmark 81 - Q7 Riverside,4000.0,70.0,57.1,"Quận 7, ,, TP HCM",2.0,2.0,2025-10-22 22:10:19.785833
+Nhadat247_ci38,1.7 Tỷ Có Nhà 2 Tầng Khu đô thị mới Tây Ninh – Thật Không?,1000.0,100.0,10.0,"Huyện Trảng Bàng, ,, Tây Ninh",3.0,2.0,2025-10-22 22:10:19.786160
+Nhadat247_ci38,"BÁN CĂN HỘ GOLDMARK CITY HỒ TÙNG MẬU, 79M2, 7 TỶ, FULL NỘI THẤT, CĂN HỘ ĐẸP, Ở NGAY.",7000.0,79.0,88.6,"Bắc Từ Liêm, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:19.786547
+Nhadat247_ci38,"Bán đất 456m2 thổ cư , đường oto Q2 cũ, phường bình trưng đông cữ",28000.0,456.0,61.4,"Quận 2, ,, TP HCM",,,2025-10-22 22:10:19.786845
+Nhadat247_ci38,"Bán đất giá hiếm Tĩnh Hải Dương Kinh – đầu tư sinh lời, chỉ từ 1x triệu/m² – ZALO 0567 222 555",2000.0,183.0,10.9,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:19.787007
+Nhadat247_ci38,"🌟 Nhà 3 Tầng Hiện Đại Hòa Xuân – Full Nội Thất Cao Cấp, Giá 8.1 Tỷ 🌟",8000.0,100.0,80.0,"Quận Cẩm Lệ, ,, Đà Nẵng",3.0,4.0,2025-10-22 22:10:19.787186
+Nhadat247_ci38,"ĐẤT NỀN 144M² – ĐƯỜNG 12M – PHƯỜNG PHƯỚC HÒA, TX. PHÚ MỸ, BRVT",5000.0,144.0,34.7,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:19.787337
+Nhadat247_ci38,"Chính chủ cần nhượng  lại căn nhà tại ngõ 282 Kim Giang, DT36m2, 4 tầng giá 7,6 tỷ.",7000.0,36.0,194.4,"Hoàng Mai, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:19.787507
+Nhadat247_ci38,"2 lô đất đấu giá Suối Rồng Đồ Sơn – giá 23,x tr/m²  ZALO 0567 222 555",23000.0,144.0,159.7,"Quận Đồ Sơn, ,, Hải Phòng",,,2025-10-22 22:10:19.787902
+Nhadat247_ci38,"Tòa 9 tầng thang máy phố Đỗ Quang, Cầu Giấy, khu phân lô, vỉa hè ô tô tránh, 75m2, 50 tỷ",50000.0,75.0,666.7,"Cầu Giấy, ,, Hà Nội",,,2025-10-22 22:10:19.788448
+Nhadat247_ci38,"Đất 97,6m² gần Vinhomes Dương Kinh – giá chỉ hơn 2 tỷ  ZALO 0567 222 555",2000.0,97.0,20.6,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:19.788913
+Nhadat247_ci38,SIÊU PHẨM ĐẤT VÀNG HIẾM – ĐẦU TƯ MAX ĐỈNH,18000.0,76.0,236.8,"Huyện Đông Anh, ,, Hà Nội",,,2025-10-22 22:10:19.789079
+Nhadat247_ci38,Cơ hội đầu tư sinh lãi vốn tại biển Quất Lâm Nam Định (Ninh Bình).,3000.0,100.0,30.0,"Huyện Giao Thủy, ,, Nam Định",,,2025-10-22 22:10:19.789374
+Nhadat247_ci38,"Lô góc 60m² – sát KCN Ngũ Phúc, giá chỉ 1,09 tỷ  ZALO 0567 222 555",1000.0,60.0,16.7,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:19.789523
+Nhadat247_ci38,"CƠ HỘI ĐẦU TƯ SINH LÃI – ĐẤT BIỂN QUẤT LÂM, NAM ĐỊNH (NINH BÌNH)",1000.0,100.0,10.0,"Huyện Giao Thủy, ,, Nam Định",,,2025-10-22 22:10:19.789882
+Nhadat247_ci38,CƠ HỘI ĐẦU TƯ – ĐẤT ĐƯỜNG N21 BICONSI,3000.0,100.0,30.0,"Thị xã Dĩ An, ,, Bình Dương",,,2025-10-22 22:10:19.790055
+Nhadat247_ci38,"Đất 135m² – mặt đường nhựa 10m trung tâm Tân Thành, giá chỉ từ 2x triệu/m²  ZALO 0567 222 555",24000.0,135.0,177.8,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:19.790205
+Nhadat247_ci38,Nhà phân lô Hà Kế Tấn một nhà ra phố 40m2 5 tầng 10.5 tỷ,10000.0,40.0,250.0,"Thanh Xuân, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:19.790368
+Nhadat247_ci38,"Lô góc 94,8m² – mặt đường 402 Tư Thủy, giá chỉ nhỉnh 3 tỷ  ZALO 0567 222 555",790000.0,94.0,8404.3,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:19.790512
+Nhadat247_ci38,"Đất 75m² – Giá chỉ 7xx triệu, lô hiếm trung tâm Tân Phong  ZALO 0567 222 555",790000.0,75.0,10533.3,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:19.790655
+Nhadat247_ci38,"Bán lô đất đẹp DC17-11 95m², giá chỉ 1 tỷ 750 triệu Đối diện hồ điều hòa & công viên xanh",1000.0,95.0,10.5,"Thành phố Sông Công, ,, Thái Nguyên",,,2025-10-22 22:10:19.790801
+Nhadat247_ci38,"CHÍNH CHỦ CHO THUÊ CĂN HỘ VIEW VINUNI – S2.17, 2N2VS FULL ĐỒ, CHỈ 8 tr/tháng",8.0,65.0,0.1,"Huyện Gia Lâm, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:19.790963
+Nhadat247_ci38,"3,5HA ĐỒNG NAI BÙ ĐĂNG BÌNH PHƯỚC 1,2 TỶ",1000.0,35.0,28.6,"Huyện Bù Đăng, ,, Bình Phước",,,2025-10-22 22:10:19.791109
+Nhadat247_ci38,"Bán đất tại Đường 32, Thị trấn Phúc Thọ, Phúc Thọ, Hà Nội, 50 triệu / m2, 89 m2",4000.0,89.0,44.9,"Huyện Phúc Thọ, ,, Hà Nội",,,2025-10-22 22:10:19.791251
+Nhadat247_ci38,"BÁN LÔ ĐẤT KĐT LÊ HỒNG PHONG 1 –VỊ TRÍ ĐẸP, ĐƯỜNG RỘNG 15M Lh 0969232231 gặp Phúc",7000.0,90.0,77.8,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:10:19.791411
+Nhadat247_ci38,"CHỈ 5.6 TỶ, NHÀ MẶT TIỀN HUỲNH VĂN NGHỆ 70M2 NGANG 4.1 DÀI 17, GÒ VẤP",5000.0,70.0,71.4,"Quận Gò Vấp, ,, TP HCM",2.0,2.0,2025-10-22 22:10:19.791574
+Nhadat247_ci38,Hiếm Nhà Thạch Bàn 6 tầng – nội thất cao cấp – ô tô đỗ cửa,8000.0,42.0,190.5,"Long Biên, ,, Hà Nội",5.0,4.0,2025-10-22 22:10:22.272704
+Nhadat247_ci38,246m2 Trục Chính Chằm Seo,4000.0,246.0,16.3,"Huyện Quốc Oai, ,, Hà Nội",,,2025-10-22 22:10:22.272863
+Nhadat247_ci38,🔥 NHÀ 2 TẦNG – HIỆP BÌNH PHƯỚC – GIÁ CHỈ 5.9 TỶ,5000.0,98.0,51.0,"Thành phố Thủ Đức, ,, TP HCM",3.0,2.0,2025-10-22 22:10:22.273034
+Nhadat247_ci38,HÀNG SIÊU HIẾM - GIÁ SIÊU TỐT - CHỐT NGAY XE HƠI NGỦ TRONG SÂN NGAY KẾ BÊN TTHC TP THỦ ĐỨC Chỉ 9 tỷ,9000.0,87.0,103.4,"Thành phố Thủ Đức, ,, TP HCM",4.0,3.0,2025-10-22 22:10:22.273196
+Nhadat247_ci38,"SIÊU PHẨM NHÀ 7 TẦNG THANG MÁY – MẶT PHỐ KINH DOANH – GARA 2 Ô TÔ – GIÁ 26,8 TỶ",26000.0,80.0,325.0,"Long Biên, ,, Hà Nội",6.0,7.0,2025-10-22 22:10:22.273360
+Nhadat247_ci38,Bán nhà Trịnh Đình Trọng - 112m2 (4.3 x 26)m - 4 Tầng - Hẻm 10m xe tải thông,12000.0,112.0,107.1,"Quận Tân Phú, ,, TP HCM",11.0,11.0,2025-10-22 22:10:22.273525
+Nhadat247_ci38,"NHÀ SIÊU ĐẸP – HIỆP NHẤT, QUẬN TÂN BÌNH – 50M² – CHỈ 9.X TỶ",13000.0,89.0,146.1,"Quận 10, ,, TP HCM",3.0,5.0,2025-10-22 22:10:22.273684
+Nhadat247_ci38,"TÌM CHỦ NHÂN MỚI cho biệt thự 140m2 mặt tiền đường số 672, P.Phước Long B, Q9",13000.0,140.0,92.9,"Quận 9, ,, TP HCM",5.0,5.0,2025-10-22 22:10:22.273844
+Nhadat247_ci38,"Biệt thự 200m2 siêu đẹp tại đường Đình Phong Phú, p.Tăng Nhơn Phú, Q9",11000.0,200.0,55.0,"Quận 9, ,, TP HCM",5.0,5.0,2025-10-22 22:10:22.274004
+Nhadat247_ci38,"Siêu hiếm Đàm Quang Trung 5tầng - ngõ nông - giá 6,5tỷ",6000.0,30.0,200.0,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:22.274168
+Nhadat247_ci38,🏡 CĂN HỘ 89 PHÙNG - GẦN BV 103 – 2 NGỦ 2 VS SỔ ĐỎ CHUẨN 60M GIÁ 4x tỉ nhỏ,4000.0,60.0,66.7,"Hà Đông, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:22.274319
+Nhadat247_ci38,"Mặt tiền Nguyễn Văn Tạo _ HIệp Phước _ Nhà Bè 1800m2 đất nông nghiệp giá 5,5 tr/m2",9000.0,1.0,9000.0,"Huyện Nhà Bè, ,, TP HCM",,,2025-10-22 22:10:22.274454
+Nhadat247_ci38,"Đất mặt đường Hải Phong – 87,7m² vuông vắn  Sát Vinhomes Golden City  Giá chỉ 50 triệu/m²  ZALO",50000.0,87.0,574.7,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:22.274585
+Nhadat247_ci38,"🌟 PHƯỚC ĐÔNG NEWCITY – GIẢI PHÁP AN CƯ CHO NGƯỜI TRẺ, GIÁ CHỈ 579 TRIỆU",1000.0,64.0,15.6,"Huyện Trảng Bàng, ,, Tây Ninh",2.0,2.0,2025-10-22 22:10:22.274869
+Nhadat247_ci38,"Đất tái định cư Vinhomes Dương Kinh – 99,4m² vuông vắn, đường 10m vỉa hè 3m  Giá chỉ 4x triệu/m²",46000.0,99.0,464.6,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:22.275270
+Nhadat247_ci38,579Tr nhận nhà ngay KCN Phước Đông Trảng Bàng Tây Ninh  Vy KAH,1000.0,100.0,10.0,"Huyện Trảng Bàng, ,, Tây Ninh",3.0,2.0,2025-10-22 22:10:22.275418
+Nhadat247_ci38,"CẦN BÁN NHÀ AN DƯƠNG VƯƠNG- PHÚ THƯỢNG, 32 M2, 5T THANG MÁY, 8 TỶ, NHÀ ĐẸP, Ở NGAY.",8000.0,32.0,250.0,"Tây Hồ, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:22.275567
+Nhadat247_ci38,"Nhà đẹp cần bán, có nội thất, đường oto ra vào, Sổ hồng sang tên ngay, Giá còn bớt",3000.0,60.0,50.0,"Thành phố Thủ Đức, ,, TP HCM",2.0,2.0,2025-10-22 22:10:22.275715
+Nhadat247_ci38,"BIỆT THỰ MINI TRẦN PHÚ GẦN HV AN NINH, 60M, 4T, Ô TÔ TRÁNH, CHỈ HƠN 17 TỶ",17000.0,60.0,283.3,"Hà Đông, ,, Hà Nội",5.0,4.0,2025-10-22 22:10:22.275860
+Nhadat247_ci38,Bán nhà phố - Shophouse KVG Mozzadiso gói 6 KĐT Mỹ Gia,6000.0,100.0,60.0,"Thành phố Nha Trang, ,, Khánh Hòa",3.0,4.0,2025-10-22 22:10:22.276163
+Nhadat247_ci38,"Bán đất Hòa Nghĩa – Dương Kinh, 71,2m² sổ đỏ, sử dụng gần 100m², view ao thoáng mát  Giá chỉ 9xx",990000.0,71.0,13943.7,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:22.276295
+Nhadat247_ci38,"Nhỉnh 3tỷ TL_Bán nhà 1trệt 1lầu 90m² đường Hà Huy Giáp sát cạnh Tỉnh Ủy ĐN, P Quyết Thắng cũ",3000.0,59.0,50.8,"Thành phố Biên Hòa, ,, Đồng Nai",2.0,2.0,2025-10-22 22:10:22.276440
+Nhadat247_ci38,"CHÍNH CHỦ GỬI BÁN NHÀ 3 TẦNG – 36m², TỔ 26, SÁT CHỢ LẮP GHÉP",3000.0,36.0,83.3,"Huyện Đông Anh, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:22.276593
+Nhadat247_ci38,"Chính chủ cần bán lô đất nền DC7B-10 KĐT Cầu Trúc Sông Công 103.75m2, giá 1,85 tỷ",1000.0,103.0,9.7,"Thành phố Sông Công, ,, Thái Nguyên",,,2025-10-22 22:10:22.276726
+Nhadat247_ci38,Nhà phân lô giải Phóng ô tô vào nhà kinh doanh đỉnh 36m2 5 tầng,9000.0,36.0,250.0,"Hoàng Mai, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:22.276868
+Nhadat247_ci38,TÔI CHÍNH CHỦ CẦN BÁN GẤP NHÀ PHÚ THƯỢNG - GIÁP KHU ĐT CIPUTRA - NAM THĂNG LONG - DT 33m2x6T -,7000.0,33.0,212.1,"Tây Hồ, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:22.277020
+Nhadat247_ci38,"Bán đất trục chính phố Hải Thành – cách 353 chỉ 150m, lô 86m² hiếm  Giá 2,9 tỷ  ZALO 0567 222 555",2000.0,86.0,23.3,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.060051
+Nhadat247_ci38,Cần bán nhà mặt phố HUỲNH TẤN PHÁT Q7 GIÁ CỰC HẤP DẪN,51000.0,327.0,156.0,"Quận 7, ,, TP HCM",5.0,3.0,2025-10-22 22:10:25.060227
+Nhadat247_ci38,"NHÀ 2 TẦNG 3 MẶT THOÁNG – KIỆT NHỰA Ô TÔ CÓ LỀ NGUYỄN HUY LƯỢNG, THANH KHÊ – CÁCH BIỂN NGUYỄN TẤT",4000.0,60.0,66.7,"Quận Thanh Khê, ,, Đà Nẵng",3.0,2.0,2025-10-22 22:10:25.060386
+Nhadat247_ci38,"Bán đất rẻ nhất Tân Thành – Dương Kinh, 81,5m², đường 8m thông tứ phía  Giá chỉ 2,2xx tỷ  ZALO",2000.0,81.0,24.7,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.060528
+Nhadat247_ci38,"Bán đất hiếm 123m² mặt đường Trần Minh Thắng – giá chỉ 2x triệu/m², tiềm năng tăng mạnh  ZALO 0567",3000.0,123.0,24.4,"Quận Đồ Sơn, ,, Hải Phòng",,,2025-10-22 22:10:25.060661
+Nhadat247_ci38,MIÊU NHA TÂY MỖ -  NHÀ ĐẸP - LÔ GÓC - 3 MẶT THOÁNG - FULL NỘI THẤT - Ô TÔ CÁCH 50 m - TIỆN ÍCH,6000.0,37.0,162.2,"Nam Từ Liêm, ,, Hà Nội",5.0,5.0,2025-10-22 22:10:25.060813
+Nhadat247_ci38,Giảm 200tr giá mới 5.1 tỷ Tl - 4 TẦNG BTCT - 4 PHÒNG NGỦ,5000.0,45.0,111.1,"Quận 8, ,, TP HCM",4.0,3.0,2025-10-22 22:10:25.060962
+Nhadat247_ci38,🏡 CHÍNH CHỦ Gửi   - VỊ TRÍ VÀNG – NGAY AEON  – 52M2 - NỞ HẬU TÀI LỘC - HXH - NHỈNH 4🧄,4000.0,52.0,76.9,"Quận Bình Tân, ,, TP HCM",2.0,2.0,2025-10-22 22:10:25.061114
+Nhadat247_ci38,HÀNG HIẾM - NHÀ 4 TẦNG HẺM XE TẢI - NGANG KHỦNG 5.5M - KỀ BÊN HIỆP THÀNH CITY💪,7000.0,50.0,140.0,"Quận 12, ,, TP HCM",3.0,4.0,2025-10-22 22:10:25.061264
+Nhadat247_ci38,Nhà phố Tây Ninh từ 579Tr nhận nhà ngay  VY KAH,1000.0,100.0,10.0,"Huyện Trảng Bàng, ,, Tây Ninh",3.0,2.0,2025-10-22 22:10:25.061417
+Nhadat247_ci38,"Phan Anh,Bình Trị Đông, Quận Bình Tân – HXH  60m² – 5 tầng – 7.3 tỷ TL",7000.0,60.0,116.7,"Quận Bình Tân, ,, TP HCM",5.0,5.0,2025-10-22 22:10:25.061727
+Nhadat247_ci38,NHÀ 5 TẦNG 56M2 NGUYỄN VĂN LUÔNG  NGAY MẶT LỘ NHỰA 10M - KHU KINH DOANH - NHỈNH 9 TỶ,9000.0,56.0,160.7,"Quận 6, ,, TP HCM",5.0,5.0,2025-10-22 22:10:25.061874
+Nhadat247_ci38,"🏠 Bán Nhà + dãy trọ 10 phòng, Tân Đông Hiệp, Dĩ An, 210m2 (ngang 10), đường ô tô, giá Đầu Tư 3,9",3000.0,210.0,14.3,"Thị xã Dĩ An, ,, Bình Dương",10.0,,2025-10-22 22:10:25.062022
+Nhadat247_ci38,"LÔ GÓC TRUNG NGHĨA 85M² – NGÕ Ô TÔ, GẦN ĐƯỜNG 353 – GIÁ CHỈ 1.5X TỶ  ZALO 0567 222 555",1000.0,85.0,11.8,"Quận Đồ Sơn, ,, Hải Phòng",,,2025-10-22 22:10:25.062173
+Nhadat247_ci38,ĐẤT MẶT ĐƯỜNG HẢI PHONG – 95.3M² GIÁ CHỈ 4.8X TỶ – LÔ HIẾM TRỤC CHÍNH VINHOMES DƯƠNG KINH  ZALO,4000.0,95.0,42.1,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.062307
+Nhadat247_ci38,♦️BIỆT THỰ THẠCH BÀN48m2 x5 TẦNG-LÔ GÓC-VỈA HÈ-GARA Ô TÔ-HỒ ĐIỀU HOÀ-FULL NỘI THẤT GIÁ HỢP LÝ,14000.0,48.0,291.7,"Long Biên, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:25.062455
+Nhadat247_ci38,"TUYỆT PHẨM ĐƯỜNG TRƯỜNG LƯU NHÀ ĐANG XÂY - 3 TẦNG - 5 TỶ - DIỆN TÍCH 53m²
+-",5000.0,53.0,94.3,"Quận 9, ,, TP HCM",2.0,3.0,2025-10-22 22:10:25.062603
+Nhadat247_ci38,Đầu tư F0 phân lô Minh Tân – giá chỉ 9xx triệu/lô  ZALO 0567 222 555,950000.0,65.0,14615.4,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:25.062735
+Nhadat247_ci38,Biệt thự trung tâm Sài Đồng – Cơ hội đầu tư hiếm có tại Long Biên,4000.0,160.0,25.0,"Long Biên, ,, Hà Nội",6.0,4.0,2025-10-22 22:10:25.062883
+Nhadat247_ci38,Bán nhà HXH Bình Hưng Hòa B Bình Tân – Nhà 52m2 giá chỉ 3.35 tỷ,3000.0,52.0,57.7,"Quận Bình Tân, ,, TP HCM",2.0,1.0,2025-10-22 22:10:25.063030
+Nhadat247_ci38,Siêu phẩm đất Gõ 81 Tân Thành -- Dương Kinh – giá chỉ 30tr/m²  ZALO 0567 222 555,3000.0,107.0,28.0,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.063161
+Nhadat247_ci38,"Đất mặt đường thôn Tân Phong -- Kiến Hải – giá chỉ 1,6x tỷ  ZALO 0567 222 555",1000.0,9.0,111.1,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:25.063292
+Nhadat247_ci38,Đất hiếm sát Cầu Rào 3 – giá chỉ 1.1x tỷ  ZALO 0567 222 555,1000.0,74.0,13.5,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.063423
+Nhadat247_ci38,"Đất ngõ ô tô giá chỉ 8xx triệu – Mạc Đăng Doanh, Hưng Đạo, Dương Kinh  ZALO 0567 222 555",890000.0,51.0,17451.0,"Quận Dương Kinh, ,, Hải Phòng",,,2025-10-22 22:10:25.063579
+Nhadat247_ci38,"Bán đất nền Khu đô thị Cầu Trúc Sông Công. Lô DC04-39, 105m, giá chỉ 1.75 tỷ",1000.0,105.0,9.5,"Thành phố Sông Công, ,, Thái Nguyên",,,2025-10-22 22:10:25.063714
+Nhadat247_ci38,"Bán đất F0 giá hiếm chỉ 1,3x tỷ – lô đẹp Lộc Xá, Kiến Thụy, Hải Phòng  ZALO 0567 222 555",1000.0,74.0,13.5,"Huyện Kiến Thuỵ, ,, Hải Phòng",,,2025-10-22 22:10:25.063847
+Nhadat247_ci38,6HA CÓ CAO SU TRỒNG SẴN GIÁ 2 TỶ,2000.0,60.0,33.3,"Huyện Bù Đăng, ,, Bình Phước",,,2025-10-22 22:10:25.063988
+Nhadat247_ci38,"3187m2 Lúa bao gồm 500m2 Thổ MT liên ấp 4M, tại KCN Thuận Đạo, giá 13 tỷ",13000.0,3.0,4333.3,"Huyện Cần Đước, ,, Long An",,,2025-10-22 22:10:25.064124
+Nhadat247_ci38,"Giá quá rẻ cho căn Shophouse Noble Palace Tây Thăng Long, đầu tư tuyệt vời (0854994931)",3000.0,55.0,54.5,"Huyện Đan Phượng, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:25.064279
+Nhadat247_ci38,"Bán nhà MT Phùng Chí Kiên, Tân Phú - 55m2, Ngang 5m, 2PN",5000.0,55.0,90.9,"Quận Tân Phú, ,, TP HCM",2.0,2.0,2025-10-22 22:10:28.084873
+Nhadat247_ci38,"CHỈ HƠN 20 TỶ- Mặt Phố Thái Hà, Phố Công Nghệ 26/33m, 5 Tầng, MT 4.2m 23.7 Tỷ",23000.0,33.0,697.0,"Đống Đa, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:28.085088
+Nhadat247_ci38,bán đất phú mỹ tóc tiên,50000.0,9.0,5555.6,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:28.085259
+Nhadat247_ci38,"Chính Chủ Bán HXH Dương Quảng Hàm, Gò Vấp: 5.06x26m, Giá Tốt Chỉ 26 Tỷ!",26000.0,134.0,194.0,"Quận Gò Vấp, ,, TP HCM",16.0,16.0,2025-10-22 22:10:28.085464
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Phạm Hồng Thái, Bến Thành, Q.1: DT 3.95x12m, Vị Trí Đẹp, Giá Tốt 50 Tỷ!",50000.0,49.0,1020.4,"Quận 1, ,, TP HCM",2.0,1.0,2025-10-22 22:10:28.085646
+Nhadat247_ci38,"Mặt Tiền Đặng Thị Nhu, Bến Thành, Q.1: (4.2x12m), Vị Trí Đắc Địa, Giá Tốt Nhất Khu Vực 45 tỷ!",45000.0,49.0,918.4,"Quận 1, ,, TP HCM",3.0,2.0,2025-10-22 22:10:28.085803
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Vân Côi, P7, Tân Bình: 6.3x24m, Giá Tốt Nhất Khu Vực, Chỉ 23 Tỷ!",23000.0,152.0,151.3,"Quận Tân Bình, ,, TP HCM",2.0,2.0,2025-10-22 22:10:28.085960
+Nhadat247_ci38,"Chính Chủ Bán HXH Đường CMT8, Phường 11, Quận 3: 4x20m, Giá Tốt Chỉ 20 tỷ!",20000.0,81.0,246.9,"Quận 3, ,, TP HCM",6.0,3.0,2025-10-22 22:10:28.086108
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Thành Thái, P.14, Q.10. DT 4.7x14m, Giá Tốt: 20 Tỷ!",20000.0,58.0,344.8,"Quận 10, ,, TP HCM",3.0,2.0,2025-10-22 22:10:28.086260
+Nhadat247_ci38,"Chính Chủ Bán HXH Lê Văn Sỹ, Phường 13, Q.3: DT 8.8x20m, Giá Tốt Chỉ 40 tỷ!",40000.0,157.0,254.8,"Quận 3, ,, TP HCM",6.0,3.0,2025-10-22 22:10:28.086409
+Nhadat247_ci38,"Mặt Tiền Mai Thị Lựu, Tân Định, Q.1: DT 8.2x18.5m, Vị Trí Đẹp, Giá Tốt 75 Tỷ!",75000.0,150.0,500.0,"Quận 1, ,, TP HCM",8.0,4.0,2025-10-22 22:10:28.086563
+Nhadat247_ci38,"Chính Chủ Bán HXH Đường Điện Biên Phủ, P.15, Bình Thạnh: 6.5x17m, Giá Tốt 11,6 Tỷ!",11000.0,103.0,106.8,"Quận Bình Thạnh, ,, TP HCM",6.0,3.0,2025-10-22 22:10:28.086713
+Nhadat247_ci38,"Chính Chủ Bán HXH Đường Dương Quảng Hàm, Gò Vấp: DT 5.06x26m, Giá Chỉ 26 Tỷ!",26000.0,134.0,194.0,"Quận Gò Vấp, ,, TP HCM",16.0,16.0,2025-10-22 22:10:28.086859
+Nhadat247_ci38,Bán Biệt thự Sài Đồng – Không gian sống đẳng cấp giữa lòng Long Biên,4000.0,160.0,25.0,"Long Biên, ,, Hà Nội",6.0,4.0,2025-10-22 22:10:28.087019
+Nhadat247_ci38,"Chính Chủ Bán HXH Đường Xô Viết Nghệ Tĩnh, P.19, Bình Thạnh: 4x16m, Giá Tốt Chỉ 16 Tỷ!",16000.0,64.0,250.0,"Quận Bình Thạnh, ,, TP HCM",6.0,4.0,2025-10-22 22:10:28.087167
+Nhadat247_ci38,"Chính Chủ Bán HXH Trường Sa, P.13, Phú Nhuận: 4.6x18.5m, Giá Tốt 22.4 Tỷ, Đầu Tư Ngay!",22000.0,86.0,255.8,"Quận Phú Nhuận, ,, TP HCM",8.0,5.0,2025-10-22 22:10:28.087457
+Nhadat247_ci38,"Hẻm xe hơi – Phan Anh, P. Bình Trị Đông, Q. Bình Tân – 60m² – 5 tầng – 7.39 tỷ TL",7000.0,60.0,116.7,"Quận Bình Tân, ,, TP HCM",5.0,5.0,2025-10-22 22:10:28.087604
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Tân Sơn Nhì, Tân Phú: (4.05 x 7m), Giá Tốt Chỉ 9,8 Tỷ!",9000.0,28.0,321.4,"Quận Tân Phú, ,, TP HCM",4.0,3.0,2025-10-22 22:10:28.087981
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Hồ Biểu Chánh, P.12, Phú Nhuận: 6.6x22m, Giá Tốt 28 Tỷ!",28000.0,160.0,175.0,"Quận Phú Nhuận, ,, TP HCM",6.0,3.0,2025-10-22 22:10:28.088592
+Nhadat247_ci38,"Mảnh Đất Vàng DT 1112m2, Trung Tâm Quận Thanh Xuân Mặt Phố Vũ Tông Phan, Lô Góc, Thông Số Đẹp,",205000.0,1.0,205000.0,"Thanh Xuân, ,, Hà Nội",,,2025-10-22 22:10:28.088749
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Phan Đình Phùng, P.2, Phú Nhuận: 3.8x25m, Giá Tốt 48 Tỷ!",48000.0,94.0,510.6,"Quận Phú Nhuận, ,, TP HCM",6.0,3.0,2025-10-22 22:10:28.088949
+Nhadat247_ci38,"Chính Chủ Bán HXH Nguyễn Đình Chiểu, P.2, Q.3: 5.8x12.5m, Giá Tốt Chỉ 25 Tỷ!",25000.0,66.0,378.8,"Quận 3, ,, TP HCM",4.0,3.0,2025-10-22 22:10:28.089109
+Nhadat247_ci38,BÁN NHÀ ĐẶNG VŨ HỶ LONG BIEN 5 TẦNG MỚI ĐẸP LONG LANH GIÁ NHỈNH 5TY,5000.0,30.0,166.7,"Long Biên, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:28.089266
+Nhadat247_ci38,"Mặt Tiền 3/2, Phường 11, Quận 10: DT 5.8x7m, Giá Tốt Chỉ 18 Tỷ - Cơ Hội Đầu Tư Vàng!",18000.0,40.0,450.0,"Quận 10, ,, TP HCM",2.0,2.0,2025-10-22 22:10:28.089414
+Nhadat247_ci38,"Mặt Tiền Trần Văn Đang, P.9, Q.3: DT 7x28m, Kinh Doanh Đỉnh, Giá Tốt Chỉ 48 Tỷ!",48000.0,216.0,222.2,"Quận 3, ,, TP HCM",6.0,4.0,2025-10-22 22:10:28.089559
+Nhadat247_ci38,"HIẾM-Bán nhà Phân Lô Ôtô tránh Phố Xuân La, Tây Hồ 62/70m, 5 Tầng, MT 6.3m 26.5 Tỷ",26000.0,62.0,419.4,"Tây Hồ, ,, Hà Nội",5.0,4.0,2025-10-22 22:10:28.089715
+Nhadat247_ci38,"Chính Chủ Bán HXH Nguyễn Quang Diêu, Tân Quý, Tân Phú, DT 8x20m, Giá Tốt Nhất Khu Vực: 32 Tỷ!",32000.0,162.0,197.5,"Quận Tân Phú, ,, TP HCM",12.0,6.0,2025-10-22 22:10:28.089870
+Nhadat247_ci38,"Trục chính ô tô tránh, kinh doanh sầm uất, lô góc, giá đầu tư, DT69m, 100% thổ cư, ôtô vào đât,",4000.0,69.0,58.0,"Huyện Mê Linh, ,, Hà Nội",,,2025-10-22 22:10:28.090003
+Nhadat247_ci38,CHÍNH THỨC NHẬN BOOKING VINHOMES GREEN PARADISE CẦN GIỜ - HỒ CHÍ MINH CITY,1.0,1.0,1.0,"Huyện Cần Giờ, ,, TP HCM",,,2025-10-22 22:10:31.171777
+Nhadat247_ci38,"Mặt Tiền Nguyễn Văn Thủ, Đa Kao, Q.1: Diện Tích Rộng 6x16m, Giá Tốt Chỉ 75 tỷ! Cơ Hội Đầu Tư Vàng.",75000.0,100.0,750.0,"Quận 1, ,, TP HCM",2.0,2.0,2025-10-22 22:10:31.171982
+Nhadat247_ci38,"BÁN NHÀ XUÂN LA - TÂY HỒ , NHÀ ĐẸP , Ở NGAY , VỈA HÈ RỘNG, Ô TÔ TRÁNH, 72M2, 4 TẦNG, 26 TỶ NHỈNH.",26000.0,72.0,361.1,"Tây Hồ, ,, Hà Nội",7.0,7.0,2025-10-22 22:10:31.172146
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Nguyễn Thiện Thuật, P.1, Q.3: (5x7.8m), Giá Tốt Chỉ 22,9 Tỷ!",22000.0,41.0,536.6,"Quận 3, ,, TP HCM",4.0,3.0,2025-10-22 22:10:31.172294
+Nhadat247_ci38,"Chính Chủ Bán Mặt Tiền Quốc Hương, Thảo Điền, Q.2: DT 9x25.3m, Vị Trí Đẹp, Giá Tốt 72 Tỷ!",72000.0,328.0,219.5,"Quận 2, ,, TP HCM",12.0,7.0,2025-10-22 22:10:31.172446
+Nhadat247_ci38,Quận 10 - Lê Hồng Phong - 46M - Tiện Ở Hoặc Kinh Doanh - Nở Hậu - 8 Tỷ,8000.0,46.0,173.9,"Quận 10, ,, TP HCM",,,2025-10-22 22:10:31.172580
+Nhadat247_ci38,HIẾM ĐÔNG DƯ 36m  LÔ GÓC - NGÕ THÔNG -  Ô TÔ- KINH DOANH.,5000.0,36.0,138.9,"Huyện Gia Lâm, ,, Hà Nội",,,2025-10-22 22:10:31.172716
+Nhadat247_ci38,bán nhà đường hoàng diệu hải châu đà nẵng 2 mặt kiệt 72 m2 ngang 9 giá tốt,3000.0,72.0,41.7,"Quận Hải Châu, ,, Đà Nẵng",1.0,1.0,2025-10-22 22:10:31.172867
+Nhadat247_ci38,76m2 - Giá 6.59 tỷ - Shophouse Q7 Riverside kế bên sảnh ra vào,6000.0,77.0,77.9,"Quận 7, ,, TP HCM",1.0,1.0,2025-10-22 22:10:31.173035
+Nhadat247_ci38,"CĂN NHÀ VÀNG GIỮA LÒNG VINHOMES – 4 TẦNG 1 TUM, Ở NGAY – GIÁ CHỈ TỪ 3,6 TỶ",3000.0,68.0,44.1,"Thành phố Móng Cái, ,, Quảng Ninh",,,2025-10-22 22:10:31.173175
+Nhadat247_ci38,Nhà bán lô góc trung tâm Thanh Xuân 40m2 mặt tiền 3.6m 8.35 tỷ,8000.0,40.0,200.0,"Thanh Xuân, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:31.173353
+Nhadat247_ci38,"Nhà Ngon Tam Châu, Tam Phú - 68m2 - 3PN - Oto - Giá riêu tốt Nhỉnh 5 Tỷ",5000.0,68.0,73.5,"Thành phố Thủ Đức, ,, TP HCM",3.0,,2025-10-22 22:10:31.173501
+Nhadat247_ci38,"Chính chủ cần tiền bán lô DC01 - 34, view nhà ở xã hội. Tiềm năng tăng giá cao. Giá 1.850 tỷ.",1000.0,108.0,9.3,"Thành phố Sông Công, ,, Thái Nguyên",,,2025-10-22 22:10:31.173654
+Nhadat247_ci38,CHÍNH CHỦ GỬI BÁN CĂN HỘ CHUNG CƯ A4 ĐỀN LỪ VIUU TRIỆU ĐÔ 65M 4.45 TỈ,4000.0,65.0,61.5,"Hoàng Mai, ,, Hà Nội",2.0,,2025-10-22 22:10:31.173819
+Nhadat247_ci38,Đất Nền Phú Mỹ Phường Phước Hòa TP Phú Mỹ 5*28,5000.0,144.0,34.7,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:31.173950
+Nhadat247_ci38,Hiện chỉ còn 2 lô duy nhất trục QL51 Long Thành,1000.0,135.0,7.4,"Huyện Long Thành, ,, Đồng Nai",,,2025-10-22 22:10:31.174079
+Nhadat247_ci38,SHOPHOUSE  VLASTA SẦM SƠN CK 11%. DUY NHẤT SỔ LÂU DÀI.TT 50% NHẬN NHÀ. LH: 0966 343 969,6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:31.174213
+Nhadat247_ci38,VY KAH Bán Nhà Phố Trảng Bàng Tây Ninh 1 trệt 1 lầu 1 tỷ 7,1000.0,100.0,10.0,"Huyện Trảng Bàng, ,, Tây Ninh",3.0,2.0,2025-10-22 22:10:31.174358
+Nhadat247_ci38,SHOPHOUSE  VLASTA SẦM SƠN. DUY NHẤT SỔ LÂU DÀI.TT 50% NHẬN NHÀ. LH: 0966 343 969,6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:31.174489
+Nhadat247_ci38,SHOPHOUSE  VLASTA SẦM SƠN. DUY NHẤT MẶT BIỂN SỔ LÂU DÀI. LH: 0966 343 969,6000.0,96.0,62.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:31.174626
+Nhadat247_ci38,340M2 - DÒNG TIỀN 180 TR/NĂM  - GIÁ 20 TR/M2 GẦN LÀNG ĐẠI HỌC,5000.0,340.0,14.7,"Thị xã Dĩ An, ,, Bình Dương",8.0,8.0,2025-10-22 22:10:31.174911
+Nhadat247_ci38,bán nhà Hẻm xe hơi quay đầu Q12 Nguyễn Ảnh Thủ 72m2 4 tầng 5PN sổ hồng giá 6.x tỷ,6000.0,72.0,83.3,"Quận 12, ,, TP HCM",5.0,6.0,2025-10-22 22:10:31.175067
+Nhadat247_ci38,"BÁN NHÀ MẶT TIỀN KHU VIP – 4 TẦNG CÓ THANG MÁY – ĐỐI DIỆN CHỢ, CẠNH TRUNG TÂM THƯƠNG MẠI",8000.0,92.0,87.0,"Thị xã Dĩ An, ,, Bình Dương",4.0,4.0,2025-10-22 22:10:31.175216
+Nhadat247_ci38,"BÁN NHÀ 575/86 NGUYỄN ĐÌNH CHIỂU, QUẬN 3. DT: 3.2m*10m. 5 TẦNG. GIÁ 9.9 TỶ TL",9000.0,29.0,310.3,"Quận 3, ,, TP HCM",3.0,3.0,2025-10-22 22:10:31.175373
+Nhadat247_ci38,BOOKING GIỮ CHỖ AN BÌNH HOMELAND CĐT GELEXIMCO (0854 994 931),560000.0,61.0,9180.3,"Hà Đông, ,, Hà Nội",2.0,2.0,2025-10-22 22:10:31.175532
+Nhadat247_ci38,"Mặt Tiền KD Đường Nguyễn Thiệu Lâu, Tân Phú - 94m2, Ngang 4.15m, 3 Tầng",10000.0,94.0,106.4,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:10:31.175679
+Nhadat247_ci38,"Bán Nhà mới, lô gốc 2 mặt tiền, Hương Lộ 2, Bình Tân - 48m², 3 lầu, giá 4.1 tỷ",4000.0,48.0,83.3,"Quận Bình Tân, ,, TP HCM",4.0,3.0,2025-10-22 22:10:31.175832
+Nhadat247_ci38,"Sở hữu Nhà phố  1 TRỆT 1 LẦU ngay KCN Phước Đông, chỉ từ 579Tr",1000.0,100.0,10.0,"Huyện Trảng Bàng, ,, Tây Ninh",3.0,2.0,2025-10-22 22:10:31.175975
+Nhadat247_ci38,🌟 PHƯỚC ĐÔNG NEWCITY – SỞ HỮU NHÀ PHỐ HIỆN ĐẠI CHỈ VỚI 579 TRIỆU!,1000.0,64.0,15.6,"Quận 1, ,, TP HCM",2.0,2.0,2025-10-22 22:10:31.176120
+Nhadat247_ci38,Chung cư Dream Center Home 282 Nguyễn Huy Tưởng  86m giá chào 7x tỷ,7000.0,86.0,81.4,"Thanh Xuân, ,, Hà Nội",,2.0,2025-10-22 22:10:34.233258
+Nhadat247_ci38,Quận 10 - Hẻm Xe Hơi Cách 1 Căn - Không Quy Hoạch - 55M - 5 Tầng - 8PN - Chỉ Nhỉnh 10 Tỷ,10000.0,56.0,178.6,"Quận 10, ,, TP HCM",8.0,8.0,2025-10-22 22:10:34.233457
+Nhadat247_ci38,1PN1WC - 53m2 - Tầng 12 - View Phú Mỹ Hưng - Giá 3.04tỷ - Q7 Riverside,3000.0,50.0,60.0,"Quận 7, ,, TP HCM",1.0,1.0,2025-10-22 22:10:34.233620
+Nhadat247_ci38,"Cơ hội sở hữu nhà mới xây 1 trệt 1 lầu gần KCN Phước Đông giá chỉ 390 triệu, sổ hồng riêng",1000.0,100.0,10.0,"Quận 1, ,, TP HCM",4.0,4.0,2025-10-22 22:10:34.233775
+Nhadat247_ci38,"Nhà bán ngay Lạc Long Quân, Diện tích 4 x 15, 4 tầng, 3 phòng mới ở ngay, Giá chỉ nhỉnh 7 tỷ",7000.0,62.0,112.9,"Quận Tân Bình, ,, TP HCM",3.0,3.0,2025-10-22 22:10:34.233933
+Nhadat247_ci38,căn nhà cao cấp đầu tiên tại Cao Bằng – Phoenix Phố Thầu rao bán con số có hạn,1000.0,45.0,22.2,"Thành phố Cao Bằng, ,, Cao Bằng",2.0,2.0,2025-10-22 22:10:34.234106
+Nhadat247_ci38,Cần bán lô đất mặt tiền đường xe hơi cách hương lộ 2 chỉ vài chục mét,3000.0,60.0,50.0,"Quận Bình Tân, ,, TP HCM",,,2025-10-22 22:10:34.234244
+Nhadat247_ci38,dự án HOMESTAY Cao Bằng - Giá chỉ từ 2 tỷ - ĐÃ hoàn thành,2000.0,1.0,2000.0,"Thành phố Cao Bằng, ,, Cao Bằng",2.0,2.0,2025-10-22 22:10:34.234395
+Nhadat247_ci38,"Bán 105m2 đất thổ cư Hàng Gòn, Long Khánh",980000.0,105.0,9333.3,"Thành phố Long Khánh, ,, Đồng Nai",,,2025-10-22 22:10:34.234532
+Nhadat247_ci38,"BÁN ĐẤT TẶNG NHÀ GỖ ĐƯỜNG HUYỀN TRÂN CÔNG CHÚA PHƯỜNG 4, ĐÀ LẠT",1000.0,1.0,1000.0,"Thành phố Đà Lạt, ,, Lâm Đồng",3.0,3.0,2025-10-22 22:10:34.234942
+Nhadat247_ci38,"NHÀ MẶT PHỐ LAI XÁ –  1 NHÀ RA QL32 - Diện tích 40m2 - 4 tầng - giá chỉ 8,x  tỷ.",5000.0,32.0,156.2,"Huyện Hoài Đức, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:34.235114
+Nhadat247_ci38,Đất Nền Phú Mỹ Nằm Giữa Lòng TP Cảng Cái Mép - Thị Vãi,5000.0,143.0,35.0,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:34.235258
+Nhadat247_ci38,Biệt Thự View Đẹp Cắt Lỗ Gần Trung Tâm Sapa Cho Thuê Dòng Tiền Tốt,7000.0,283.0,24.7,"Huyện Sa Pa, ,, Lào Cai",2.0,3.0,2025-10-22 22:10:34.235412
+Nhadat247_ci38,Nhà Phố Sổ Sẵn KCN Phước Đông Giá Full 1ty7 sổ hồng trao tay,1000.0,99.0,10.1,"Huyện Trảng Bàng, ,, Tây Ninh",2.0,2.0,2025-10-22 22:10:34.235568
+Nhadat247_ci38,"Hẻm 8M– CHỈ 6.98 TỶ TL  NHÀ  – DT 90M² (6×15) – 2 TẦNG – SỔ ĐẸP – HOÀN CÔNG ĐỦ – BÌNH TRỊ ĐÔNG,",6000.0,90.0,66.7,"Quận Bình Tân, ,, TP HCM",3.0,3.0,2025-10-22 22:10:34.235721
+Nhadat247_ci38,"Nhà GV sát Phú Nhuận - NGAY CV GIA ĐỊNH, BV 175, SÂN BAY TSN - 4 TẦNG MỚI - 3PN, 4WC - 3 BƯỚC lên",5000.0,32.0,156.2,"Quận Gò Vấp, ,, TP HCM",3.0,4.0,2025-10-22 22:10:34.235868
+Nhadat247_ci38,"Bán Nhà MTKD Khách Sạn - 10 Phòng - Khu Biệt Thự Tô Hiệu, Tân Phú",10000.0,80.0,125.0,"Quận Tân Phú, ,, TP HCM",10.0,10.0,2025-10-22 22:10:34.236016
+Nhadat247_ci38,🔥SIÊU HIẾM! Bán Nhà HOÀNG VĂN THÁI - 🚶25S RA PHỐ - ☀️CỰC THOÁNG - 📕SỔ ĐỎ RIÊNG!,6000.0,40.0,150.0,"Thanh Xuân, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:34.236164
+Nhadat247_ci38,2.75 tỷ Bán nhà đẹp nhỏ gọn Ba Đình P8Q8,2000.0,21.0,95.2,"Quận 8, ,, TP HCM",2.0,2.0,2025-10-22 22:10:34.236311
+Nhadat247_ci38,"NHÀ ĐẸP LONG BIÊN – LÔ GÓC 3 MẶT THOÁNG – THANG MÁY – 6 TẦNG – Ô TÔ VÀO NHÀ 🚗
+Dt 40m x 5m Mặt tiền",11000.0,40.0,275.0,"Long Biên, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:34.236457
+Nhadat247_ci38,CƠ HỘI CUỐI CÙNG ĐỂ SỞ HỮU BIỆT THỰ TỨ LẬP TẠI VINHOMES OCEAN PARK 3 CHỈ 15XTR/M2,1.0,120.0,0.0,"Huyện Văn Giang, ,, Hưng Yên",,,2025-10-22 22:10:34.236606
+Nhadat247_ci38,Cần bán căn hộ An Khang - Nam Long Trần Trọng Cung - P Tân Thuận Đông - Quận 7,3000.0,47.0,63.8,"Quận 7, ,, TP HCM",2.0,1.0,2025-10-22 22:10:34.236758
+Nhadat247_ci38,BÁN CĂN GÓC 2 MẶT TIỀN NGUYỄN HẬU – ĐANG KINH DOANH CAFE,17000.0,82.0,207.3,"Quận Tân Phú, ,, TP HCM",1.0,1.0,2025-10-22 22:10:34.236913
+Nhadat247_ci38,"Siêu phẩm 5 tầng trên Ngô Quyền, sát CC The Pride, tận hưởng vẹn tiện ích KĐT Văn Khê, nhỉnh 8 tỷ",8000.0,33.0,242.4,"Hà Đông, ,, Hà Nội",3.0,4.0,2025-10-22 22:10:34.237060
+Nhadat247_ci38,"Căn hộ đang xây dựng, tổ ấm vừa túi tiền, cách bến xe miền tây 10 phút",30.0,54.0,0.6,"Huyện Bến Lức, ,, Long An",2.0,2.0,2025-10-22 22:10:34.237209
+Nhadat247_ci38,HẺM Ô TÔ ĐẬU TỚI NHÀ - SÁT MẶT TIỀN LẠC LONG QUÂN,3000.0,27.0,111.1,"Hoàn Kiếm, ,, Hà Nội",1.0,1.0,2025-10-22 22:10:34.237360
+Nhadat247_ci38,CẦN BÁN ĐẤT ĐẸP – 51M² – SỔ ĐỎ CHÍNH CHỦ ĐÔNG ANH – HÀ NỘI -  GIÁ 4 TỶ 789 TRIỆU,4000.0,51.0,78.4,"Huyện Đông Anh, ,, Hà Nội",,,2025-10-22 22:10:34.237495
+Nhadat247_ci38,ĐẤT TIỀM NĂNG SÁT VISIP 2 CHÁNH PHÚ HÒA BẾN CÁT BÌNH DƯƠNG GIÁ ĐẦU TƯ,1000.0,205.0,4.9,"Thị xã Bến Cát, ,, Bình Dương",,,2025-10-22 22:10:34.237672
+Nhadat247_ci38,"Nhà bán đường Tôn Thất Thuyết Quận 4 RỘNG ĐẸP 50m2 TẶNG NGAY gói thi công 1,8 TỶ",5000.0,50.0,100.0,"Quận 4, ,, TP HCM",,,2025-10-22 22:10:34.237859
+Nhadat247_ci38,"Shophouse rẻ nhất Vinhomes Ocean Park 1, Gia Lâm, Hà Nội. MTG",2000.0,100.0,20.0,"Huyện Gia Lâm, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:36.344888
+Nhadat247_ci38,"Em chính chủ cần bán lô đất dich vụ Vân Canh 25,2 ha giá cực kỳ hấp dẫn",16000.0,120.0,133.3,"Huyện Hoài Đức, ,, Hà Nội",,,2025-10-22 22:10:36.345043
+Nhadat247_ci38,Trang trại chăn nuôi heo qui mô lớn 10 hécta giá 155 tỷ có thương lượng với khách hàng thiện chí,155000.0,10.0,15500.0,"Huyện Cẩm Mỹ, ,, Đồng Nai",,,2025-10-22 22:10:36.345189
+Nhadat247_ci38,"SIÊU PHẨM NHÀ ĐẸP HẺM XE HƠI TAM PHÚ, TP THỦ ĐỨC - SÁT MẶT TIỀN ĐƯỜNG - 52M2 - 3 TẦNG BTCT - NỘI",7000.0,52.0,134.6,"Thành phố Thủ Đức, ,, TP HCM",3.0,2.0,2025-10-22 22:10:36.345347
+Nhadat247_ci38,Phước Hòa - Phường Tân Phước – TP.HCM (sáp nhập),5000.0,144.0,34.7,"Huyện Tân Thành, ,, Bà Rịa Vũng Tàu",,,2025-10-22 22:10:36.345488
+Nhadat247_ci38,🌷Bán biệt thự căn góc 2 mặt tiền đường Lầu Ông Huyện,5000.0,255.0,19.6,"Huyện Diên Khánh, ,, Khánh Hòa",3.0,3.0,2025-10-22 22:10:36.345642
+Nhadat247_ci38,"căn nhà 2PN phố Kim Đồng, TP Cao Bằng - Phoenix Phố Thầu, tầng 5, quyền sở hữu đất đai trao tay,",2000.0,1.0,2000.0,"Thành phố Cao Bằng, ,, Cao Bằng",2.0,2.0,2025-10-22 22:10:36.345794
+Nhadat247_ci38,"Bán nhà Đông Dư 115m 3tầng - Lô Góc - Oto tránh - Ngõ Thông - Giá 12,2tỷ",12000.0,115.0,104.3,"Huyện Gia Lâm, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:36.346091
+Nhadat247_ci38,"Quận 3 - Nhà Mới Ở Ngay - Đầy Đủ Nội Thất - 4 Tầng - Nhỉnh 3 Tỷ -Nhà mới tinh, 1 Trệt 3 lầu đúc.",3000.0,12.0,250.0,"Quận 3, ,, TP HCM",2.0,2.0,2025-10-22 22:10:36.346243
+Nhadat247_ci38,"Lô đất 1000m² (ngang 10m), sổ hồng riêng, đường 3m, gần Chợ, Nhà Thờ Suối Nho",990000.0,1.0,990000.0,"Huyện Định Quán, ,, Đồng Nai",,,2025-10-22 22:10:36.346445
+Nhadat247_ci38,Quận 3 - Nhà Mới Ở Ngay - Đầy Đủ Nội Thất - 4 Tầng - Nhỉnh 3 Tỷ,3000.0,12.0,250.0,"Quận 3, ,, TP HCM",2.0,2.0,2025-10-22 22:10:36.346604
+Nhadat247_ci38,Phước Đông Newcity-KHỞI ĐẦU NHƯ Ý – VẠN SỰ HẾT Ý,1000.0,99.0,10.1,"Huyện Trảng Bàng, ,, Tây Ninh",2.0,2.0,2025-10-22 22:10:36.346755
+Nhadat247_ci38,Mặt Tiền Tân Bình - 60M - Tiện Xây Mới Và Kinh Doanh - Nhỉnh 7 Tỷ,7000.0,60.0,116.7,"Quận Tân Bình, ,, TP HCM",,,2025-10-22 22:10:36.346890
+Nhadat247_ci38,bên phố Nguyễn Quý Đức hoạt động tất cả món đồ.,2000.0,22.0,90.9,"Thanh Xuân, ,, Hà Nội",1.0,,2025-10-22 22:10:36.347035
+Nhadat247_ci38,"SIÊU PHẨM MP KIM ĐỒNG, LÔ GÓC 2MT, 9 TẦNG FULL KÍNH, cho thuê 250tr/th – Giá chỉ 82 tỷ!",82000.0,120.0,683.3,"Hoàng Mai, ,, Hà Nội",9.0,9.0,2025-10-22 22:10:36.347185
+Nhadat247_ci38,🏡 NHÀ 2 TẦNG – MẶT TIỀN NGUYỄN CAO – CÁCH BIỂN NGUYỄN TẤT THÀNH 100M 🏡,6000.0,75.0,80.0,"Quận Thanh Khê, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:10:36.347333
+Nhadat247_ci38,SIÊU PHẨM ĐẸP LUNG LINH HẺM VIP THÔNG NGUYỄN THỊ KIÊU QUẬN 12 - NGAY KHU PHỐ ẨM THỰC - 4x14M - 4,5000.0,142.0,35.2,"Quận 12, ,, TP HCM",4.0,3.0,2025-10-22 22:10:36.347485
+Nhadat247_ci38,CHÍNH CHỦ CẦN BÁN NHÀ ĐƯỜNG TRINH LƯƠNG PHƯỜNG  PHÚ LƯƠNG- QUẬN HÀ ĐÔNG- HÀ NỘI,5000.0,30.0,166.7,"Hà Đông, ,, Hà Nội",3.0,3.0,2025-10-22 22:10:36.347695
+Nhadat247_ci38,"BÁN NHÀ PHÚ DIỄN – NGÕ Ô TÔ – VỊ TRÍ VÀNG SÁT CẠNH MỸ ĐÌNH, GẦN HỒ ĐIỀU HÒA, TRƯỜNG HỌC",10000.0,56.0,178.6,"Bắc Từ Liêm, ,, Hà Nội",5.0,6.0,2025-10-22 22:10:36.347982
+Nhadat247_ci38,"CẦN BÁN NHÀ 58M2, MT 4.3M , 4 TẦNG , 12.7 TỶ TẠI TRẦN CUNG - CỔ NHUẾ , NHÀ ĐẸP HAI THOÁNG TRƯỚC SA",12000.0,58.0,206.9,"Bắc Từ Liêm, ,, Hà Nội",4.0,4.0,2025-10-22 22:10:36.348630
+Nhadat247_ci38,SỞ HỮU CĂN HỘ CHUNG CƯ MẶT ĐƯỜNG PHẠM HÙNG - NGAY GẦN BẾN XE MỸ ĐÌNH - GẦN NHIỀU TRƯỜNG ĐẠI HỌC,7000.0,95.0,73.7,"Cầu Giấy, ,, Hà Nội",3.0,2.0,2025-10-22 22:10:36.348936
+Nhadat247_ci38,"BIỆT THỰ VLASTA BIỂN SẦM SƠN, CK 11%. TẶNG 600TR. NHẬN NHÀ NGAY. LH: 0966 343 969",10000.0,177.0,56.5,"Thị xã Sầm Sơn, ,, Thanh Hóa",,,2025-10-22 22:10:36.349491
+Nhadat247_ci38,Bất ngờ: Nhà phố Châu Âu chỉ từ 12 tỷ ngay cửa ngõ Tây Hà Nội,12000.0,55.0,218.2,"Huyện Đan Phượng, ,, Hà Nội",4.0,3.0,2025-10-22 22:10:36.349774
+Nhadat247_ci38,"🌟 SIÊU PHẨM NHÀ 3 TẦNG ĐẸP TẠI HÒA XUÂN – GIÁ CHỈ 6,18 TỶ 🌟",6000.0,108.0,55.6,"Quận Cẩm Lệ, ,, Đà Nẵng",3.0,3.0,2025-10-22 22:10:36.350017
+Nhadat247_ci38,HÀNG HIẾM TRỤC ĐƯỜNG SỐ 22 VCN Phước Long 1- Ngang 6m- GIÁ cực tốt mua lời ngay,9000.0,90.0,100.0,"Thành phố Nha Trang, ,, Khánh Hòa",,,2025-10-22 22:10:36.350318
+Nhadat247_ci38,"Mặt Tiền KD Đường Ỷ Lan, Tân Phú - 82m2 (4 x 20.5)m - 4 Tầng",10000.0,82.0,122.0,"Quận Tân Phú, ,, TP HCM",4.0,4.0,2025-10-22 22:10:36.350497
+Nhadat247_ci38,"NHÀ ĐẸP 3 TẦNG PHƯỜNG PHƯỚC LONG B, QUẬN 9. DT: 80M2. GIÁ 7.6TỶ",7000.0,80.0,87.5,"Quận 9, ,, TP HCM",,,2025-10-22 22:10:36.350651
+Nhadat247_ci38,"🌟 CHỈ 6,6 TỶ - SỞ HỮU NGAY NHÀ 2 TẦNG ĐẸP - HOÀ THỌ ĐÔNG 🌟",6000.0,110.0,54.5,"Quận Cẩm Lệ, ,, Đà Nẵng",2.0,2.0,2025-10-22 22:10:36.350814
